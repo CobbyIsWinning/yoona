@@ -210,6 +210,215 @@
   }
 }
 
+/* The press collage uses a separate transform layer for gentle floating motion. */
+.press-shell :is(a, button, input):focus-visible {
+  outline: 2px solid #555;
+  outline-offset: 5px;
+}
+.press-hero {
+  height: 720px;
+}
+.press-hero-grid {
+  background-image:
+    linear-gradient(#00000005 1px, transparent 1px),
+    linear-gradient(90deg, #00000005 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at center, #000, transparent 75%);
+}
+.press-hero-copy {
+  padding-top: 161px;
+}
+.press-float {
+  position: absolute;
+  width: 238px;
+  z-index: 1;
+  animation: press-float 8s ease-in-out infinite alternate;
+}
+.press-float > a {
+  transform: rotate(var(--card-angle, 0deg));
+  transition:
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+.press-float:is(:hover, :focus-within) {
+  z-index: 20;
+  animation-play-state: paused;
+}
+.press-float > a:is(:hover, :focus-visible) {
+  transform: rotate(0deg) scale(1.035);
+}
+.press-float-1 {
+  --card-angle: -10deg;
+  left: 3%;
+  top: 98px;
+  animation-delay: -3s;
+}
+.press-float-2 {
+  --card-angle: 9deg;
+  left: 10%;
+  top: 408px;
+  width: 247px;
+  animation-delay: -5s;
+}
+.press-float-3 {
+  --card-angle: 8deg;
+  right: 3%;
+  top: 105px;
+  animation-delay: -1s;
+}
+.press-float-4 {
+  --card-angle: -8deg;
+  right: 9%;
+  top: 405px;
+  width: 250px;
+  animation-delay: -6s;
+}
+.press-float-5 {
+  --card-angle: 6deg;
+  left: 27%;
+  top: -98px;
+  width: 194px;
+  animation-delay: -4s;
+}
+.press-float-6 {
+  --card-angle: -7deg;
+  right: 26%;
+  top: -111px;
+  width: 188px;
+  animation-delay: -2s;
+}
+.press-hero[data-paused="true"] .press-float,
+.press-floating-gallery:focus-within .press-float {
+  animation-play-state: paused;
+}
+@keyframes press-float {
+  from {
+    translate: 0 -7px;
+  }
+  to {
+    translate: 0 9px;
+  }
+}
+@media (min-width: 1600px) {
+  .press-float-1 {
+    left: calc(50% - 690px);
+  }
+  .press-float-3 {
+    right: calc(50% - 690px);
+  }
+  .press-float-2 {
+    left: calc(50% - 600px);
+  }
+  .press-float-4 {
+    right: calc(50% - 600px);
+  }
+}
+@media (max-width: 1100px) {
+  .press-float {
+    width: 188px;
+  }
+  .press-float-1 {
+    left: -2%;
+    top: 96px;
+  }
+  .press-float-3 {
+    right: -2%;
+    top: 97px;
+  }
+  .press-float-2 {
+    left: 5%;
+    top: 451px;
+  }
+  .press-float-4 {
+    right: 5%;
+    top: 452px;
+  }
+  .press-float-5 {
+    left: 25%;
+    top: -100px;
+  }
+  .press-float-6 {
+    right: 25%;
+    top: -110px;
+  }
+}
+@media (max-width: 800px) {
+  .press-hero {
+    height: 760px;
+  }
+  .press-hero-copy {
+    padding-top: 150px;
+  }
+  .press-float {
+    width: 170px;
+  }
+  .press-float-1 {
+    top: -80px;
+    left: 2%;
+  }
+  .press-float-3 {
+    top: -80px;
+    right: 2%;
+  }
+  .press-float-2 {
+    top: 490px;
+    left: 8%;
+    width: 207px;
+  }
+  .press-float-4 {
+    top: 485px;
+    right: 8%;
+    width: 207px;
+  }
+  .press-float-5 {
+    left: 29%;
+    top: -127px;
+  }
+  .press-float-6 {
+    right: 22%;
+    top: -134px;
+  }
+}
+@media (max-width: 600px) {
+  .press-hero {
+    height: 700px;
+  }
+  .press-hero-copy {
+    padding-top: 126px;
+  }
+  .press-float-1 {
+    width: 145px;
+    top: -80px;
+    left: -5%;
+  }
+  .press-float-3 {
+    width: 145px;
+    top: -80px;
+    right: -5%;
+  }
+  .press-float-2 {
+    top: 444px;
+    left: 6%;
+    width: 40%;
+  }
+  .press-float-4 {
+    top: 445px;
+    right: 6%;
+    width: 40%;
+  }
+  .press-float-5 {
+    top: -118px;
+    left: 30%;
+    width: 142px;
+  }
+  .press-float-6 {
+    display: none;
+  }
+  .press-float p:last-child {
+    font-size: 12px;
+  }
+}
+
 /* Respect the same motion preference across utilities and custom effects. */
 @media (prefers-reduced-motion: reduce) {
   .belt-track {

@@ -1,6 +1,6 @@
 # Yoona landing page
 
-A responsive landing and about page built with Next.js 16, React 19, and Tailwind CSS 4. Available at `/` and `/about`.
+A responsive landing, about page, and press journal built with Next.js 16, React 19, and Tailwind CSS 4. Available at `/`, `/about`, and `/press`.
 
 ## Run locally
 
@@ -29,12 +29,17 @@ npm start
 - About, whitepaper, demo, and contact sections using Yoona’s existing destinations.
 - Leadership and team profiles with all eight published names, roles, and official portraits from Yoona’s About page.
 - Responsive navigation with Escape-to-close support, visible focus states, and a skip link.
+- A grayscale press journal at `/press`, with floating article-image cards, pause/resume controls, category filters, search, a founder feature, and a downloadable founder story. Six articles have their own reading pages at `/press/[slug]`, with original editorial summaries and links to the source reporting. The dates belong to the original coverage.
 
 ## Main files
 
 - `app/page.tsx`: page content and sections.
 - `app/components/landing.tsx`: navigation, collage, and interactive sections.
 - `app/components/team.tsx`: leadership and team profiles, rendered on the server.
+- `app/press/page.tsx`: press journal, founder feature, and media contact.
+- `app/press/journal.tsx`: floating cards, search, and category filters.
+- `app/press/articles.ts`: article copy, publication dates, source links, and image credits.
+- `app/press/[slug]/page.tsx`: individual article reading pages.
 - `app/components/styles.ts`: shared Tailwind recipes for containers, headings, section spacing, labels, and links.
 - `app/globals.css`: brand tokens, base accessibility styles, and bespoke illustration/scroll effects.
 - `docs/styling.md`: styling conventions and the boundary between Tailwind utilities and custom CSS.

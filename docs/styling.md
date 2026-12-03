@@ -32,5 +32,6 @@ Unprefixed utilities define the desktop layout. Narrower variants override them 
 - The decorative orbit illustration, whose geometry belongs together.
 - The jacket sprite, mask, scroll height, and transforms driven by JavaScript CSS variables.
 - Shared animation keyframes.
+- The press journal’s floating image collage: responsive card positions, rotation, animation, and pause states are scoped to `.press-*` classes. The rest of the journal uses Tailwind utilities; grayscale image filters and neutral focus styles are confined to its layout.
 
 These are specialised visual effects. New reusable page or component styling should use Tailwind. Semantic class names that remain in JSX identify sections, interaction hooks, or custom artwork; they do not require a matching global CSS rule.

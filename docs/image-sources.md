@@ -2,6 +2,21 @@
 
 Images are stored locally in `public/images` so the page does not depend on remote image hosts at runtime. The technical jacket illustration is an original SVG component.
 
+## Press journal
+
+The `/press` journal reworks selected coverage linked from https://www.yoona.ai/press, reviewed on 3 December 2026. Text consists of original editorial summaries, with source reporting linked on each reading page. Article dates refer to the original coverage. Images remain in their original colors on disk and are displayed in grayscale with CSS; Next Image generates responsive delivery sizes. Publication names in the press strip are text labels, not recreated logo assets.
+
+| Local file             | Original article image                                                                                                                         |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| `press/google.jpg`     | https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_-_WF_IMG.width-1300.png — Google / The Keyword                         |
+| `press/techstars.jpg`  | https://cdn.bfldr.com/9FSST7VV/as/sxp8ng6j73kj39jc3bhj6bwc/AI_image?auto=webp&format=png — Techstars                                           |
+| `press/techbook.jpg`   | https://cdn.book-family.de/techbook/data/uploads/2023/07/yoona_anna-franziska-michel_techbook.jpg — TECHBOOK / Yoona                           |
+| `press/yoonaverse.jpg` | https://www.fashionstreet-berlin.de/wp-content/uploads/2023/07/yoonaverse-4-Banner-horizontal.jpg — Yoonaverse / PR via Fashionstreet Berlin   |
+| `press/berlin.jpg`     | https://cmk.tagesspiegel.de/;pass/assets/styles/1080p/public/2023-10/Foto%20YOONA.AI_.jpg?itok=pez_0uYa — Yoona / Tagesspiegel partner feature |
+| `press/design.jpg`     | https://ioplus.nl/archive/wp-content/uploads/2022/07/Pixabay-Mary-Black_art.jpg — Pixabay / Mary Black via Innovation Origins                  |
+
+The founder feature reuses `team/anna-franziska-michel.png`, documented below. The unmodified original founder story PDF is stored at `public/press/yoona-founder-story.pdf`, from https://www.yoona.ai/s/Founders-Story-2-24zg.pdf.
+
 | Local file                   | Source                                                                                                                                                                                                   |
 | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | editorial-street.jpg         | https://images.unsplash.com/photo-1539109136881-3be0616acf4b                                                                                                                                             |

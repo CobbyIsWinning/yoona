@@ -7,6 +7,7 @@ import {
   sectionTitle,
 } from "./components/styles";
 import Image from "next/image";
+import Link from "next/link";
 import { YoonaLogo } from "./components/brand";
 import { LeadershipTeam } from "./components/team";
 import {
@@ -409,14 +410,12 @@ export default function Home() {
               >
                 Whitepaper
               </a>
-              <a
+              <Link
                 className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="https://www.yoona.ai/press"
-                target="_blank"
-                rel="noreferrer"
+                href="/press"
               >
                 Press
-              </a>
+              </Link>
               <a
                 className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
                 href="https://www.linkedin.com/company/yoona-agents"
