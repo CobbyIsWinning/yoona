@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { SiteFooter } from "./components/footer";
+import { Suspense } from "react";
+import { ScrollMotion } from "./components/scroll-motion";
+import "lenis/dist/lenis.css";
+import { SiteHeader } from "./components/header";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,7 +29,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <SiteHeader />
+        {children}
+        <SiteFooter />
+        <Suspense fallback={null}>
+          <ScrollMotion />
+        </Suspense>
+      </body>
     </html>
   );
 }

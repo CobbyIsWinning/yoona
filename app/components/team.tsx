@@ -64,6 +64,7 @@ export function LeadershipTeam() {
       className={`${pageWidth} pb-27.5 laptop:pb-20 tablet:pb-16.25 phone:pb-13.75`}
     >
       <div
+        data-motion="reveal"
         className={`${sectionHeading} mb-11 border-t border-line pt-16.5 tablet:mb-8 tablet:pt-11.25 phone:mb-7 phone:pt-8.25`}
       >
         <div>
@@ -84,7 +85,10 @@ export function LeadershipTeam() {
         </p>
       </div>
 
-      <div className="team-grid grid grid-cols-4 gap-x-6 gap-y-10 tablet:grid-cols-2 phone:gap-x-3 phone:gap-y-7">
+      <div
+        data-motion="stagger"
+        className="team-grid grid grid-cols-4 gap-x-6 gap-y-10 tablet:grid-cols-2 phone:gap-x-3 phone:gap-y-7"
+      >
         {team.map((member) => (
           <article
             key={member.id}

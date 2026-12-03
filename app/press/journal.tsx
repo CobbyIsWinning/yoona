@@ -42,9 +42,9 @@ export function FloatingStories() {
           >
             <Link
               href={`/press/${article.slug}`}
-              className="group block overflow-hidden rounded-[5px] border border-black/10 bg-white p-2 pb-3 shadow-[0_12px_30px_#0000000c] transition-shadow hover:shadow-[0_18px_40px_#00000020] focus-visible:shadow-[0_18px_40px_#00000020]"
+              className="group block overflow-hidden rounded-3xl border border-black/10 bg-white p-2 pb-3 shadow-[0_12px_30px_#0000000c] transition-shadow hover:shadow-[0_18px_40px_#00000020] focus-visible:shadow-[0_18px_40px_#00000020]"
             >
-              <div className="relative aspect-[1.65] overflow-hidden rounded-[2px] bg-[#e6e6e6]">
+              <div className="relative aspect-[1.65] overflow-hidden rounded-2xl bg-[#e6e6e6]">
                 <Image
                   src={article.image}
                   alt={article.imageAlt}
@@ -52,7 +52,7 @@ export function FloatingStories() {
                   fill
                   sizes="(max-width: 600px) 42vw, 260px"
                   preload={index < 4}
-                  className="object-cover grayscale transition-transform duration-500 group-hover:scale-105"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <div className="px-1 pt-3">
@@ -77,7 +77,7 @@ export function FloatingStories() {
         >
           The next chapter
           <br />
-          of <em className="text-[#737373]">fashion.</em>
+          of <em className="text-[#72864c]">fashion.</em>
         </h1>
         <p className="mt-7 max-w-90 text-base leading-7 text-[#666] phone:mt-5">
           Ideas, conversations, and the people
@@ -120,14 +120,17 @@ export function StoryCard({ article }: { article: JournalArticle }) {
         className="block"
         aria-label={`Read ${article.title}`}
       >
-        <div className="relative aspect-[1.48] overflow-hidden rounded-[4px] bg-[#e3e3e3]">
+        <div
+          data-scroll-image
+          className="relative aspect-[1.48] overflow-hidden rounded-3xl bg-[#e3e3e3]"
+        >
           <Image
             src={article.image}
             alt={article.imageAlt}
             style={{ objectPosition: article.imagePosition }}
             fill
             sizes="(max-width: 600px) 100vw, (max-width: 800px) 50vw, 33vw"
-            className="object-cover grayscale transition-transform duration-700 group-hover:scale-105"
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
           />
           <span className="absolute top-4 left-4 rounded-full bg-white/95 px-3 py-1.5 text-xs text-[#393939]">
             {article.category}
@@ -173,7 +176,10 @@ export function Journal() {
       aria-labelledby="journal-heading"
       className={`${pageWidth} scroll-mt-8 pt-24 pb-26 tablet:pt-18 phone:pt-14 phone:pb-16`}
     >
-      <div className="mb-12 flex items-end justify-between gap-10 tablet:gap-6 phone:mb-8 phone:flex-col phone:items-start phone:gap-4">
+      <div
+        data-motion="reveal"
+        className="mb-12 flex items-end justify-between gap-10 tablet:gap-6 phone:mb-8 phone:flex-col phone:items-start phone:gap-4"
+      >
         <div>
           <p className="mb-4 text-xs tracking-[0.18em] text-[#777]">
             PERSPECTIVES & POSSIBILITIES
@@ -233,7 +239,10 @@ export function Journal() {
       <p className="sr-only" role="status">
         {visible.length} {visible.length === 1 ? "story" : "stories"} found
       </p>
-      <div className="grid grid-cols-3 gap-x-7 gap-y-14 tablet:grid-cols-2 phone:grid-cols-1 phone:gap-y-11">
+      <div
+        data-motion="stagger"
+        className="grid grid-cols-3 gap-x-7 gap-y-14 tablet:grid-cols-2 phone:grid-cols-1 phone:gap-y-11"
+      >
         {visible.map((article) => (
           <StoryCard key={article.slug} article={article} />
         ))}

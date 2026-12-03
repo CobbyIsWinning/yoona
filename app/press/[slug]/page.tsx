@@ -46,7 +46,7 @@ export default async function ArticlePage({
         Back to the journal
       </Link>
       <article className="mx-auto mt-14 max-w-240 phone:mt-10">
-        <header className="mx-auto max-w-190 text-center">
+        <header data-motion="reveal" className="mx-auto max-w-190 text-center">
           <p className="text-xs tracking-[0.16em] text-[#777]">
             {article.category.toUpperCase()}
           </p>
@@ -60,8 +60,11 @@ export default async function ArticlePage({
             {article.publication} <span className="mx-2">·</span> {article.date}
           </p>
         </header>
-        <figure className="mt-12">
-          <div className="relative aspect-[1.8] overflow-hidden rounded-[4px] bg-[#ddd] phone:aspect-[1.3]">
+        <figure data-motion="reveal" className="mt-12">
+          <div
+            data-scroll-image
+            className="relative aspect-[1.8] overflow-hidden rounded-3xl bg-[#ddd] phone:aspect-[1.3]"
+          >
             <Image
               src={article.image}
               alt={article.imageAlt}
@@ -69,7 +72,7 @@ export default async function ArticlePage({
               fill
               preload
               sizes="(max-width: 1000px) 100vw, 960px"
-              className="object-cover grayscale"
+              className="object-cover"
             />
           </div>
           <figcaption className="mt-3 text-xs text-[#777]">
@@ -80,7 +83,10 @@ export default async function ArticlePage({
           <p className="mb-7 border-b border-[#ddd] pb-5 text-xs leading-5 text-[#777]">
             Yoona journal · Editorial summary of the original coverage
           </p>
-          <div className="space-y-6 text-lg leading-[1.9] text-[#4d4d4d]">
+          <div
+            data-motion="stagger"
+            className="space-y-6 text-lg leading-[1.9] text-[#4d4d4d]"
+          >
             {article.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
@@ -107,21 +113,24 @@ export default async function ArticlePage({
         <h2 id="related-heading" className="text-3xl tracking-[-1px]">
           Keep exploring.
         </h2>
-        <div className="mt-7 grid grid-cols-2 gap-8 phone:grid-cols-1">
+        <div
+          data-motion="stagger"
+          className="mt-7 grid grid-cols-2 gap-8 phone:grid-cols-1"
+        >
           {related.map((item) => (
             <Link
               key={item.slug}
               href={`/press/${item.slug}`}
-              className="group flex items-center gap-6 rounded border border-[#ddd] p-4 phone:gap-4"
+              className="group flex items-center gap-6 rounded-2xl border border-[#ddd] p-4 phone:gap-4"
             >
-              <div className="relative aspect-square w-28 shrink-0 overflow-hidden rounded-sm phone:w-22">
+              <div className="relative aspect-square w-28 shrink-0 overflow-hidden rounded-xl phone:w-22">
                 <Image
                   src={item.image}
                   alt={item.imageAlt}
                   style={{ objectPosition: item.imagePosition }}
                   fill
                   sizes="112px"
-                  className="object-cover grayscale"
+                  className="object-cover"
                 />
               </div>
               <div>

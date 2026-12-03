@@ -212,7 +212,7 @@
 
 /* The press collage uses a separate transform layer for gentle floating motion. */
 .press-shell :is(a, button, input):focus-visible {
-  outline: 2px solid #555;
+  outline: 2px solid #6a812e;
   outline-offset: 5px;
 }
 .press-hero {
@@ -419,8 +419,54 @@
   }
 }
 
+/* Shared scroll choreography: reveal leaves, image drift and a pinned agent story. */
+html.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+[data-motion-state="pending"] {
+  opacity: 0;
+  translate: 0 28px;
+}
+[data-motion-state="pending"]:focus-within {
+  opacity: 1;
+  translate: none;
+}
+@media (min-width: 801px) and (prefers-reduced-motion: no-preference) {
+  [data-scroll-image] > img {
+    scale: 1.06;
+    translate: 0 var(--image-drift, 0px);
+  }
+  .press-float {
+    transform: translate3d(
+      var(--scroll-card-x, 0px),
+      var(--scroll-card-y, 0px),
+      0
+    );
+  }
+}
+@media (min-width: 1000px) and (min-height: 800px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .agent-scroll-story[data-scroll-story="active"] {
+    height: var(--story-height, auto);
+  }
+  [data-scroll-story="active"] .agent-scroll-stage {
+    position: sticky;
+    top: 104px;
+  }
+  [data-scroll-story="active"] .agent-screenshot {
+    aspect-ratio: auto;
+    height: clamp(220px, calc(100svh - 470px), 400px);
+  }
+  [data-scroll-story="active"] .agent-story-cue {
+    display: block;
+  }
+}
+
 /* Respect the same motion preference across utilities and custom effects. */
 @media (prefers-reduced-motion: reduce) {
+  [data-motion-state="pending"] {
+    opacity: 1;
+    translate: none;
+  }
   .belt-track {
     will-change: auto;
   }

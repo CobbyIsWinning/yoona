@@ -7,13 +7,10 @@ import {
   sectionTitle,
 } from "./components/styles";
 import Image from "next/image";
-import Link from "next/link";
-import { YoonaLogo } from "./components/brand";
 import { LeadershipTeam } from "./components/team";
 import {
   Audience,
   FashionCollage,
-  Header,
   Icon,
   PopularAgents,
   ScrollBelt,
@@ -23,7 +20,6 @@ import {
 export default function Home() {
   return (
     <>
-      <Header />
       <main id="main">
         <section
           className="hero pt-16.5 overflow-clip laptop:pt-13.75 tablet:pt-11.25 phone:pt-9.5 wide:pt-21.25"
@@ -130,7 +126,10 @@ export default function Home() {
           className={`${pageWidth} ${sectionSpacing} platform-section`}
           id="platform"
         >
-          <div className={`${sectionHeading} mb-11 tablet:mb-7 phone:mb-7.25`}>
+          <div
+            data-motion="reveal"
+            className={`${sectionHeading} mb-11 tablet:mb-7 phone:mb-7.25`}
+          >
             <div>
               <p
                 className={`${eyebrow} gap-2.25 text-[10px] tracking-[1.7px] mb-4.75 tablet:text-[8px] tablet:mb-4 phone:text-[7px] phone:tracking-[1.3px]`}
@@ -189,7 +188,11 @@ export default function Home() {
           className={`${pageWidth} ${sectionSpacing} about-section grid grid-cols-[1fr_1fr] gap-21.25 items-center laptop:gap-11.25 tablet:gap-8.75 phone:grid-cols-[1fr] phone:gap-7.5`}
           id="about"
         >
-          <div className="about-image relative h-112.5 rounded-[4px] overflow-hidden bg-canvas tablet:h-97.5 phone:h-75 phone:order-1">
+          <div
+            data-motion="reveal"
+            data-scroll-image
+            className="about-image relative h-112.5 rounded-3xl overflow-hidden bg-canvas tablet:h-97.5 phone:h-75 phone:order-1"
+          >
             <Image
               className="[filter:saturate(0.55)] object-[50%_50%]"
               src="/images/yoona-team.jpg"
@@ -201,7 +204,7 @@ export default function Home() {
               ANNA FRANZISKA MICHEL / CEO & CO-FOUNDER
             </span>
           </div>
-          <div className="about-copy phone:order-0">
+          <div data-motion="reveal" className="about-copy phone:order-0">
             <p
               className={`${eyebrow} gap-2.25 text-[10px] tracking-[1.7px] mb-6 tablet:text-[8px] phone:text-[7px] phone:mb-4.25`}
             >
@@ -238,6 +241,7 @@ export default function Home() {
         <section
           className={`${pageWidth} resources-section px-13.75 py-10 flex items-center bg-white border border-line rounded-[5px] relative overflow-hidden gap-17.5 laptop:px-10 laptop:py-8.75 laptop:gap-11.25 tablet:p-7.5 tablet:gap-8.75 phone:items-start phone:gap-6 phone:flex-col`}
           id="resources"
+          data-motion="reveal"
         >
           <div className="resource-art" aria-hidden="true">
             <Image
@@ -284,6 +288,7 @@ export default function Home() {
         <section
           className="cta-section section-space pt-30 pb-26.25 flex flex-col items-center text-center laptop:py-20 tablet:py-16.25 phone:px-5"
           id="contact"
+          data-motion="reveal"
         >
           <p
             className={`${eyebrow} gap-2.25 text-[8px] tracking-[1.7px] mb-7 phone:text-[6px] phone:tracking-[1.2px] phone:mb-5.75`}
@@ -314,146 +319,6 @@ export default function Home() {
           </a>
         </section>
       </main>
-      <footer className="footer bg-footer text-[#ecefe3] pt-13.75 phone:pt-9.5">
-        <div
-          className={`${pageWidth} footer-top flex justify-between gap-22.5 pb-16.25 tablet:gap-12.5 tablet:pb-11.25 phone:gap-8.75 phone:pb-9 phone:flex-col`}
-        >
-          <div className="phone:flex phone:justify-between phone:items-center">
-            <a
-              className="wordmark footer-logo inline-block"
-              href="#"
-              aria-label="Yoona home"
-            >
-              <YoonaLogo className="w-48 tablet:w-40 phone:w-36" light />
-            </a>
-            <p className="text-[11px] leading-[1.7] text-[#a8ae9c] mt-5.5 phone:m-0 phone:text-[9px]">
-              Not just any agent.
-              <br />
-              Your next advantage.
-            </p>
-          </div>
-          <div className="footer-links flex gap-22.5 pt-1.25 laptop:gap-11.25 tablet:gap-7.5 phone:gap-3 phone:justify-between">
-            <div className="flex flex-col gap-3.25 phone:gap-3">
-              <span className="text-[7px] tracking-[1.3px] text-[#8f9981] mb-2 phone:text-[6px] phone:tracking-[0.8px]">
-                EXPLORE
-              </span>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="#platform"
-              >
-                The platform
-              </a>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="#agents"
-              >
-                Popular agents
-              </a>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="#teams"
-              >
-                For your team
-              </a>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="#about"
-              >
-                Our story
-              </a>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="#leadership"
-              >
-                Leadership & team
-              </a>
-            </div>
-            <div className="flex flex-col gap-3.25 phone:gap-3">
-              <span className="text-[7px] tracking-[1.3px] text-[#8f9981] mb-2 phone:text-[6px] phone:tracking-[0.8px]">
-                GET CONNECTED
-              </span>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="https://www.yoona.ai/demo"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Book a demo{" "}
-                <Icon className="size-2.75 phone:size-2.25" name="diagonal" />
-              </a>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="https://design.yoona.ai/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Log in{" "}
-                <Icon className="size-2.75 phone:size-2.25" name="diagonal" />
-              </a>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="mailto:support@yoona.ai"
-              >
-                Get in touch{" "}
-                <Icon className="size-2.75 phone:size-2.25" name="diagonal" />
-              </a>
-            </div>
-            <div className="flex flex-col gap-3.25 phone:gap-3">
-              <span className="text-[7px] tracking-[1.3px] text-[#8f9981] mb-2 phone:text-[6px] phone:tracking-[0.8px]">
-                KEEP EXPLORING
-              </span>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="https://www.yoona.ai/whitepaper"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Whitepaper
-              </a>
-              <Link
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="/press"
-              >
-                Press
-              </Link>
-              <a
-                className="text-[10px] flex items-center gap-2.5 text-[#c7cebc] tablet:text-[9px] phone:text-[8px] phone:gap-1 hover:text-accent"
-                href="https://www.linkedin.com/company/yoona-agents"
-                target="_blank"
-                rel="noreferrer"
-              >
-                LinkedIn{" "}
-                <Icon className="size-2.75 phone:size-2.25" name="diagonal" />
-              </a>
-            </div>
-          </div>
-        </div>
-        <div
-          className={`${pageWidth} footer-bottom py-5 flex justify-between gap-5 border-t border-t-[#454b3c] text-[8px] text-[#8e9781] tablet:gap-3.75 tablet:text-[7px] phone:gap-3.5 phone:flex-col`}
-        >
-          <span>© 2026 yoona.ai. Made for what’s next.</span>
-          <div className="flex gap-6.5 items-center tablet:gap-3.75 phone:gap-4.5 phone:flex-wrap">
-            <a
-              href="https://www.yoona.ai/impressum"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Impressum
-            </a>
-            <a
-              href="https://www.yoona.ai/terms"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Terms & conditions
-            </a>
-            <span>
-              Berlin, with possibility.{" "}
-              <span className="tiny-dot inline-block size-1.25 rounded-full bg-[#9cae70] ml-1.75 align-middle" />
-            </span>
-          </div>
-        </div>
-      </footer>
     </>
   );
 }

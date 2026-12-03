@@ -1,6 +1,16 @@
-# Yoona landing page
+# Yoona website
 
-A responsive landing, about page, and press journal built with Next.js 16, React 19, and Tailwind CSS 4. Available at `/`, `/about`, and `/press`.
+A responsive website built with Next.js 16, React 19, and Tailwind CSS 4. The homepage, platform, teams, story, resources, and press pages share one header and footer.
+
+| Route           | Content                                                          |
+| --------------- | ---------------------------------------------------------------- |
+| `/`             | Homepage and product overview                                    |
+| `/platform`     | Build, Decide, and Handoff previews, plus the agent showcase     |
+| `/teams`        | Interactive content for creative, merchandising, and brand teams |
+| `/about`        | Founder story and leadership/team profiles                       |
+| `/resources`    | Journal, whitepaper, Yoonaverse, and newsletter entry points     |
+| `/press`        | Journal and press coverage                                       |
+| `/press/[slug]` | Individual article summaries                                     |
 
 ## Run locally
 
@@ -9,7 +19,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000/about.
+Open http://localhost:3000.
 
 ## Production
 
@@ -28,16 +38,29 @@ npm start
 - Audience-specific content for creative, merchandising, and brand teams.
 - About, whitepaper, demo, and contact sections using Yoona’s existing destinations.
 - Leadership and team profiles with all eight published names, roles, and official portraits from Yoona’s About page.
-- Responsive navigation with Escape-to-close support, visible focus states, and a skip link.
-- A grayscale press journal at `/press`, with floating article-image cards, pause/resume controls, category filters, search, a founder feature, and a downloadable founder story. Six articles have their own reading pages at `/press/[slug]`, with original editorial summaries and links to the source reporting. The dates belong to the original coverage.
+- Shared navigation to actual pages, active-page indicators (including Journal & press on article pages), mobile menu with Escape-to-close and focus return, visible focus states, and a skip link.
+- A press journal at `/press`, with full-color floating article-image cards, pause/resume controls, category filters, search, a founder feature, and a downloadable founder story. Six articles have their own reading pages at `/press/[slug]`, with original editorial summaries and links to the source reporting. The dates belong to the original coverage.
+- A Yoonaverse explainer with a clearly dated archive image and a link to the event recap.
+- The existing HubSpot newsletter form from Yoona’s live press page, preserving its fields, consent, validation, and confirmation flow. No additional backend credentials are needed; a link to the original signup remains available if the embed is blocked.
+- One detailed footer in the root layout for every page, with consistent navigation and prominent Yoona text at the bottom.
+- Scroll motion inspired by Raspberry’s public site: eased desktop wheel scrolling, staggered entrance reveals, gentle editorial image drift, and outward movement of the press hero cards. The desktop agent showcase stays pinned while scrolling through its three agents, with crossfading screenshots and working manual/keyboard controls. Touch scrolling remains native; reduced motion restores a static layout.
 
 ## Main files
 
 - `app/page.tsx`: page content and sections.
-- `app/components/landing.tsx`: navigation, collage, and interactive sections.
+- `app/components/header.tsx`: shared header and responsive page navigation.
+- `app/components/navigation.ts`: primary page labels and destinations.
+- `app/components/icons.tsx`: shared icons for header and page content.
+- `app/components/page-sections.tsx`: shared introductions and calls to action for dedicated pages.
+- `app/components/landing.tsx`: collage and interactive platform/audience sections.
+- `app/platform/page.tsx`, `app/teams/page.tsx`, `app/about/page.tsx`, `app/resources/page.tsx`: dedicated page content and metadata.
 - `app/components/team.tsx`: leadership and team profiles, rendered on the server.
+- `app/components/footer.tsx`: shared site footer, rendered once by `app/layout.tsx`.
+- `app/components/scroll-motion.tsx`: shared Lenis scrolling, entrance reveals, and editorial image movement.
+- `app/components/use-scroll-story.ts`: desktop pinned agent chapters and manual navigation.
 - `app/press/page.tsx`: press journal, founder feature, and media contact.
 - `app/press/journal.tsx`: floating cards, search, and category filters.
+- `app/press/newsletter.tsx`: original HubSpot newsletter embed with loading and fallback states.
 - `app/press/articles.ts`: article copy, publication dates, source links, and image credits.
 - `app/press/[slug]/page.tsx`: individual article reading pages.
 - `app/components/styles.ts`: shared Tailwind recipes for containers, headings, section spacing, labels, and links.

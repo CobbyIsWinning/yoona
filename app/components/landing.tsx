@@ -2,9 +2,13 @@
 
 import { pageWidth, eyebrow, textLink, sectionHeading } from "./styles";
 import { YoonaLogo } from "./brand";
+import { Icon } from "./icons";
+export { Icon } from "./icons";
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import { useScrollStory } from "./use-scroll-story";
+import { scrollToPosition } from "./scroll-motion";
 
 function useReducedMotion() {
   const [reducedMotion, setReducedMotion] = useState(false);
@@ -16,174 +20,6 @@ function useReducedMotion() {
     return () => media.removeEventListener("change", update);
   }, []);
   return reducedMotion;
-}
-
-export function Icon({
-  name = "arrow",
-  className = "size-5",
-}: {
-  name?: string;
-  className?: string;
-}) {
-  const paths: Record<string, React.ReactNode> = {
-    arrow: <path d="M4 12h15M13 6l6 6-6 6" />,
-    diagonal: <path d="M6 18 18 6M6 6h12v12" />,
-    down: <path d="M12 4v16M6 14l6 6 6-6" />,
-    layers: <path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5" />,
-    spark: (
-      <>
-        <path d="M12 2v5m0 10v5M2 12h5m10 0h5M5 5l3.5 3.5m7 7L19 19M5 19l3.5-3.5m7-7L19 5" />
-        <circle cx="12" cy="12" r="3" />
-      </>
-    ),
-    orbit: (
-      <>
-        <circle cx="12" cy="12" r="8.5" />
-        <ellipse cx="12" cy="12" rx="4" ry="8.5" transform="rotate(45 12 12)" />
-        <path d="M4 9h16M4 15h16" />
-      </>
-    ),
-    check: <path d="m5 12 4 4L19 6" />,
-    grid: (
-      <>
-        <rect x="3" y="3" width="7" height="7" rx="1" />
-        <rect x="14" y="3" width="7" height="7" rx="1" />
-        <rect x="3" y="14" width="7" height="7" rx="1" />
-        <rect x="14" y="14" width="7" height="7" rx="1" />
-      </>
-    ),
-    menu: <path d="M4 7h16M4 12h16M4 17h16" />,
-    close: <path d="m6 6 12 12M6 18 18 6" />,
-    pause: <path d="M8 5v14M16 5v14" />,
-    play: <path d="m9 5 10 7-10 7V5Z" />,
-  };
-  return (
-    <svg
-      className={`icon shrink-0 ${className}`}
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      {paths[name] || paths.arrow}
-    </svg>
-  );
-}
-
-export function Header() {
-  const [open, setOpen] = useState(false);
-  useEffect(() => {
-    if (!open) return;
-    const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
-    };
-    window.addEventListener("keydown", closeOnEscape);
-    return () => window.removeEventListener("keydown", closeOnEscape);
-  }, [open]);
-  return (
-    <>
-      <a
-        className="skip-link p-3 fixed z-100 top-2.5 left-2.5 transform-[translateY(-150%)] bg-accent focus:transform-[translateY(0)]"
-        href="#main"
-      >
-        Skip to content
-      </a>
-      <header className="header sticky top-0 z-40 bg-[#ffffffed] backdrop-blur-[20px] border-b border-b-line">
-        <div
-          className={`${pageWidth} header-inner h-22 flex items-center justify-between gap-10 laptop:h-19.5 laptop:gap-6.25 tablet:h-18 phone:h-17.5 phone:gap-3`}
-        >
-          <a
-            className="wordmark block shrink-0"
-            href="#"
-            aria-label="Yoona home"
-            onClick={() => setOpen(false)}
-          >
-            <YoonaLogo
-              className="w-44 tablet:w-40 phone:w-[clamp(100px,28vw,156px)]"
-              preload
-            />
-          </a>
-          <nav
-            id="main-navigation"
-            className={`main-nav flex gap-8 ml-15 laptop:gap-5.5 laptop:ml-0 tablet:gap-4.5 phone:px-6.25 phone:hidden phone:absolute phone:left-0 phone:right-0 phone:top-17.5 phone:bg-background phone:pt-6.25 phone:pb-7.5 phone:border-b phone:border-b-line phone:shadow-[0_8px_16px_#252a1a08] phone:[&.is-open]:flex phone:[&.is-open]:flex-col phone:[&.is-open]:gap-5.75 ${open ? "is-open" : ""}`}
-            aria-label="Main navigation"
-          >
-            <a
-              className="text-[12px] [transition:color_0.2s] tablet:text-[10px] phone:text-[15px] hover:text-[#738b36]"
-              href="#platform"
-              onClick={() => setOpen(false)}
-            >
-              The platform
-            </a>
-            <a
-              className="text-[12px] [transition:color_0.2s] tablet:text-[10px] phone:text-[15px] hover:text-[#738b36]"
-              href="#teams"
-              onClick={() => setOpen(false)}
-            >
-              For your team
-            </a>
-            <a
-              className="text-[12px] [transition:color_0.2s] tablet:text-[10px] phone:text-[15px] hover:text-[#738b36]"
-              href="#about"
-              onClick={() => setOpen(false)}
-            >
-              Our story
-            </a>
-            <a
-              className="text-[12px] [transition:color_0.2s] tablet:text-[10px] phone:text-[15px] hover:text-[#738b36]"
-              href="#resources"
-              onClick={() => setOpen(false)}
-            >
-              Resources
-            </a>
-            <a
-              className="mobile-login text-[12px] [transition:color_0.2s] hidden tablet:text-[10px] phone:text-[12px] phone:flex phone:gap-2 phone:items-center phone:text-[#7b856a] hover:text-[#738b36]"
-              href="https://design.yoona.ai/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Log in <Icon className="size-5 phone:size-3.5" name="diagonal" />
-            </a>
-          </nav>
-          <div className="header-actions flex items-center gap-7 laptop:gap-5 tablet:gap-3">
-            <a
-              className="login-link flex items-center gap-1.75 text-[12px] tablet:hidden"
-              href="https://design.yoona.ai/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Log in <Icon className="size-3.75" name="diagonal" />
-            </a>
-            <a
-              className="button button-dark nav-demo whitespace-nowrap px-4.5 py-3.25 inline-flex items-center justify-center gap-6.5 rounded-[5px] text-[13px] [transition:background_0.2s,transform_0.2s] bg-foreground text-white tablet:px-3.5 tablet:py-2.75 tablet:gap-4 tablet:text-[11px] phone:px-3.25 phone:py-2.5 phone:text-[10px] hover:transform-[translateY(-2px)] hover:bg-[#414141]"
-              href="https://www.yoona.ai/demo"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Request demo <Icon className="size-4.25 phone:size-3.75" />
-            </a>
-            <button
-              className="menu-toggle hidden phone:p-1 phone:grid phone:place-items-center phone:bg-transparent"
-              aria-label={open ? "Close navigation" : "Open navigation"}
-              aria-expanded={open}
-              aria-controls="main-navigation"
-              onClick={() => setOpen(!open)}
-            >
-              <Icon
-                className="size-5 phone:size-5.5"
-                name={open ? "close" : "menu"}
-              />
-            </button>
-          </div>
-        </div>
-      </header>
-    </>
-  );
 }
 
 type FashionLook = {
@@ -296,13 +132,13 @@ export function FashionCollage() {
             onFocusCapture={() => focusImage(index)}
           >
             <button
-              className="fashion-gallery-select p-0 block w-full border-0 rounded-[5px] bg-transparent"
+              className="fashion-gallery-select p-0 block w-full border-0 rounded-3xl bg-transparent"
               aria-label={`Focus fashion image ${index + 1}`}
               aria-pressed={focusedImage === index}
               onClick={() => focusImage(index)}
             >
               <div
-                className={`fashion-gallery-photo relative h-[clamp(260px,28vw,380px)] overflow-hidden rounded-[5px] [filter:blur(2.2px)] opacity-50 transform-[scale(0.94)] [transition:filter_0.3s_ease,opacity_0.3s_ease,transform_0.3s_ease,box-shadow_0.3s_ease] phone:h-60 in-[figure.is-focused]:filter-none in-[figure.is-focused]:opacity-100 in-[figure.is-focused]:transform-[scale(1.035)] in-[figure.is-focused]:shadow-[0_16px_35px_#24242420] ${item.flatlay ? "is-flatlay" : ""}`}
+                className={`fashion-gallery-photo relative h-[clamp(260px,28vw,380px)] overflow-hidden rounded-3xl [filter:blur(2.2px)] opacity-50 transform-[scale(0.94)] [transition:filter_0.3s_ease,opacity_0.3s_ease,transform_0.3s_ease,box-shadow_0.3s_ease] phone:h-60 in-[figure.is-focused]:filter-none in-[figure.is-focused]:opacity-100 in-[figure.is-focused]:transform-[scale(1.035)] in-[figure.is-focused]:shadow-[0_16px_35px_#24242420] ${item.flatlay ? "is-flatlay" : ""}`}
                 style={{
                   backgroundColor:
                     item.backdrop || (item.flatlay ? "#e9e1ce" : "#f5f5f5"),
@@ -445,14 +281,12 @@ export function ScrollBelt() {
     }
     const stickyTop = parseFloat(getComputedStyle(stage).top) || 0;
     const travel = section.offsetHeight - stage.offsetHeight;
-    window.scrollTo({
-      top:
-        window.scrollY +
+    scrollToPosition(
+      window.scrollY +
         section.getBoundingClientRect().top -
         stickyTop +
         travel * (index / (colourways.length - 1)),
-      behavior: "smooth",
-    });
+    );
   };
 
   return (
@@ -651,7 +485,7 @@ function BuildFilm() {
       </figcaption>
       <div className="build-film-player min-w-0">
         <video
-          className="block w-full aspect-[16/9] bg-[#dad7ce] object-contain rounded-[4px]"
+          className="block w-full aspect-[16/9] bg-[#dad7ce] object-contain rounded-2xl"
           ref={videoRef}
           controls
           muted
@@ -790,7 +624,7 @@ export function Workflow() {
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const item = workflows[active];
   return (
-    <div className="workflow">
+    <div data-motion="reveal" className="workflow">
       <div
         className="workflow-tabs grid grid-cols-[repeat(3,1fr)] border-b border-b-line gap-8.5 tablet:gap-5 phone:gap-3.75"
         role="tablist"
@@ -1019,6 +853,10 @@ export function PopularAgents() {
   const [active, setActive] = useState(1);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const agent = popularAgents[active];
+  const { storyRef, stageRef, selectChapter } = useScrollStory(
+    popularAgents.length,
+    setActive,
+  );
 
   return (
     <section
@@ -1026,7 +864,10 @@ export function PopularAgents() {
       id="agents"
       aria-labelledby="agents-heading"
     >
-      <div className={`${sectionHeading} mb-9.5 phone:mb-6`}>
+      <div
+        data-motion="reveal"
+        className={`${sectionHeading} mb-9.5 phone:mb-6`}
+      >
         <div>
           <p
             className={`${eyebrow} gap-2.25 text-[10px] tracking-[1.7px] mb-4.75 tablet:text-[8px] tablet:mb-4 phone:text-[7px] phone:tracking-[1.3px]`}
@@ -1048,142 +889,164 @@ export function PopularAgents() {
           improve.
         </p>
       </div>
-      <div className="agents-layout grid grid-cols-[0.85fr_1.65fr] gap-12 items-start laptop:grid-cols-[0.95fr_1.55fr] laptop:gap-8 tablet:grid-cols-[0.95fr_1.5fr] tablet:gap-5.75 phone:grid-cols-[1fr] phone:gap-7.25">
-        <div className="agents-sidebar min-w-0">
-          <div
-            className="agent-tabs flex flex-col gap-2 phone:gap-1.5"
-            role="tablist"
-            aria-label="Explore Yoona’s popular agents"
-            aria-orientation="vertical"
-          >
-            {popularAgents.map((item, index) => (
-              <button
-                key={item.name}
-                ref={(element) => {
-                  tabRefs.current[index] = element;
-                }}
-                className={`agent-tab px-4 py-6 flex items-center gap-3.75 w-full bg-transparent border border-t-transparent border-r-transparent border-b-line border-l-transparent rounded-[3px] text-left [transition:background_0.2s] laptop:px-3 laptop:py-5.25 laptop:gap-2.75 tablet:px-2.5 tablet:py-4.5 tablet:gap-2.25 phone:px-3.5 phone:py-4 phone:gap-3.25 [&.active]:bg-white [&.active]:border-[#d4d4d4] [&.active]:shadow-[inset_3px_0_0_var(--color-foreground)] ${active === index ? "active" : ""}`}
-                id={`agent-tab-${index}`}
-                role="tab"
-                aria-selected={active === index}
-                aria-controls="popular-agent-panel"
-                tabIndex={active === index ? 0 : -1}
-                onClick={() => setActive(index)}
-                onKeyDown={(event) => {
-                  if (
-                    !["ArrowUp", "ArrowDown", "Home", "End"].includes(event.key)
-                  )
-                    return;
-                  event.preventDefault();
-                  const next =
-                    event.key === "Home"
-                      ? 0
-                      : event.key === "End"
-                        ? popularAgents.length - 1
-                        : (active +
-                            (event.key === "ArrowDown"
-                              ? 1
-                              : popularAgents.length - 1)) %
-                          popularAgents.length;
-                  setActive(next);
-                  tabRefs.current[next]?.focus();
-                }}
-              >
-                <span className="agent-tab-index font-mono text-[8px] text-[#879176] tablet:text-[7px]">
-                  0{index + 1}
-                </span>
-                <span className="agent-tab-label flex flex-col gap-2 flex-1 min-w-0 phone:gap-1">
-                  <strong className="text-[15px] font-normal tracking-[-0.35px] laptop:text-[13px] tablet:text-[12px] tablet:leading-[1.4] phone:text-[14px]">
-                    {item.name}
-                  </strong>
-                  <small className="text-[9px] text-[#7c8471] laptop:text-[8px] tablet:leading-[1.6] phone:text-[9px]">
-                    {item.focus}
-                  </small>
-                </span>
-                <Icon
-                  className="size-3.75 text-[#848d75] [transition:transform_0.2s] transform-[rotate(-45deg)] laptop:size-3.25 tablet:size-3 in-[.agent-tab.active]:transform-[rotate(0)] in-[.agent-tab.active]:text-[#4f6039]"
-                  name="arrow"
-                />
-              </button>
-            ))}
-          </div>
-          <a
-            className={`${textLink} gap-7 text-[11px] mt-6 phone:text-[10px] phone:mt-4.75`}
-            href="https://www.yoona.ai/demo"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Request demo <Icon className="size-5" name="arrow" />
-          </a>
-          <a
-            className="agent-source flex items-center gap-1.75 w-fit mt-5 text-[9px] text-[#7b8370] phone:inline-flex phone:mt-0 phone:text-[8px] phone:ml-5.5 hover:underline"
-            href="https://www.yoona.ai/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Explore on yoona.ai <Icon className="size-3" name="diagonal" />
-          </a>
-        </div>
+      <div ref={storyRef} className="agent-scroll-story">
         <div
-          className="agent-panel min-w-0"
-          id="popular-agent-panel"
-          role="tabpanel"
-          aria-labelledby={`agent-tab-${active}`}
-          tabIndex={0}
+          ref={stageRef}
+          className="agents-layout agent-scroll-stage grid grid-cols-[0.85fr_1.65fr] gap-12 items-start laptop:grid-cols-[0.95fr_1.55fr] laptop:gap-8 tablet:grid-cols-[0.95fr_1.5fr] tablet:gap-5.75 phone:grid-cols-[1fr] phone:gap-7.25"
         >
-          <a
-            className="agent-example-link block"
-            href={agent.image}
-            target="_blank"
-            rel="noreferrer"
-            aria-label={`View ${agent.example.toLowerCase()} screenshot at full size`}
-          >
-            <div className="agent-screenshot relative aspect-[16/10] border border-[#e0e2d8] rounded-[4px] bg-white overflow-hidden">
-              <Image
-                className="p-3.25 object-contain tablet:p-2 phone:p-1.75"
-                src={agent.image}
-                alt={agent.alt}
-                fill
-                sizes="(max-width: 700px) 100vw, 60vw"
-              />
-            </div>
-            <div className="agent-example-caption flex justify-between items-start gap-3.75 mt-3 text-[#777e6e]">
-              <span className="flex-1 min-w-0 text-[7px] leading-[1.7] tracking-[0.65px] phone:text-[6px] phone:tracking-[0.3px]">
-                PLATFORM EXAMPLE · {agent.example}
-              </span>
-              <span className="inline-flex items-center gap-1.5 text-[8px] whitespace-nowrap phone:text-[7px] in-[.agent-example-link:hover]:underline">
-                View full size <Icon className="size-2.75" name="diagonal" />
-              </span>
-            </div>
-          </a>
-          <div
-            className="agent-details mt-7 animate-[fade-in_0.3s_ease] phone:mt-6"
-            key={agent.name}
-          >
-            <h3 className="text-[27px] font-normal tracking-[-1px] leading-[1.25] tablet:text-[24px] phone:text-[26px]">
-              {agent.name}
-            </h3>
-            <p className="max-w-170 text-[15px] leading-[1.8] text-copy mt-3.5 tablet:text-[14px]">
-              {agent.description}
-            </p>
-            <span className="agent-analysis-label block mt-6 text-[7px] tracking-[1.3px] text-[#7b846c] phone:mt-5.25">
-              WHAT IT ANALYSES
-            </span>
-            <ul className="agent-analysis mx-0 p-0 flex flex-wrap gap-1.75 list-none mt-2.75 mb-0">
-              {agent.analysis.map((item) => (
-                <li
-                  className="px-2.5 py-1.75 border border-[#dfe4d4] rounded-[3px] text-[9px] text-[#6d775d] bg-white tablet:px-2 tablet:py-1.5 tablet:text-[8px]"
-                  key={item}
+          <div className="agents-sidebar min-w-0">
+            <div
+              className="agent-tabs flex flex-col gap-2 phone:gap-1.5"
+              role="tablist"
+              aria-label="Explore Yoona’s popular agents"
+              aria-orientation="vertical"
+            >
+              {popularAgents.map((item, index) => (
+                <button
+                  key={item.name}
+                  ref={(element) => {
+                    tabRefs.current[index] = element;
+                  }}
+                  className={`agent-tab px-4 py-6 flex items-center gap-3.75 w-full bg-transparent border border-t-transparent border-r-transparent border-b-line border-l-transparent rounded-[3px] text-left [transition:background_0.2s] laptop:px-3 laptop:py-5.25 laptop:gap-2.75 tablet:px-2.5 tablet:py-4.5 tablet:gap-2.25 phone:px-3.5 phone:py-4 phone:gap-3.25 [&.active]:bg-white [&.active]:border-[#d4d4d4] [&.active]:shadow-[inset_3px_0_0_var(--color-foreground)] ${active === index ? "active" : ""}`}
+                  id={`agent-tab-${index}`}
+                  role="tab"
+                  aria-selected={active === index}
+                  aria-controls="popular-agent-panel"
+                  tabIndex={active === index ? 0 : -1}
+                  onClick={() => selectChapter(index)}
+                  onKeyDown={(event) => {
+                    if (
+                      !["ArrowUp", "ArrowDown", "Home", "End"].includes(
+                        event.key,
+                      )
+                    )
+                      return;
+                    event.preventDefault();
+                    const next =
+                      event.key === "Home"
+                        ? 0
+                        : event.key === "End"
+                          ? popularAgents.length - 1
+                          : (active +
+                              (event.key === "ArrowDown"
+                                ? 1
+                                : popularAgents.length - 1)) %
+                            popularAgents.length;
+                    selectChapter(next);
+                    tabRefs.current[next]?.focus();
+                  }}
                 >
-                  {item}
-                </li>
+                  <span className="agent-tab-index font-mono text-[8px] text-[#879176] tablet:text-[7px]">
+                    0{index + 1}
+                  </span>
+                  <span className="agent-tab-label flex flex-col gap-2 flex-1 min-w-0 phone:gap-1">
+                    <strong className="text-[15px] font-normal tracking-[-0.35px] laptop:text-[13px] tablet:text-[12px] tablet:leading-[1.4] phone:text-[14px]">
+                      {item.name}
+                    </strong>
+                    <small className="text-[9px] text-[#7c8471] laptop:text-[8px] tablet:leading-[1.6] phone:text-[9px]">
+                      {item.focus}
+                    </small>
+                  </span>
+                  <Icon
+                    className="size-3.75 text-[#848d75] [transition:transform_0.2s] transform-[rotate(-45deg)] laptop:size-3.25 tablet:size-3 in-[.agent-tab.active]:transform-[rotate(0)] in-[.agent-tab.active]:text-[#4f6039]"
+                    name="arrow"
+                  />
+                </button>
               ))}
-            </ul>
-            <div className="agent-outcome py-0.75 flex items-start gap-2.5 mt-5.5 border-l-[2px] border-l-[#a0b17f] pr-0 pl-3.25 phone:mt-4.75">
-              <Icon className="size-3.25 text-[#7f9460] mt-0.5" name="check" />
-              <p className="text-[11px] leading-[1.75] text-[#58644a] tablet:text-[10px] phone:text-[11px]">
-                {agent.outcome}
+            </div>
+            <div className="agent-story-cue hidden mt-7" aria-hidden="true">
+              <p className="mb-3 text-[10px] tracking-[0.12em] text-[#7b8370]">
+                SCROLL TO EXPLORE THE AGENTS
               </p>
+              <div className="h-0.5 overflow-hidden rounded-full bg-[#e1e5d9]">
+                <span className="block h-full bg-[#91a354] [width:var(--story-progress,0%)]" />
+              </div>
+            </div>
+            <a
+              className={`${textLink} gap-7 text-[11px] mt-6 phone:text-[10px] phone:mt-4.75`}
+              href="https://www.yoona.ai/demo"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Request demo <Icon className="size-5" name="arrow" />
+            </a>
+            <a
+              className="agent-source flex items-center gap-1.75 w-fit mt-5 text-[9px] text-[#7b8370] phone:inline-flex phone:mt-0 phone:text-[8px] phone:ml-5.5 hover:underline"
+              href="https://www.yoona.ai/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Explore on yoona.ai <Icon className="size-3" name="diagonal" />
+            </a>
+          </div>
+          <div
+            className="agent-panel min-w-0"
+            id="popular-agent-panel"
+            role="tabpanel"
+            aria-labelledby={`agent-tab-${active}`}
+            tabIndex={0}
+          >
+            <a
+              className="agent-example-link block"
+              href={agent.image}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`View ${agent.example.toLowerCase()} screenshot at full size`}
+            >
+              <div className="agent-screenshot relative aspect-[16/10] border border-[#e0e2d8] rounded-2xl bg-white overflow-hidden">
+                {popularAgents.map((item, index) => (
+                  <Image
+                    key={item.image}
+                    className={`p-3.25 object-contain transition-[opacity,transform] duration-700 ease-out tablet:p-2 phone:p-1.75 ${active === index ? "opacity-100 translate-y-0" : "opacity-0 translate-y-3"}`}
+                    src={item.image}
+                    alt={item.alt}
+                    aria-hidden={active !== index}
+                    fill
+                    sizes="(max-width: 700px) 100vw, 60vw"
+                  />
+                ))}
+              </div>
+              <div className="agent-example-caption flex justify-between items-start gap-3.75 mt-3 text-[#777e6e]">
+                <span className="flex-1 min-w-0 text-[7px] leading-[1.7] tracking-[0.65px] phone:text-[6px] phone:tracking-[0.3px]">
+                  PLATFORM EXAMPLE · {agent.example}
+                </span>
+                <span className="inline-flex items-center gap-1.5 text-[8px] whitespace-nowrap phone:text-[7px] in-[.agent-example-link:hover]:underline">
+                  View full size <Icon className="size-2.75" name="diagonal" />
+                </span>
+              </div>
+            </a>
+            <div
+              className="agent-details mt-7 animate-[fade-in_0.3s_ease] phone:mt-6"
+              key={agent.name}
+            >
+              <h3 className="text-[27px] font-normal tracking-[-1px] leading-[1.25] tablet:text-[24px] phone:text-[26px]">
+                {agent.name}
+              </h3>
+              <p className="max-w-170 text-[15px] leading-[1.8] text-copy mt-3.5 tablet:text-[14px]">
+                {agent.description}
+              </p>
+              <span className="agent-analysis-label block mt-6 text-[7px] tracking-[1.3px] text-[#7b846c] phone:mt-5.25">
+                WHAT IT ANALYSES
+              </span>
+              <ul className="agent-analysis mx-0 p-0 flex flex-wrap gap-1.75 list-none mt-2.75 mb-0">
+                {agent.analysis.map((item) => (
+                  <li
+                    className="px-2.5 py-1.75 border border-[#dfe4d4] rounded-[3px] text-[9px] text-[#6d775d] bg-white tablet:px-2 tablet:py-1.5 tablet:text-[8px]"
+                    key={item}
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <div className="agent-outcome py-0.75 flex items-start gap-2.5 mt-5.5 border-l-[2px] border-l-[#a0b17f] pr-0 pl-3.25 phone:mt-4.75">
+                <Icon
+                  className="size-3.25 text-[#7f9460] mt-0.5"
+                  name="check"
+                />
+                <p className="text-[11px] leading-[1.75] text-[#58644a] tablet:text-[10px] phone:text-[11px]">
+                  {agent.outcome}
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -1247,10 +1110,14 @@ export function Audience() {
         ))}
       </div>
       <div
+        data-motion="stagger"
         className="audience-panel grid grid-cols-[1fr_1fr] gap-21.25 items-center laptop:gap-11.25 tablet:gap-8.75 phone:grid-cols-[1fr] phone:gap-6.75"
         aria-live="polite"
       >
-        <div className="audience-image relative h-91.25 rounded-[4px] overflow-hidden tablet:h-82.5 phone:h-73.75">
+        <div
+          data-scroll-image
+          className="audience-image relative h-91.25 rounded-3xl overflow-hidden tablet:h-82.5 phone:h-73.75"
+        >
           <Image
             className="object-[50%_28%] [filter:saturate(0.6)]"
             src={item.image}

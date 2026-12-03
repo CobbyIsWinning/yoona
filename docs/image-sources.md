@@ -4,7 +4,7 @@ Images are stored locally in `public/images` so the page does not depend on remo
 
 ## Press journal
 
-The `/press` journal reworks selected coverage linked from https://www.yoona.ai/press, reviewed on 3 December 2026. Text consists of original editorial summaries, with source reporting linked on each reading page. Article dates refer to the original coverage. Images remain in their original colors on disk and are displayed in grayscale with CSS; Next Image generates responsive delivery sizes. Publication names in the press strip are text labels, not recreated logo assets.
+The `/press` journal reworks selected coverage linked from https://www.yoona.ai/press, reviewed on 3 December 2026. Text consists of original editorial summaries, with source reporting linked on each reading page. Article dates refer to the original coverage. Images are displayed in their original colors; Next Image generates responsive delivery sizes. Publication names in the press strip are text labels, not recreated logo assets. The Yoonaverse explainer reuses the event artwork below and identifies it as archival material from July 2023.
 
 | Local file             | Original article image                                                                                                                         |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -35,9 +35,10 @@ Design references: https://www.artiso.ai/ and https://www.sap.com/germany/index.
 ## Official Yoona branding
 
 - Branding assets were taken from the logo and favicon references on https://www.yoona.ai/about on 11 November 2026. The downloaded originals are stored locally without redrawing the artwork.
-- `public/images/brand/yoona-logo-white.png`: official 920 × 212 logo and tagline, https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/50cb52de-f236-42fe-b5cd-68e35e6d692b/New+Logo+White.png?format=original. The shared `YoonaLogo` component displays this asset in the header, footer, and illustrative workspace. A CSS brightness filter makes the white artwork readable on light surfaces; the footer uses the original colours.
+- The footer uses live text for both the small brand name and prominent bottom wordmark, as requested. It does not render a logo image.
+- `public/images/brand/yoona-logo-white.png`: official 920 × 212 logo and tagline, https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/50cb52de-f236-42fe-b5cd-68e35e6d692b/New+Logo+White.png?format=original. The shared `YoonaLogo` component displays this asset in the header and illustrative workspace. A CSS brightness filter makes the white artwork readable on light surfaces.
 - `app/icon.png` and `public/images/brand/yoona-mark.png`: official favicon artwork, https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/25b3725e-b243-4ba0-a65a-b68ac911da24/favicon.ico?format=original. The CDN delivers a PNG, retained as PNG for the browser icon and decorative brand mark.
-- The recreated text wordmarks, decorative “y.” glyph, and custom SVG favicon have been replaced by these official assets.
+- Headers, the illustrative workspace, and the favicon use official assets. The footer intentionally uses live text.
 
 ## Scroll belt and Build film
 
