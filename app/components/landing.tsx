@@ -333,7 +333,7 @@ export function ScrollBelt() {
                   key={colourway.name}
                   onClick={() => selectColourway(index)}
                   aria-pressed={active === index}
-                  className={`px-2.75 py-2.25 flex items-center gap-2 text-[10px] bg-transparent border border-transparent rounded-[30px] [transition:border-color_0.2s] tablet:px-2 tablet:py-1.75 tablet:gap-1.25 tablet:text-[8px] phone:px-2.5 phone:py-2 phone:gap-1.75 phone:text-[9px] [&.active]:border-[#9ca18e] ${active === index ? "active" : ""}`}
+                  className={`px-2.75 py-2.25 flex items-center gap-2 text-[10px] bg-transparent border border-transparent rounded-[30px] [transition:border-color_0.2s] tablet:px-2 tablet:py-1.75 tablet:gap-1.25 tablet:text-[8px] phone:px-2.5 phone:py-2 phone:gap-1.75 phone:text-[9px] [&.active]:border-selection-line [&.active]:bg-selection-soft [&.active]:text-selection-ink ${active === index ? "active" : ""}`}
                 >
                   <span
                     className="size-3.25 rounded-full border border-[#4b514a18] tablet:size-2.75"
@@ -636,7 +636,7 @@ export function Workflow() {
             ref={(el) => {
               tabRefs.current[i] = el;
             }}
-            className={`workflow-tab px-0 py-5.5 bg-transparent flex items-center gap-3.25 relative text-left text-[#717568] tablet:py-4.5 tablet:gap-2.5 phone:py-3.75 phone:gap-1.75 [&.active]:text-foreground after:content-[""] after:absolute after:bottom-[-1px] after:h-0.5 after:left-0 after:right-0 after:bg-transparent after:[transition:background_0.2s] [&.active]:after:bg-[#798c46] ${i === active ? "active" : ""}`}
+            className={`workflow-tab px-0 py-5.5 bg-transparent flex items-center gap-3.25 relative text-left text-[#717568] tablet:py-4.5 tablet:gap-2.5 phone:py-3.75 phone:gap-1.75 [&.active]:text-selection-ink [&.active]:bg-selection-soft hover:bg-selection-soft/50 after:content-[""] after:absolute after:bottom-[-1px] after:h-0.5 after:left-0 after:right-0 after:bg-transparent after:[transition:background_0.2s] [&.active]:after:bg-selection ${i === active ? "active" : ""}`}
             role="tab"
             id={`workflow-tab-${i}`}
             aria-controls="workflow-panel"
@@ -907,7 +907,7 @@ export function PopularAgents() {
                   ref={(element) => {
                     tabRefs.current[index] = element;
                   }}
-                  className={`agent-tab px-4 py-6 flex items-center gap-3.75 w-full bg-transparent border border-t-transparent border-r-transparent border-b-line border-l-transparent rounded-[3px] text-left [transition:background_0.2s] laptop:px-3 laptop:py-5.25 laptop:gap-2.75 tablet:px-2.5 tablet:py-4.5 tablet:gap-2.25 phone:px-3.5 phone:py-4 phone:gap-3.25 [&.active]:bg-white [&.active]:border-[#d4d4d4] [&.active]:shadow-[inset_3px_0_0_var(--color-foreground)] ${active === index ? "active" : ""}`}
+                  className={`agent-tab px-4 py-6 flex items-center gap-3.75 w-full bg-transparent border border-t-transparent border-r-transparent border-b-line border-l-transparent rounded-[3px] text-left [transition:background_0.2s] laptop:px-3 laptop:py-5.25 laptop:gap-2.75 tablet:px-2.5 tablet:py-4.5 tablet:gap-2.25 phone:px-3.5 phone:py-4 phone:gap-3.25 [&.active]:bg-selection-soft [&.active]:border-selection-line [&.active]:text-selection-ink [&.active]:shadow-[inset_3px_0_0_var(--color-selection)] hover:bg-selection-soft/50 ${active === index ? "active" : ""}`}
                   id={`agent-tab-${index}`}
                   role="tab"
                   aria-selected={active === index}
@@ -936,19 +936,19 @@ export function PopularAgents() {
                     tabRefs.current[next]?.focus();
                   }}
                 >
-                  <span className="agent-tab-index font-mono text-[8px] text-[#879176] tablet:text-[7px]">
+                  <span className="agent-tab-index font-mono text-[8px] text-[#879176] in-[.agent-tab.active]:text-selection-ink tablet:text-[7px]">
                     0{index + 1}
                   </span>
                   <span className="agent-tab-label flex flex-col gap-2 flex-1 min-w-0 phone:gap-1">
                     <strong className="text-[15px] font-normal tracking-[-0.35px] laptop:text-[13px] tablet:text-[12px] tablet:leading-[1.4] phone:text-[14px]">
                       {item.name}
                     </strong>
-                    <small className="text-[9px] text-[#7c8471] laptop:text-[8px] tablet:leading-[1.6] phone:text-[9px]">
+                    <small className="text-[9px] text-[#7c8471] in-[.agent-tab.active]:text-selection-ink laptop:text-[8px] tablet:leading-[1.6] phone:text-[9px]">
                       {item.focus}
                     </small>
                   </span>
                   <Icon
-                    className="size-3.75 text-[#848d75] [transition:transform_0.2s] transform-[rotate(-45deg)] laptop:size-3.25 tablet:size-3 in-[.agent-tab.active]:transform-[rotate(0)] in-[.agent-tab.active]:text-[#4f6039]"
+                    className="size-3.75 text-[#848d75] [transition:transform_0.2s] transform-[rotate(-45deg)] laptop:size-3.25 tablet:size-3 in-[.agent-tab.active]:transform-[rotate(0)] in-[.agent-tab.active]:text-selection-ink"
                     name="arrow"
                   />
                 </button>
@@ -958,8 +958,8 @@ export function PopularAgents() {
               <p className="mb-3 text-[10px] tracking-[0.12em] text-[#7b8370]">
                 SCROLL TO EXPLORE THE AGENTS
               </p>
-              <div className="h-0.5 overflow-hidden rounded-full bg-[#e1e5d9]">
-                <span className="block h-full bg-[#91a354] [width:var(--story-progress,0%)]" />
+              <div className="h-0.5 overflow-hidden rounded-full bg-selection-soft">
+                <span className="block h-full bg-selection [width:var(--story-progress,0%)]" />
               </div>
             </div>
             <a
@@ -1101,7 +1101,7 @@ export function Audience() {
           <button
             key={team.name}
             aria-pressed={active === i}
-            className={`px-4.75 py-3.25 flex items-center gap-7.5 rounded-[3px] border border-[#d4d8c8] bg-transparent text-[11px] [transition:background_0.2s] tablet:px-3 tablet:py-2.75 tablet:gap-3.75 tablet:text-[9px] phone:gap-3 phone:grow phone:last:grow-0 phone:justify-between [&.active]:bg-foreground [&.active]:text-white [&.active]:border-foreground ${active === i ? "active" : ""}`}
+            className={`px-4.75 py-3.25 flex items-center gap-7.5 rounded-[3px] border border-[#d4d8c8] bg-transparent text-[11px] [transition:background_0.2s] tablet:px-3 tablet:py-2.75 tablet:gap-3.75 tablet:text-[9px] phone:gap-3 phone:grow phone:last:grow-0 phone:justify-between [&.active]:bg-selection [&.active]:text-white [&.active]:border-selection hover:border-selection-line ${active === i ? "active" : ""}`}
             onClick={() => setActive(i)}
           >
             {team.name}

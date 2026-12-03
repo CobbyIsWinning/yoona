@@ -72,7 +72,7 @@ export default function AboutPage() {
           </p>
           <Link
             href="/press/from-fashion-designer-to-tech-founder"
-            className="mt-7 inline-flex rounded-full border border-[#a5ae94] px-6 py-3.5 text-sm transition-colors hover:bg-accent"
+            className="mt-7 inline-flex rounded-full border border-[#a5ae94] px-6 py-3.5 text-sm transition-colors hover:border-selection-line hover:bg-selection-soft hover:text-selection-ink"
           >
             Read the founder’s story
           </Link>

@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Reusable brand tokens; Tailwind generates utilities from these names. */
+/* Shared brand and interaction colors used by Tailwind utilities. */
 @theme inline {
   --color-background: #ffffff;
   --color-foreground: #242424;
@@ -8,6 +8,10 @@
   --color-muted: #74766d;
   --color-accent: #d6ed8b;
   --color-sage: #91a354;
+  --color-selection: #7952b3;
+  --color-selection-ink: #684397;
+  --color-selection-soft: #f0e9fa;
+  --color-selection-line: #cdb8e7;
   --color-line: #e4e4e4;
   --color-surface: #f7f7f7;
   --color-canvas: #f5f5f5;
@@ -54,7 +58,7 @@
   button:focus-visible,
   a:focus-visible,
   [tabindex]:focus-visible {
-    outline: 2px solid #6a812e;
+    outline: 2px solid var(--color-selection);
     outline-offset: 6px;
   }
   svg {
@@ -212,7 +216,7 @@
 
 /* The press collage uses a separate transform layer for gentle floating motion. */
 .press-shell :is(a, button, input):focus-visible {
-  outline: 2px solid #6a812e;
+  outline: 2px solid var(--color-selection);
   outline-offset: 5px;
 }
 .press-hero {

@@ -1,6 +1,6 @@
 # Yoona website
 
-A responsive website built with Next.js 16, React 19, and Tailwind CSS 4. The homepage, platform, teams, story, resources, and press pages share one header and footer.
+A responsive website built with Next.js 16, React 19, and Tailwind CSS 4. The homepage, platform, teams, story, resources, pricing, and press pages share one header and footer.
 
 | Route           | Content                                                          |
 | --------------- | ---------------------------------------------------------------- |
@@ -9,6 +9,7 @@ A responsive website built with Next.js 16, React 19, and Tailwind CSS 4. The ho
 | `/teams`        | Interactive content for creative, merchandising, and brand teams |
 | `/about`        | Founder story and leadership/team profiles                       |
 | `/resources`    | Journal, whitepaper, Yoonaverse, and newsletter entry points     |
+| `/pricing`      | Complete plans, monthly/yearly billing, and workflow overview    |
 | `/press`        | Journal and press coverage                                       |
 | `/press/[slug]` | Individual article summaries                                     |
 
@@ -45,6 +46,8 @@ npm start
 - One detailed footer in the root layout for every page, with consistent navigation and prominent Yoona text at the bottom.
 - Scroll motion inspired by Raspberry’s public site: eased desktop wheel scrolling, staggered entrance reveals, gentle editorial image drift, and outward movement of the press hero cards. The desktop agent showcase stays pinned while scrolling through its three agents, with crossfading screenshots and working manual/keyboard controls. Touch scrolling remains native; reduced motion restores a static layout.
 
+- A pricing page with four published Yoona plans, a highlighted Premium card, and a Pricing button in the shared footer. The supplied screenshot informs the card design only; monthly and annual prices, all plan inclusions, and terms were verified against https://www.yoona.ai/pricing on 3 December 2026. Signup and demo actions use the published destinations.
+
 ## Main files
 
 - `app/page.tsx`: page content and sections.
@@ -58,6 +61,7 @@ npm start
 - `app/components/footer.tsx`: shared site footer, rendered once by `app/layout.tsx`.
 - `app/components/scroll-motion.tsx`: shared Lenis scrolling, entrance reveals, and editorial image movement.
 - `app/components/use-scroll-story.ts`: desktop pinned agent chapters and manual navigation.
+- `app/pricing/page.tsx` and `app/pricing/plans.ts`: plan data, all inclusions, workflow details, and provider destinations; `app/pricing/pricing-cards.tsx` provides the monthly/yearly billing selector.
 - `app/press/page.tsx`: press journal, founder feature, and media contact.
 - `app/press/journal.tsx`: floating cards, search, and category filters.
 - `app/press/newsletter.tsx`: original HubSpot newsletter embed with loading and fallback states.

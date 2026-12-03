@@ -90,7 +90,7 @@ export default function ResourcesPage() {
                 {item.href.startsWith("/") ? (
                   <Link
                     href={item.href}
-                    className="inline-block border-b border-[#a3ac94] pb-1 text-sm hover:text-[#738b36]"
+                    className="inline-block border-b border-[#a3ac94] pb-1 text-sm hover:text-selection"
                   >
                     {item.action}
                   </Link>
@@ -99,7 +99,7 @@ export default function ResourcesPage() {
                     href={item.href}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-block border-b border-[#a3ac94] pb-1 text-sm hover:text-[#738b36]"
+                    className="inline-block border-b border-[#a3ac94] pb-1 text-sm hover:text-selection"
                   >
                     {item.action}
                   </a>

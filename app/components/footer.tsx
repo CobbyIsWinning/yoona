@@ -59,10 +59,18 @@ export function SiteFooter() {
           </p>
           <a
             href="mailto:support@yoona.ai"
-            className="mt-5 inline-block text-sm text-[#b8c0aa] underline decoration-[#626a55] underline-offset-5 hover:text-accent"
+            className="mt-5 inline-block text-sm text-[#b8c0aa] underline decoration-[#626a55] underline-offset-5 hover:text-selection-line"
           >
             support@yoona.ai
           </a>
+          <div className="mt-6">
+            <Link
+              href="/pricing"
+              className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#baa2e2] bg-[#daccf2] px-6 py-3 text-sm text-[#33283f] transition-colors hover:bg-[#e6dcf8]"
+            >
+              Pricing
+            </Link>
+          </div>
         </div>
         <nav
           aria-label="Footer navigation"
@@ -79,7 +87,7 @@ export function SiteFooter() {
                     {href.startsWith("/") ? (
                       <Link
                         href={href}
-                        className="text-sm leading-6 text-[#d0d6c6] transition-colors hover:text-accent"
+                        className="text-sm leading-6 text-[#d0d6c6] transition-colors hover:text-selection-line"
                       >
                         {label}
                       </Link>
@@ -92,7 +100,7 @@ export function SiteFooter() {
                         rel={
                           href.startsWith("https:") ? "noreferrer" : undefined
                         }
-                        className="text-sm leading-6 text-[#d0d6c6] transition-colors hover:text-accent"
+                        className="text-sm leading-6 text-[#d0d6c6] transition-colors hover:text-selection-line"
                       >
                         {label}
                       </a>
@@ -113,7 +121,7 @@ export function SiteFooter() {
             href="https://www.yoona.ai/impressum"
             target="_blank"
             rel="noreferrer"
-            className="hover:text-accent"
+            className="hover:text-selection-line"
           >
             Impressum
           </a>
@@ -121,7 +129,7 @@ export function SiteFooter() {
             href="https://www.yoona.ai/terms"
             target="_blank"
             rel="noreferrer"
-            className="hover:text-accent"
+            className="hover:text-selection-line"
           >
             Terms & conditions
           </a>

@@ -23,7 +23,7 @@ function NavItems({
         href={href}
         onClick={onNavigate}
         aria-current={active ? "page" : undefined}
-        className={`py-2 text-[13px] whitespace-nowrap transition-colors hover:text-[#738b36] laptop:text-xs tablet:text-base ${active ? "text-foreground underline decoration-sage decoration-2 underline-offset-8" : "text-[#555b50]"}`}
+        className={`py-2 text-[13px] whitespace-nowrap transition-colors hover:text-selection laptop:text-xs tablet:text-base ${active ? "text-selection-ink underline decoration-selection decoration-2 underline-offset-8" : "text-[#555b50]"}`}
       >
         {label}
       </Link>
@@ -96,7 +96,7 @@ export function SiteHeader() {
               href="https://design.yoona.ai/"
               target="_blank"
               rel="noreferrer"
-              className="text-[13px] hover:text-[#738b36] tablet:hidden"
+              className="text-[13px] hover:text-selection tablet:hidden"
             >
               Log in
             </a>

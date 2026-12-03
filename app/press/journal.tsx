@@ -207,7 +207,7 @@ export function Journal() {
               type="button"
               aria-pressed={category === item}
               onClick={() => setCategory(item)}
-              className={`rounded-full border px-4 py-2.5 text-sm transition-colors phone:px-3 phone:text-[13px] ${category === item ? "border-[#242424] bg-[#242424] text-white" : "border-[#d6d6d6] bg-transparent text-[#606060] hover:border-[#666] hover:text-black"}`}
+              className={`rounded-full border px-4 py-2.5 text-sm transition-colors phone:px-3 phone:text-[13px] ${category === item ? "border-selection bg-selection text-white" : "border-[#d6d6d6] bg-transparent text-[#606060] hover:border-selection-line hover:bg-selection-soft hover:text-selection-ink"}`}
             >
               {item}
             </button>

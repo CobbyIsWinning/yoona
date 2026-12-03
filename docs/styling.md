@@ -32,7 +32,7 @@ Unprefixed utilities define the desktop layout. Narrower variants override them 
 - The decorative orbit illustration, whose geometry belongs together.
 - The jacket sprite, mask, scroll height, and transforms driven by JavaScript CSS variables.
 - Shared animation keyframes.
-- The press journal’s floating image collage: responsive card positions, rotation, animation, and pause states are scoped to `.press-*` classes. The rest of the journal uses Tailwind utilities and full-color photography, with the shared green focus style.
+- The press journal’s floating image collage: responsive card positions, rotation, animation, and pause states are scoped to `.press-*` classes. The rest of the journal uses Tailwind utilities and full-color photography, with the shared purple focus style.
 - Shared scroll choreography: reveal preparation, image drift, and the desktop agent story’s sticky geometry. These coordinate browser scroll position with the components in `scroll-motion.tsx` and `use-scroll-story.ts`.
 
 These are specialised visual effects. New reusable page or component styling should use Tailwind. Semantic class names that remain in JSX identify sections, interaction hooks, or custom artwork; they do not require a matching global CSS rule.
@@ -58,3 +58,13 @@ The reference for motion is https://www.raspberry.ai/. Its public behavior infor
 Keep reveal transforms off ancestors of sticky sections. Content stays visible before JavaScript runs, on restored scroll positions, and without JavaScript. Focus reveals a prepared block immediately. Route changes and reduced-motion preference changes clean up observers, animations, and inline properties. The newsletter form itself is excluded from reveal transforms.
 
 The agent story pins only on fine-pointer screens at least 1000px wide and 800px high. Its heading scrolls normally while the existing tab layout stays in view, with three scroll chapters and a progress indicator. Smaller screens, coarse pointers, and reduced motion use the original tab layout without added scroll travel.
+
+## Pricing cards
+
+`app/pricing/page.tsx` uses rounded outer cards, softly inset price panels, raised action panels, and pill buttons inspired by the supplied screenshot. Premium receives the lavender-to-blue accent panel. Four published Yoona plans replace the reference image’s three recruitment plans. The layout uses four columns on desktop, two at the laptop breakpoint, and one on phones.
+
+Monthly and annual rates, complete inclusions, trial and cancellation terms, extra-credit availability, and six workflow summaries live in `app/pricing/plans.ts`, verified against https://www.yoona.ai/pricing on 3 December 2026. The product page links to the original plan details and uses Yoona’s published signup and demo destinations. The monthly/yearly selector in `app/pricing/pricing-cards.tsx` uses purple selected states and shows annual totals when yearly billing is selected. Generation allowances remain monthly. The source’s annual discount claim and monthly equivalents do not consistently match its annual totals, so the interface uses the published annual totals without changing those prices. The yearly tab carries a “Save 10%+” badge; each annual plan shows the exact euro savings compared with twelve monthly payments. Savings calculations use integer cents. Enterprise’s “Studio+” inclusion is retained as published. No screenshot prices or recruitment claims are used.
+
+## Interaction colors
+
+Use the `selection`, `selection-ink`, `selection-soft`, and `selection-line` theme tokens for active navigation, selected workflow and agent tabs, team choices, journal filters, and keyboard focus rings. Selected and hovered controls use purple; the existing decorative palette and garment swatch colors are separate from interaction state.
