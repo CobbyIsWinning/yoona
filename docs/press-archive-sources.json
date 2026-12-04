@@ -9,7 +9,14 @@
       "source": "https://www.yoona.ai/blog/ai-supports-the-design-process-yoona-ai-design-tool",
       "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/769bc565-ea1d-4243-af7f-f44b7de18863/AI-MAG-LOGO-retina.png",
       "localImage": "/images/press/archive/coverage-02.png",
-      "sourceStatus": "linked"
+      "sourceStatus": "linked",
+      "contentKind": "article",
+      "originalAuthor": "Anna Franziska Michel",
+      "textVerification": {
+        "paragraphs": 9,
+        "quotedParagraphs": [1],
+        "sha256": "3e567c76d87e801057f03d77a79e35a45c748b8f534616faf0bec4c16b5b2a6c"
+      }
     },
     {
       "slug": "metaverse-fashion-rtl",
@@ -529,5 +536,8 @@
       "localImage": "/images/press/archive/coverage-83.png",
       "sourceStatus": "unavailable"
     }
-  ]
+  ],
+  "articleRouting": "All cards and reading routes stay local. Available external coverage shows an exact excerpt with the publisher link underneath. The Yoona-hosted article retains its original complete text. Retired sources retain labelled archive excerpts without a broken outbound link.",
+  "textPolicy": "Headlines and teasers preserve the published Yoona press archive wording. Publisher previews use short exact passages verified against the actual article, in its original language. Where that text cannot be verified, the published archive excerpt is clearly labelled.",
+  "publisherExcerptProvenance": "publisher-excerpts.json"
 }

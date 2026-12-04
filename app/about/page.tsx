@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import { ArticleLink } from "../press/article-link";
+import { articles } from "../press/articles";
 import { LeadershipTeam } from "../components/team";
 import { PageCallToAction, PageIntro } from "../components/page-sections";
 import { pageWidth } from "../components/styles";
@@ -11,6 +12,9 @@ export const metadata: Metadata = {
     "Meet the people behind Yoona, connecting fashion expertise and technology to help brands take their next step.",
 };
 export default function AboutPage() {
+  const founderStory = articles.find(
+    (article) => article.slug === "from-fashion-designer-to-tech-founder",
+  )!;
   return (
     <main id="main">
       <PageIntro
@@ -70,12 +74,12 @@ export default function AboutPage() {
             team brings fashion and technology together to help brands turn the
             knowledge they already have into their next move.
           </p>
-          <Link
-            href="/press/from-fashion-designer-to-tech-founder"
+          <ArticleLink
+            article={founderStory}
             className="mt-7 inline-flex rounded-full border border-[#a5ae94] px-6 py-3.5 text-sm transition-colors hover:border-selection-line hover:bg-selection-soft hover:text-selection-ink"
           >
             Read the founder’s story
-          </Link>
+          </ArticleLink>
         </div>
       </section>
       <LeadershipTeam />

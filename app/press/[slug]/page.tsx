@@ -3,7 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { pageWidth } from "../../components/styles";
-import { articles } from "../articles";
+import { articles, isYoonaArticle } from "../articles";
+import { ArticleLink } from "../article-link";
 
 export function generateStaticParams() {
   return articles.map(({ slug }) => ({ slug }));
@@ -32,6 +33,7 @@ export default async function ArticlePage({
   const { slug } = await params;
   const article = articles.find((item) => item.slug === slug);
   if (!article) notFound();
+  const nativeArticle = isYoonaArticle(article);
   const related = articles.filter((item) => item.slug !== slug).slice(0, 2);
 
   return (
@@ -53,12 +55,14 @@ export default async function ArticlePage({
           <h1 className="mt-6 text-[clamp(38px,5vw,68px)] leading-[1.09] font-normal tracking-[-2.5px] phone:tracking-[-1.6px]">
             {article.title}
           </h1>
-          <p className="mx-auto mt-6 max-w-150 text-lg leading-8 text-[#666]">
-            {article.excerpt}
-          </p>
           <p className="mt-6 text-sm text-[#777]">
             {article.publication} <span className="mx-2">·</span> {article.date}
           </p>
+          {article.author && (
+            <p className="mt-3 text-sm text-[#777]">
+              Written by {article.author}
+            </p>
+          )}
         </header>
         <figure data-motion="reveal" className="mt-12">
           <div
@@ -84,41 +88,50 @@ export default async function ArticlePage({
           </figcaption>
         </figure>
         <div className="mx-auto mt-12 max-w-170">
-          <p className="mb-7 border-b border-[#ddd] pb-5 text-xs leading-5 text-[#777]">
-            Yoona journal ·{" "}
-            {article.summaryKind === "archive"
-              ? "Archive summary of coverage listed by Yoona"
-              : "Editorial summary of the original coverage"}
-          </p>
+          {!nativeArticle && (
+            <p className="mb-7 border-b border-[#ddd] pb-5 text-xs leading-5 text-[#777]">
+              {article.excerptSource === "publisher"
+                ? `Selected excerpt · ${article.publication}`
+                : "Excerpt from Yoona’s published press archive"}
+            </p>
+          )}
           <div
+            data-article-body
             data-motion="stagger"
             className="space-y-6 text-lg leading-[1.9] text-[#4d4d4d]"
           >
-            {article.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
+            {article.paragraphs.map((paragraph, index) =>
+              article.quotedParagraphs?.includes(index) ? (
+                <blockquote
+                  key={index}
+                  className="border-l-2 border-selection pl-6 italic phone:pl-4"
+                >
+                  <p>{paragraph}</p>
+                </blockquote>
+              ) : (
+                <p key={index}>{paragraph}</p>
+              ),
+            )}
           </div>
-          <div className="mt-10 border-t border-[#ddd] pt-7">
-            <p className="text-sm leading-6 text-[#777]">
-              {article.sourceStatus === "unavailable"
-                ? `This ${article.publication} story is preserved from Yoona’s press archive. The original article is no longer available at the linked address.`
-                : `Continue with the original reporting from ${article.publication}.`}
-            </p>
-            <a
-              href={
-                article.sourceStatus === "unavailable"
-                  ? "https://www.yoona.ai/press"
-                  : article.source
-              }
-              target="_blank"
-              rel="noreferrer"
-              className="mt-4 inline-flex rounded-full border border-[#888] px-6 py-3 text-sm text-[#242424] transition-colors hover:bg-[#242424] hover:text-white"
-            >
-              {article.sourceStatus === "unavailable"
-                ? "View Yoona’s press archive"
-                : "Read the original article"}
-            </a>
-          </div>
+          {!nativeArticle && (
+            <div className="mt-10 border-t border-[#ddd] pt-7">
+              {article.sourceStatus === "unavailable" ? (
+                <p className="text-sm leading-6 text-[#777]">
+                  The original article is currently unavailable at its published
+                  address.
+                </p>
+              ) : (
+                <a
+                  href={article.source}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex rounded-full border border-selection bg-selection px-6 py-3.5 text-sm text-white transition-colors hover:bg-selection-ink"
+                >
+                  Read the full article at {article.publication}
+                </a>
+              )}
+            </div>
+          )}
         </div>
       </article>
       <section
@@ -133,9 +146,9 @@ export default async function ArticlePage({
           className="mt-7 grid grid-cols-2 gap-8 phone:grid-cols-1"
         >
           {related.map((item) => (
-            <Link
+            <ArticleLink
               key={item.slug}
-              href={`/press/${item.slug}`}
+              article={item}
               className="group flex items-center gap-6 rounded-2xl border border-[#ddd] p-4 phone:gap-4"
             >
               <div className="relative aspect-square w-28 shrink-0 overflow-hidden rounded-xl phone:w-22">
@@ -158,7 +171,7 @@ export default async function ArticlePage({
                   {item.title}
                 </h3>
               </div>
-            </Link>
+            </ArticleLink>
           ))}
         </div>
       </section>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import { ArticleLink } from "./article-link";
+import { articles } from "./articles";
 import { pageWidth } from "../components/styles";
 import { FloatingStories, Journal } from "./journal";
 import { Newsletter } from "./newsletter";
@@ -12,6 +13,12 @@ export const metadata: Metadata = {
 };
 
 export default function PressPage() {
+  const founderStory = articles.find(
+    (article) => article.slug === "from-fashion-designer-to-tech-founder",
+  )!;
+  const yoonaverseStory = articles.find(
+    (article) => article.slug === "fashion-meets-a-new-reality",
+  )!;
   return (
     <main id="main">
       <FloatingStories />
@@ -87,12 +94,12 @@ export default function PressPage() {
               co-founder, she brings a designer’s perspective to the
               relationship between creativity, technology and sustainability.
             </p>
-            <Link
-              href="/press/from-fashion-designer-to-tech-founder"
+            <ArticleLink
+              article={founderStory}
               className="mt-8 inline-flex rounded-full border border-[#777] px-6 py-3.5 text-sm transition-colors hover:bg-white hover:text-[#242424]"
             >
               Meet the founder
-            </Link>
+            </ArticleLink>
           </div>
         </div>
       </section>
@@ -142,12 +149,12 @@ export default function PressPage() {
                 ),
               )}
             </ul>
-            <Link
-              href="/press/fashion-meets-a-new-reality"
+            <ArticleLink
+              article={yoonaverseStory}
               className="mt-8 inline-flex rounded-full bg-[#453653] px-6 py-3.5 text-sm text-white transition-colors hover:bg-[#645072]"
             >
               Explore the Yoonaverse story
-            </Link>
+            </ArticleLink>
           </div>
           <figure>
             <div

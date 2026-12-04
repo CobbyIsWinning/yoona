@@ -1,0 +1,445 @@
+{
+  "reviewed": "2026-12-04",
+  "policy": "Short verbatim excerpts, in their original language, selected for Yoona or fashion relevance. Unverified sources use clearly labelled published archive excerpts.",
+  "entries": [
+    {
+      "slug": "a-new-chapter-for-women-founders",
+      "publisher": "Google for Startups",
+      "source": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/women-founders-2024-north-america-europe/",
+      "text": "yoona.ai (Berlin, Germany) combines data science and generative AI to help sellers create products, improve efficiency and reduce costs.",
+      "words": 19,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "603a91f29f06446acb2b7aad83250396b5080d06a29a1069bc28c9479140a71f"
+    },
+    {
+      "slug": "generative-ai-beyond-the-hype",
+      "publisher": "Techstars",
+      "source": "https://www.techstars.com/blog/insights-and-trends/generative-ai-and-e-commerce-op-ed-by-maelle-gavet",
+      "text": "yoona.ai, uses the tech to automate the product design process itself, drastically cutting time-to-market for fashion companies,",
+      "words": 17,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "8e57f362ef01454fac5b60048dce24afd5ccae8ab6c6edef9ec3c540747e07bb"
+    },
+    {
+      "slug": "from-fashion-designer-to-tech-founder",
+      "publisher": "TECHBOOK",
+      "source": "https://www.techbook.de/mobile-lifestyle/yoona-interview-anna-franziska-michel",
+      "text": "Design, Nachhaltigkeit, Produktion, Technik – mit ihrem Unternehmen Yoona AI bringt Anna Franziska Michel diese Dinge zusammen.",
+      "words": 17,
+      "verification": "publisher web reader"
+    },
+    {
+      "slug": "fashion-meets-a-new-reality",
+      "publisher": "Fashionstreet Berlin",
+      "source": "https://www.fashionstreet-berlin.de/yoonaverse-4-ein-disruptives-event-der-berliner-modewoche/301760/",
+      "text": "Yoonaverse, die Brücke zwischen Mode und Technologie findet zur Berlin Modewoche zum vierten Mal statt.",
+      "words": 15,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "1193f01ccdab087796560afefbc21ca749463f21f82be9dacf0c61a9f32f9189"
+    },
+    {
+      "slug": "berlin-is-where-ideas-take-shape",
+      "publisher": "Der Tagesspiegel",
+      "source": "https://cmk.tagesspiegel.de/cms/articles/16315/mtssource/16314",
+      "text": "Das Startup entwickelt eine B2B-Plattform, die KI im Modedesign einsetzt und damit zu einem nachhaltigen Umgang mit Zeit und Materialien im Designprozess beiträgt.",
+      "words": 23,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "ddb08480dded22f73fbcd8d7a1de5c494ed5b2e66866cf3774e16092622ba99f"
+    },
+    {
+      "slug": "more-room-for-the-creative-part",
+      "publisher": "Innovation Origins",
+      "source": "https://ioplus.nl/archive/en/digitized-design-process-accelerates-response-to-fashion-trends/",
+      "text": "Now Yoona.ai, her software-as-a-service solution, is running partially automated and has already been tested in large German fashion companies.",
+      "words": 19,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "b9f2c3ea484d1d0486e6d8f05a968198c8ccf7ccd0b06bd0e28e79147e848c4a"
+    },
+    {
+      "slug": "berlin-fashion-week-july-2023",
+      "publisher": "Berlin City Report",
+      "source": "https://www.berlin-city-report.de/joomla/index.php/mode/2002-berlin-fashion-week-2024",
+      "text": "Beim Yoonaverse-Festival, das ebenfalls auf dem Gelände der STATION Berlin, aber auch im Metaverse stattfand, drehte sich alles um die Zukunft.",
+      "words": 21,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "f92133b8fb70e650a4648e1e37363f727949754e67e03a3125c528f3ccd3bea9"
+    },
+    {
+      "slug": "traceability-revolution-yoonaverse",
+      "publisher": "The ID Factory",
+      "source": "https://theidfactory.com/blog/fashions-traceability-revolution-yoonaverse-2023/",
+      "text": "The Yoonaverse event, the hybrid conference (live and in the metaverse) focused on technology, innovation and sustainability in fashion.",
+      "words": 19,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "6c7cb34228350c27d7bceda325b6db680387af3d2d19ca53fcff8b5b0d30b9bd"
+    },
+    {
+      "slug": "strong-and-different-berlin-fashion-week",
+      "publisher": "GoSee",
+      "source": "https://www.gosee.news/news/events/-strong-and-different-berlin-fashion-week-celebrates-contemporary-fashion-cultural-creative-diversity-against-historical-backdrops-10-thru-13-july-2023-62514/member/9863",
+      "text": "the Yoonaverse conference is also taking place this July, addressing all facets of digital transformation within the fashion industry",
+      "words": 19,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "a682d9461c3c513616540e53846ce6f557b1519972e8573de7e23dbbef168627"
+    },
+    {
+      "slug": "berlin-fashion-week-ss24-preview",
+      "publisher": "Kultur24 Berlin",
+      "source": "https://kultur24-berlin.de/preview-berlin-fashion-week-ss-2024/",
+      "text": "Yoonaverse – brings fashion and technology together and shows the possible future digital fashion world in the Metaverse from July 10th -14th.",
+      "words": 22,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "6919d93ac8ea75448ccdfa12f4c5eb944dc52e64f0e1381413c2e6d3a155f300"
+    },
+    {
+      "slug": "seek-berlin-blonde",
+      "publisher": "BLONDE Magazine",
+      "source": "https://blonde.de/style/on-tour-to-berlin-das-erwartet-euch-bei-der-seek",
+      "text": "Eine immersive Konferenz zu den Themen Kreislaufwirtschaft, Disrupting Learning, KI, AR VR, Wertschöpfungskette, web3, und Innovation im Bereich Technologie für Modemarken.",
+      "words": 21,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "54aab758007f5a90e34dcf3284c7d5cff231d649c0bd881bb70149d9b8a6a4d1"
+    },
+    {
+      "slug": "beyond-fashion-second-edition",
+      "publisher": "TextilWirtschaft",
+      "source": "https://www.textilwirtschaft.de/business/news/nachhaltige-plattform-auf-der-berlin-fashion-week-zweite-beyond-fashion-mit-mehr-labels-und-talkrunden-240808",
+      "text": "Neben den mehr als 50 nach eigens entwickelten Sustain-Kriterien bewerteten Brands sind erstmals auch Diskussionsrunden zum Thema Nachhaltigkeit geplant.",
+      "words": 19,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "bd24f14aaf93b215134895b4440bae9c56d3c27402454b7ae29ec4ec0b2e3833"
+    },
+    {
+      "slug": "berlin-fashion-week-ss24-program",
+      "publisher": "Fashionstreet Berlin",
+      "source": "https://www.fashionstreet-berlin.de/berlin-fashion-week-im-juli-2023-programm-bfw-ss24/301149/",
+      "text": "die sich mit sämtlichen Facetten der digitalen Transformation innerhalb der Modebranche auseinandersetzt und ins Berlin Metaverse gestreamt wird.",
+      "words": 18,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "0bf4063bd7868f91b668e0151028fd44f92754795da27795582e0f6002091b55"
+    },
+    {
+      "slug": "next-berlin-fashion-week-spin-off",
+      "publisher": "The SPIN OFF",
+      "source": "https://www.the-spin-off.com/news/stories/The-Shows-Thats-all-you-need-to-know-about-next-Berlin-Fashion-Week-17327",
+      "text": "the Yoonaverse conference will also take place, addressing all facets of digital transformation within the fashion industry",
+      "words": 17,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "dcfc7add38922ebf4ff45b2cc25cfac339664ecd06c91b7dfea22ba1253077d0"
+    },
+    {
+      "slug": "echox-taiwan-web3-blockcast",
+      "publisher": "Blockcast",
+      "source": "https://blockcast.it/2023/07/12/taiwan-web-3-echox-supported-the-berlin-fashionweek/",
+      "text": "Yoonaverse 包含三十多場主題演講",
+      "words": 2,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "58bdd77cae546d83e697bb4ed51dd00b9468e0c8854de74b98cb57fc86748167"
+    },
+    {
+      "slug": "yoonaverse-innovation-funding",
+      "publisher": "Textination",
+      "source": "https://textination.de/de/news/entry/foerderung-fuer-yoonaverse-zur-fashion-week-im-juli",
+      "text": "mit einem Preisgeld von 100.000 Euro im Rahmen des Wettbewerbs \"Innovative Formate der Kreativ- und Medienwirtschaft\" vom Berliner Senat gefördert.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "6e38756295525268276ff1ec1dbcff60730a7986dcb2dae3ac52fb5218d82636"
+    },
+    {
+      "slug": "berlin-fashion-week-day-five",
+      "publisher": "Bspoque",
+      "source": "https://bspoque.com/berlin-fashion-week-highlights-day-5/",
+      "text": "everything revolved around the future. The goal: to understand and apply technologies and create a global community.",
+      "words": 17,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "ae48457d9bd616df20aac7720a221b11154ca6739799f651b1714148b2a27c05"
+    },
+    {
+      "slug": "fashion-ai-metaverse-podcast",
+      "publisher": "Think FUTURESK / Apple Podcasts",
+      "source": "https://podcasts.apple.com/de/podcast/14-fashion-ai-metaverse-wie-passt-das-zusammen-mit/id1586792825?i=1000576338888",
+      "text": "Gemeinsam mit Anna Franziska Michel, Gründerin und Geschäftsführerin von yoona.ai, blicken wir hinter die Kulissen.",
+      "words": 15,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "aea98fadb13c098e9ab3848b22ea6756094719a3a8e7acf3e148d6e2a495960d"
+    },
+    {
+      "slug": "yoonaverse-technological-global-immersive",
+      "publisher": "TheStyle.World",
+      "source": "https://www.thestyle.world/berlin-fashion-week-technological-global-immersive-through-the-yoonaverse-conference/",
+      "text": "with direct digital application in both a virtual Berlin Fashion Week and the entire digital fashion value chain.",
+      "words": 18,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "5de82514d0062192cd98279c8644db20c535c9ac7bf1c202ea99f689d052c69e"
+    },
+    {
+      "slug": "yoonaverse-4-event-listing",
+      "publisher": "HappeningNext",
+      "source": "https://happeningnext.com/event/yoonaverse-4-top-networking-cutting-edge-tech-andamp-immersive-fashion-eid1ar9vs5tpk",
+      "text": "EXPERIENCE the future of fashion at Yoonaverse - as the European Tech & Fashion Mecca whilst you network with top industry leaders.",
+      "words": 22,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "4f7fb03aacb340135987cb29b8cf883cce7da0af8463ef18be2a419f8cfc40c9"
+    },
+    {
+      "slug": "berlin-fashion-week-innovation-sustainability",
+      "publisher": "Scandinavian MIND",
+      "source": "https://scandinavianmind.com/news/berlin-fashion-week-transforms-with-innovation-and-sustainability-in-focus",
+      "text": "One of them is Yoonaverse, a hybrid conference focusing on technology, innovation and sustainability in fashion.",
+      "words": 16,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "c4d463f325f1e60fa10d73041002aca417bd9a5e567a051225363eb0bfbd4b7e"
+    },
+    {
+      "slug": "berlin-innovative-formate-winners",
+      "publisher": "Berlin Senate",
+      "source": "https://www.berlin.de/sen/web/presse/pressemitteilungen/2023/pressemitteilung.1313721.php",
+      "text": "Design und Technologie werden bei YOONAVERSE zusammengebracht und sind bei einer Konferenz in Berlin als auch im Metaverse zu sehen.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "2048049ef06f9bfcd82d55b9274499d68e6a45faf0c15d5771179911e302bcda"
+    },
+    {
+      "slug": "ai-fashion-world-wmn",
+      "publisher": "wmn",
+      "source": "https://www.wmn.de/lifestyle/fashion/kuenstliche-intelligenz-uebernimmt-ki-auch-bald-die-modewelt-id489059",
+      "text": "So wurde auch dieses Jahr wieder das Metaversum von Yoona.ai, namens „Yoonaverse – The Berlin Metaverse„, vorgestellt.",
+      "words": 17,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "2941388bf58f7d5a155124343989db536d0c60ee381f8a1487937d315354e5f4"
+    },
+    {
+      "slug": "virtual-try-ons-fashion-returns",
+      "publisher": "ellexx",
+      "source": "https://www.ellexx.com/de/themen/nachhaltigkeit/ki-ai-modebranche-rucksendungen-vermeiden-news/",
+      "text": "Mit yoona.ai entwickelt sie eine Software-Lösung für Modeunternehmen, die den Designprozess auf wenige Klicks verkürzt, dank eines 3D-Modellierungs-Tools.",
+      "words": 18,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "cdb6c4158a4f2327d24b000b98cba05e31f3484781018d0b5b982322fe8759dc"
+    },
+    {
+      "slug": "yoonaverse-summit-future-of-fashion",
+      "publisher": "Fashionstreet Berlin",
+      "source": "https://www.fashionstreet-berlin.de/yoonaverse-summit-wie-sieht-die-zukunft-der-modebranche-aus/288678/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "0194256c0cef4039e0c2a14b6f1979acce8808ce554548be036780515ae1907a"
+    },
+    {
+      "slug": "yoona-franzmagazine-profile",
+      "publisher": "franzmagazine",
+      "source": "https://franzmagazine.com/2022/02/23/tech-start-up-yoona-ai-der-tesla-fuer-die-fashion-welt/",
+      "text": "So helfen wir Unternehmen die Menge an nichtverkauften Stücken zu reduzieren, gleichzeitig können wir erhöhen, was verkauft wird.",
+      "words": 18,
+      "verification": "publisher web reader"
+    },
+    {
+      "slug": "yoonaverse-chapter-two",
+      "publisher": "HappeningNext",
+      "source": "https://happeningnext.com/event/yoonaverse-chapter-ii-eid1ar9ofah3k",
+      "text": "The Yoonaverse Hybrid Conference - is where fashion & technology meet towards circularity.",
+      "words": 13,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "2e3ec4c6f21b69966fd255ce1e7cf681862cf9a4205b24de6a0ce35d101913f4"
+    },
+    {
+      "slug": "gerry-weber-ai-design-development",
+      "publisher": "TextilWirtschaft",
+      "source": "https://www.textilwirtschaft.de/business/news/digitales-pilotprojekt-gerry-weber-steigt-in-ki-basierte-designentwicklung-ein-233078",
+      "text": "Dafür kooperiert das Unternehmen aus Halle/Westfalen mit der Software von Yoona.ai und deren CEO und Gründerin Anna-Franziska Michel.",
+      "words": 18,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "c8db04e829279db0b11d995fa843a09b23f984ecc2f99584eb4984105fc2bf98"
+    },
+    {
+      "slug": "handelsblatt-sustainable-fashion-ai",
+      "publisher": "Handelsblatt",
+      "source": "https://www.handelsblatt.com/technik/thespark/female-founders-award-2020-diese-gruenderin-will-mit-ki-die-modebranche-nachhaltiger-machen/26261110.html",
+      "text": "Die App erstellt Farbkonzepte, Prints, einzelne Designs und gesamte Kollektionen.",
+      "words": 10,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "0ca4222254cd0e4bff35c07e36837169eb35121b38a673ed43280a13961ae439"
+    },
+    {
+      "slug": "netcoo-anna-michel-profile",
+      "publisher": "Netcoo",
+      "source": "https://www.netcoo.com/startups/anna-franziska-michel-wir-koennen-tesla-fuer-die-fashion-welt-werden/",
+      "text": "reduziert yoona.ai langwierige manuelle Designprozesse auf wenige Mausklicks, entwirft neue Bestseller und kann sogar kommende Trends entdecken.",
+      "words": 17,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "6cdbfac1f6b87ae36d54d2104c84945871731f38ebd80a472561a7fc2162ee52"
+    },
+    {
+      "slug": "ai-fashion-industry-crisis",
+      "publisher": "Fashionstreet Berlin",
+      "source": "https://www.fashionstreet-berlin.de/mit-kuenstlicher-intelligenz-die-krise-der-modeindustrie-ueberwinden-yoona-technology/279216/",
+      "text": "Das innovative YOONA Tool ermöglicht eine ganzheitliche Lösung für Mode- und Kreativunternehmen.",
+      "words": 12,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "8afd626f5df285891fc56069a7cc35974bff105d0d6a2cecf4ae47b0595ec18d"
+    },
+    {
+      "slug": "startupvalley-positive-founder-mindset",
+      "publisher": "StartupValley",
+      "source": "https://www.startupvalley.news/de/yoona-ai/",
+      "text": "eine KI-basierte Softwarelösung zur Digitalisierung & Automatisierung von Designprozessen in der Fashion-Welt entwickelt.",
+      "words": 13,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "4c298f76d1acd5faec0c52cfac3db2ded2c077f4a8c21f605b19ce2ac1e7460e"
+    },
+    {
+      "slug": "berliner-zeitung-ai-founder",
+      "publisher": "Berliner Zeitung",
+      "source": "https://www.berliner-zeitung.de/zukunft-technologie/wie-eine-gruenderin-mit-kuenstlicher-intelligenz-die-modewelt-veraendern-will-li.120015",
+      "text": "Michel konnte bereits große Modeunternehmen als Kunden gewinnen, unter anderem Ernsting's Family und Vaude.",
+      "words": 14,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "3755277868a4992c48d242b780c9c98342607155e4564b051940938540973e3d"
+    },
+    {
+      "slug": "yoonaverse-bsozd",
+      "publisher": "Bsozd",
+      "source": "https://www.bsozd.com/231349/yoonaverse-berlin/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "9fdc98475dfe9766e602282156320d033bca2a1c9ccb6ee979d127361db271e9"
+    },
+    {
+      "slug": "yoonaverse-creative-city",
+      "publisher": "Creative City Berlin",
+      "source": "https://www.creative-city-berlin.de/de/events/event/yoonaverse-the-tech-catalyst-for-fashion-and-technology/7685260/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "0194256c0cef4039e0c2a14b6f1979acce8808ce554548be036780515ae1907a"
+    },
+    {
+      "slug": "yoonaverse-coinstelegram",
+      "publisher": "Coinstelegram",
+      "source": "https://coinstelegram.com/press-release/telekom-hm-beyond-yoona-ai-invite/",
+      "text": "a series of events that brings together fashion companies and technological innovations for the first time in Germany.",
+      "words": 18,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "4b2cbd1e0b7b436332a013f58ee4ff433be5ba3ed05a43040e226004727bf1af"
+    },
+    {
+      "slug": "yoonaverse-firmenpresse",
+      "publisher": "Firmenpresse",
+      "source": "https://www.firmenpresse.de/pressinfo1977807-yoonaverse-berlin.html",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "d2a2e8183e1b4390c7e04e4072c85a156d00cedc29e7db04d8bbc9622130d414"
+    },
+    {
+      "slug": "yoonaverse-digital-bb",
+      "publisher": "Digital BB",
+      "source": "https://www.digital-bb.de/eventdetail/yoonaverse-the-tech-catalyst-fashion-circularity-berlin-chapter-0",
+      "text": "at YOONAVERSE we are opening, building and leading the way, together with visionary companies & their guru individuals.",
+      "words": 18,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "25297026e8ece097ca8ef9ff5ff14c53dcd625ad74f2b2604e0a52ed9da2075c"
+    },
+    {
+      "slug": "yoonaverse-itiko",
+      "publisher": "IT-I-Ko",
+      "source": "https://www.itiko.de/artikel/1977807/yoonaverse-berlin.html",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "0194256c0cef4039e0c2a14b6f1979acce8808ce554548be036780515ae1907a"
+    },
+    {
+      "slug": "yoonaverse-inar",
+      "publisher": "INAR",
+      "source": "https://www.inar.de/yoonaverse-berlin/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "9fdc98475dfe9766e602282156320d033bca2a1c9ccb6ee979d127361db271e9"
+    },
+    {
+      "slug": "yoonaverse-itnote",
+      "publisher": "ITnote",
+      "source": "https://www.itnote.de/yoonaverse-berlin/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "2ceaa32a5ed359ef389a215033e29663c1a9aa300f9a4124453a0d2d11f56bb9"
+    },
+    {
+      "slug": "yoonaverse-it-management",
+      "publisher": "IT-Management.today",
+      "source": "https://www.it-management.today/yoonaverse-berlin/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "9fdc98475dfe9766e602282156320d033bca2a1c9ccb6ee979d127361db271e9"
+    },
+    {
+      "slug": "yoonaverse-onprnews",
+      "publisher": "Onprnews",
+      "source": "https://www.onprnews.com/229511/yoonaverse-berlin/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "9fdc98475dfe9766e602282156320d033bca2a1c9ccb6ee979d127361db271e9"
+    },
+    {
+      "slug": "yoonaverse-neue-pressemitteilungen",
+      "publisher": "Neue Pressemitteilungen",
+      "source": "https://neue-pressemitteilungen.de/yoonaverse-berlin.html",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "9fdc98475dfe9766e602282156320d033bca2a1c9ccb6ee979d127361db271e9"
+    },
+    {
+      "slug": "yoonaverse-presse-board",
+      "publisher": "Presse-Board",
+      "source": "https://www.presse-board.de/yoonaverse-berlin/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "6d9754c625a2ed595757dbdb2e45eaebe09650a275d379f20635312916ed5e76"
+    },
+    {
+      "slug": "yoonaverse-prnews24",
+      "publisher": "PRNEWS24",
+      "source": "https://www.prnews24.com/293806/yoonaverse-berlin/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "9fdc98475dfe9766e602282156320d033bca2a1c9ccb6ee979d127361db271e9"
+    },
+    {
+      "slug": "yoonaverse-chapter-zero-zeitblatt",
+      "publisher": "ZEITBLATT",
+      "source": "https://zeitblatt.com/yoonaverse-chapter-zero-the-tech-catalyst-for-fashion-and-circularity/",
+      "text": "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
+      "words": 20,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "0194256c0cef4039e0c2a14b6f1979acce8808ce554548be036780515ae1907a"
+    },
+    {
+      "slug": "yoonaverse-chapter-three",
+      "publisher": "Swiss Equity magazin",
+      "source": "https://se-medien.ch/tag/yoona-ai/",
+      "text": "Berlin – Zur FashionWeek Berlin geht auch die YOONAVERSE-Conference in eine weitere Runde.",
+      "words": 13,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "a798f05e0f2683d88191c9faaf62379db6c4f849dda211dfd89da7cb3cf2a454"
+    },
+    {
+      "slug": "yoonaverse-berlin-chapter-zero-listing",
+      "publisher": "HappeningNext",
+      "source": "https://happeningnext.com/event/yoonaverse-the-tech-catalyst-fashion-andamp-circularity-berlin-chapter-0-eid4snvpt0ug41",
+      "text": "at YOONAVERSE we are opening, building and leading the way, together with visionary companies & their guru individuals.",
+      "words": 18,
+      "verification": "publisher HTML",
+      "sourceBlockSha256": "25297026e8ece097ca8ef9ff5ff14c53dcd625ad74f2b2604e0a52ed9da2075c"
+    }
+  ]
+}

@@ -11,7 +11,7 @@ A responsive website built with Next.js 16, React 19, and Tailwind CSS 4. The ho
 | `/resources`    | Journal, whitepaper, Yoonaverse, and newsletter entry points     |
 | `/pricing`      | Complete plans, monthly/yearly billing, and workflow overview    |
 | `/press`        | Journal and press coverage                                       |
-| `/press/[slug]` | Individual article summaries                                     |
+| `/press/[slug]` | Full Yoona article and attributed article excerpts               |
 
 ## Run locally
 
@@ -40,7 +40,7 @@ npm start
 - About, whitepaper, demo, and contact sections using Yoona’s existing destinations.
 - Leadership and team profiles with all eight published names, roles, and official portraits from Yoona’s About page.
 - Shared navigation to actual pages, active-page indicators (including Journal & press on article pages), mobile menu with Escape-to-close and focus return, visible focus states, and a skip link.
-- A press journal at `/press`, with full-color floating article-image cards, pause/resume controls, category filters, search, a founder feature, and a downloadable founder story. All 81 distinct stories from Yoona’s two press sections have reading pages at `/press/[slug]`. The six featured editorial summaries remain first, followed by 75 archive summaries. Search and category filters cover the full collection; cards load 12 at a time with Show more. Repeated links are combined, and retired or repurposed source destinations link back to Yoona’s archive. Dates are included only when the original coverage confirms them.
+- A press journal at `/press`, with full-color floating article-image cards, pause/resume controls, category filters, search, a founder feature, and a downloadable founder story. The journal contains all 81 distinct stories from Yoona’s two press sections. External coverage opens a local preview with an exact excerpt and a full-publisher link underneath. The Yoona-hosted October 10 design article is reproduced locally at `/press/machines-get-creative` using its actual nine paragraphs, original quotation, author and date. All 81 `/press/[slug]` routes remain local reading pages. Forty-nine external previews contain verified short publisher excerpts in their original language; the remaining 31 external previews use clearly labelled published archive excerpts when the relevant original text could not be verified. The six featured entries remain first, followed by 75 archive entries. Search and category filters cover the full collection; cards load 12 at a time with Show more. Repeated links are combined, and retired or repurposed source destinations display only their published archive excerpt without a link back to the old Yoona page. Article headlines and card teasers use the exact published archive wording, without generated summaries. Dates are included only when the original coverage confirms them.
 - A Yoonaverse explainer with a clearly dated archive image and a link to the event recap.
 - The existing HubSpot newsletter form from Yoona’s live press page, preserving its fields, consent, validation, and confirmation flow. No additional backend credentials are needed; a link to the original signup remains available if the embed is blocked.
 - One detailed footer in the root layout for every page, with consistent navigation and prominent Yoona text at the bottom.
@@ -65,13 +65,15 @@ npm start
 - `app/press/page.tsx`: press journal, founder feature, and media contact.
 - `app/press/journal.tsx`: floating cards, search, and category filters.
 - `app/press/newsletter.tsx`: original HubSpot newsletter embed with loading and fallback states.
-- `app/press/articles.ts` and `app/press/archive-articles.ts`: featured and archive summaries, publication dates, source status, links, and image credits.
-- `app/press/[slug]/page.tsx`: individual article reading pages.
+- `app/press/articles.ts` and `app/press/archive-articles.ts`: source headlines, verbatim archive excerpts, the original Yoona article, publication dates, source status, links, and image credits.
+- `app/press/[slug]/page.tsx`: the original local Yoona article, attributed external excerpts, and full-source links.
+- `app/press/article-link.tsx`: shared local article-preview links, using routing helpers in `articles.ts`.
 - `app/components/styles.ts`: shared Tailwind recipes for containers, headings, section spacing, labels, and links.
 - `app/globals.css`: brand tokens, base accessibility styles, and bespoke illustration/scroll effects.
 - `docs/styling.md`: styling conventions and the boundary between Tailwind utilities and custom CSS.
 - `docs/image-sources.md`: image provenance and design references.
 - `docs/press-archive-sources.json`: source URLs and image provenance for the 75 added archive entries.
+- `docs/publisher-excerpts.json`: 49 short verbatim publisher passages, source URLs, word counts and verification methods.
 
 The workflow previews are illustrative presentation content. Demo requests, login, whitepaper, and contact actions link to Yoona’s live services.
 

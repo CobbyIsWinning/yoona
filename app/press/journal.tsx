@@ -1,9 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
-import { articles, type JournalArticle } from "./articles";
+import { articles, getArticleLink, type JournalArticle } from "./articles";
+import { ArticleLink } from "./article-link";
 import { pageWidth } from "../components/styles";
 
 const categories = [
@@ -40,8 +40,8 @@ export function FloatingStories() {
             key={article.slug}
             className={`press-float press-float-${index + 1}`}
           >
-            <Link
-              href={`/press/${article.slug}`}
+            <ArticleLink
+              article={article}
               className="group block overflow-hidden rounded-3xl border border-black/10 bg-white p-2 pb-3 shadow-[0_12px_30px_#0000000c] transition-shadow hover:shadow-[0_18px_40px_#00000020] focus-visible:shadow-[0_18px_40px_#00000020]"
             >
               <div className="relative aspect-[1.65] overflow-hidden rounded-2xl bg-[#e6e6e6]">
@@ -63,7 +63,7 @@ export function FloatingStories() {
                   {article.title}
                 </p>
               </div>
-            </Link>
+            </ArticleLink>
           </div>
         ))}
       </div>
@@ -115,8 +115,8 @@ export function FloatingStories() {
 export function StoryCard({ article }: { article: JournalArticle }) {
   return (
     <article className="group min-w-0">
-      <Link
-        href={`/press/${article.slug}`}
+      <ArticleLink
+        article={article}
         className="block"
         aria-label={`Read ${article.title}`}
       >
@@ -144,16 +144,16 @@ export function StoryCard({ article }: { article: JournalArticle }) {
         <h3 className="mt-3 max-w-95 text-[27px] leading-[1.2] font-normal tracking-[-1px] group-hover:underline decoration-1 underline-offset-4 phone:text-[26px]">
           {article.title}
         </h3>
-      </Link>
+      </ArticleLink>
       <p className="mt-3 text-base leading-7 text-[#686868]">
         {article.excerpt}
       </p>
-      <Link
-        href={`/press/${article.slug}`}
+      <ArticleLink
+        article={article}
         className="mt-5 inline-block border-b border-[#aaa] pb-1 text-sm transition-colors hover:border-black hover:text-black"
       >
-        Read story
-      </Link>
+        {getArticleLink(article).label}
+      </ArticleLink>
     </article>
   );
 }

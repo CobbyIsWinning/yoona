@@ -12,20 +12,23 @@ export type JournalArticle = {
   imageAlt: string;
   imagePosition?: string;
   imageFit?: "cover" | "contain";
-  summaryKind?: "archive";
+  contentKind?: "article";
+  author?: string;
   sourceStatus?: "unavailable";
+  excerptSource?: "publisher" | "archive";
   excerpt: string;
   paragraphs: string[];
+  quotedParagraphs?: number[];
   source: string;
   imageCredit: string;
 };
 
-// Original editorial summaries of the coverage linked from yoona.ai/press.
+// Headlines and teasers use the published Yoona press archive wording.
 // Source dates describe the original coverage, rather than a new publication.
 const featuredArticles: JournalArticle[] = [
   {
     slug: "a-new-chapter-for-women-founders",
-    title: "A new chapter for women building what’s next.",
+    title: "Our accelerator program for women founders - 28 startups",
     category: "In the press",
     publication: "Google for Startups",
     date: "March 7, 2024",
@@ -33,19 +36,19 @@ const featuredArticles: JournalArticle[] = [
     imageAlt:
       "Women founders sharing ideas during a Google for Startups gathering",
     excerpt:
-      "Yoona joins Google’s 2024 Women Founders accelerator cohort in Europe and Israel.",
+      "We’re welcoming two new cohorts of our Google for Startups Accelerator: Women Founders program in North America and Europe.",
     paragraphs: [
-      "In March 2024, Google announced 28 companies joining its Women Founders accelerator programs across North America, Europe and Israel. Yoona was included in the European and Israeli cohort, representing Berlin alongside companies applying AI to a broad range of industries.",
-      "The equity-free program offers technical support and mentorship to women-led businesses. Google’s announcement describes Yoona’s work as combining data science and generative AI to support product creation, improve efficiency and reduce costs.",
-      "The announcement places fashion technology in a wider conversation about who gets to build the next generation of AI companies, and the support founders need to take their ideas further.",
+      "yoona.ai (Berlin, Germany) combines data science and generative AI to help sellers create products, improve efficiency and reduce costs.",
     ],
     source:
       "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/women-founders-2024-north-america-europe/",
     imageCredit: "Google / The Keyword",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "generative-ai-beyond-the-hype",
-    title: "Beyond the hype. Into the design process.",
+    title: "Generative AI and E-commerce: by Maëlle Gavet",
     category: "In the press",
     publication: "Techstars",
     date: "October 10, 2023",
@@ -53,19 +56,19 @@ const featuredArticles: JournalArticle[] = [
     imageAlt:
       "Techstars illustration accompanying its perspective on generative AI and e-commerce",
     excerpt:
-      "Maëlle Gavet explores the practical role of generative AI in retail, with Yoona among the examples.",
+      "GenAI is also helping retailers and designers slash waste and be more productive. yoona.ai, uses the tech to automate the product design process … shipment and material waste.",
     paragraphs: [
-      "Where does generative AI make a practical difference in retail? In her October 2023 perspective for Techstars, Maëlle Gavet looks beyond investment excitement to the everyday processes technology can improve.",
-      "Her article features Yoona as an example of AI applied to product design. It describes the opportunity to shorten development cycles while reducing the sampling, shipping and material waste associated with physical product development.",
-      "The broader perspective covers customer experience, personalization and business efficiency. For fashion teams, the design example makes that discussion tangible: the value of AI can begin well before a product reaches an online store.",
+      "yoona.ai, uses the tech to automate the product design process itself, drastically cutting time-to-market for fashion companies,",
     ],
     source:
       "https://www.techstars.com/blog/insights-and-trends/generative-ai-and-e-commerce-op-ed-by-maelle-gavet",
     imageCredit: "Techstars",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "from-fashion-designer-to-tech-founder",
-    title: "A designer’s instinct. A founder’s ambition.",
+    title: "It is still not normal to start a business as a woman",
     category: "Founder stories",
     publication: "TECHBOOK",
     date: "July 23, 2023",
@@ -73,19 +76,19 @@ const featuredArticles: JournalArticle[] = [
     imageAlt:
       "Anna Franziska Michel, Yoona CEO and co-founder, featured in TECHBOOK",
     excerpt:
-      "Anna Franziska Michel on creativity, technology and finding a different way to work.",
+      "Artificial intelligence, design, sustainability, production, technology – Anna Franziska Michel brings these things together with yoona.ai …",
     paragraphs: [
-      "Anna Franziska Michel’s route into technology started with the experience of designing fashion. In her TECHBOOK interview, she describes wanting more room for creativity and a more sustainable approach to developing products.",
-      "That search took her into software and research at HTW Berlin, exploring how artificial intelligence could support creative processes. Her perspective connects design knowledge with the practical realities of production.",
-      "The interview also explores her experience as a woman founding a technology company, the importance of community, and her hope that entrepreneurship will feel like a natural possibility for more women and girls.",
+      "Design, Nachhaltigkeit, Produktion, Technik – mit ihrem Unternehmen Yoona AI bringt Anna Franziska Michel diese Dinge zusammen.",
     ],
     source:
       "https://www.techbook.de/mobile-lifestyle/yoona-interview-anna-franziska-michel",
     imageCredit: "TECHBOOK / Yoona",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "fashion-meets-a-new-reality",
-    title: "Where fashion meets a new reality.",
+    title: "Yoonaverse 4 – Ein disruptives Event",
     category: "Yoonaverse",
     publication: "Fashionstreet Berlin",
     date: "July 7, 2023",
@@ -93,19 +96,19 @@ const featuredArticles: JournalArticle[] = [
     imageAlt:
       "Yoonaverse 4 artwork for its physical and virtual Berlin Fashion Week event",
     excerpt:
-      "Inside Yoonaverse 4: a meeting point for fashion, technology and a shared future.",
+      "Yoonaverse, die Brücke zwischen Mode und Technologie findet zur Berlin Modewoche zum vierten Mal statt…",
     paragraphs: [
-      "During Berlin Fashion Week in July 2023, Yoonaverse brought fashion professionals and technology specialists together in person and online. Fashionstreet Berlin’s preview documented the fourth edition’s program of conversations, workshops and emerging technology.",
-      "The physical conference took place at Station Berlin on July 11, alongside a virtual experience running during Fashion Week. Topics included artificial intelligence, sustainability and digital fashion, with opportunities for participants to exchange ideas across disciplines.",
-      "The format was recognized in Berlin’s Innovative Formate 2023 competition. It reflects the event’s central idea: fashion’s next steps can be explored together, across physical and digital spaces.",
+      "Yoonaverse, die Brücke zwischen Mode und Technologie findet zur Berlin Modewoche zum vierten Mal statt.",
     ],
     source:
       "https://www.fashionstreet-berlin.de/yoonaverse-4-ein-disruptives-event-der-berliner-modewoche/301760/",
     imageCredit: "Yoonaverse / PR via Fashionstreet Berlin",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-is-where-ideas-take-shape",
-    title: "Berlin is where ideas take shape.",
+    title: "Founding the future in Berlin: Artificial Intelligence",
     category: "In the press",
     publication: "Der Tagesspiegel",
     date: "From the archive",
@@ -114,18 +117,18 @@ const featuredArticles: JournalArticle[] = [
     imageAlt:
       "Anna Franziska Michel’s portrait featured in Tagesspiegel’s Berlin AI coverage",
     excerpt:
-      "Research, design and a city’s startup community come together in Yoona’s founding story.",
+      "yoona.ai . The startup is developing a B2B platform that uses AI in fashion design, thereby contributing to the sustainable use of ...",
     paragraphs: [
-      "A Tagesspiegel partner feature on Berlin’s AI ecosystem highlights the connections that help research become a business. Yoona appears as an example of a company linking design expertise with computer science.",
-      "The feature traces the company’s foundations to collaboration at HTW Berlin and identifies Yoona as a graduate of the K.I.E.Z. accelerator. It describes a B2B platform applying AI to fashion design with the aim of using time and materials more sustainably.",
-      "For Anna Franziska Michel, the ambition described in the feature extends beyond clothing to other areas of product design. Berlin’s research institutions and entrepreneurial networks provide the setting for that vision.",
+      "Das Startup entwickelt eine B2B-Plattform, die KI im Modedesign einsetzt und damit zu einem nachhaltigen Umgang mit Zeit und Materialien im Designprozess beiträgt.",
     ],
     source: "https://cmk.tagesspiegel.de/cms/articles/16315/mtssource/16314",
     imageCredit: "Yoona / Tagesspiegel partner feature",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "more-room-for-the-creative-part",
-    title: "More room for the creative part.",
+    title: "Digitized design process response to fashion trends",
     category: "In the press",
     publication: "Innovation Origins",
     date: "July 20, 2022",
@@ -133,15 +136,15 @@ const featuredArticles: JournalArticle[] = [
     imageAlt:
       "Fashion design imagery accompanying Innovation Origins’ profile of Yoona",
     excerpt:
-      "How a designer’s experience led to a different approach to digital product development.",
+      "START-UPS - Berlin-based start-up Yoona.ai has developed AI modules for digital product development to shorten…",
     paragraphs: [
-      "In its 2022 profile, Innovation Origins explores the question that helped inspire Yoona: how can product development keep up with fashion without consuming so much time and material? Anna Franziska Michel’s own design experience provided the starting point.",
-      "The interview describes research into neural networks at HTW Berlin and an approach using company data, mood boards and technical drawings to support digital design. It also examines how digital models could reduce reliance on physical samples.",
-      "Alongside the technology, Michel discusses building a team that understands both engineering and design. The profile offers a view of the company’s early ambitions and the collaboration needed to bring them to life.",
+      "Now Yoona.ai, her software-as-a-service solution, is running partially automated and has already been tested in large German fashion companies.",
     ],
     source:
       "https://ioplus.nl/archive/en/digitized-design-process-accelerates-response-to-fashion-trends/",
     imageCredit: "Pixabay / Mary Black, via Innovation Origins",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
 ];
 
@@ -149,3 +152,20 @@ export const articles: JournalArticle[] = [
   ...featuredArticles,
   ...archiveArticles,
 ];
+
+export function isYoonaArticle(article: JournalArticle) {
+  const hostname = new URL(article.source).hostname;
+  return hostname === "yoona.ai" || hostname.endsWith(".yoona.ai");
+}
+
+export function getArticleLink(article: JournalArticle) {
+  return {
+    href: `/press/${article.slug}`,
+    external: false,
+    label: isYoonaArticle(article)
+      ? "Read article"
+      : article.sourceStatus === "unavailable"
+        ? "Read archive excerpt"
+        : "Read excerpt",
+  };
+}

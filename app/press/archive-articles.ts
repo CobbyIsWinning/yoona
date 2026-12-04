@@ -1,27 +1,37 @@
 import type { JournalArticle } from "./articles";
 
-// Additional distinct links from both sections of yoona.ai/press, reviewed 4 December 2026.
-// Repeated URLs are represented once. Dates are included only when the linked coverage confirms them.
-// Retired or repurposed destinations remain archived without a live outbound link.
+// Published archive headlines and teasers; short publisher excerpts are verbatim.
+// The Yoona-hosted post preserves its complete original article text and quote.
+// Unverified or retired publisher pages use the labelled original archive excerpt.
 export const archiveArticles: JournalArticle[] = [
   {
     slug: "machines-get-creative",
-    title: "Machines get creative: How AI supports design process",
+    title: "When machines get creative:How AI supports the design process",
     category: "In the press",
-    publication: "Yoona / AI:MAG",
+    publication: "Yoona",
+    author: "Anna Franziska Michel",
     date: "October 10, 2023",
     image: "/images/press/archive/coverage-02.png",
     imageAlt: "Yoona / AI:MAG card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "An AI:MAG feature on bringing artificial intelligence into product design.",
+      "The future of product design will be significantly shaped by Artificial Intelligence (AI) in the coming years.",
     paragraphs: [
-      "Yoona’s own blog introduces its appearance in AI:MAG 02/2023. The feature considers how generative AI can support fashion design, improve business efficiency and help teams work toward more sustainable processes.",
+      "The future of product design will be significantly shaped by Artificial Intelligence (AI) in the coming years. One company leading this revolution is yoona.ai. This SaaS platform utilizes AI to assist designers and businesses in making their work more efficient and creative. It offers a variety of applications, from automating time-consuming tasks to generating new design ideas.",
+      'Anna Franziska Michel, CEO, and Co-Founder of yoona.ai, emphasizes the importance of AI in the design field: "AI can optimize processes based on extensive data analysis while supporting creativity. We use AI to provide designers with a wider range of possibilities, helping them work faster and more efficiently. AI can act as a partner, enabling creatives to use their skills in new and innovative ways, focusing solely on their strengths."',
+      'The collaboration of "Human and Machine" in design isn\'t a new concept. Visionary Apple CEO, Steve Jobs, described in 1996 how designers would become programmers, injecting their visions directly into machines, expressing creativity without limitations.',
+      "This partnership is now a reality. In fields like Generative Design, designers and engineers use AI algorithms and cloud computing to develop design solutions with countless alternatives rapidly. For instance, Airbus utilized generative AI design to create a cabin partition for the A320 fleet, resulting in a partition 45% lighter than its predecessor, offering practical advantages such as reduced fuel consumption and emissions.",
+      "Similarly, yoona.ai works, offering production-ready AI-driven design solutions based on data analysis, trends, predictions, and in-house design expertise. Tailored designs for various demographics lead to higher customer satisfaction and loyalty.",
+      "Additionally, combining AI with technologies like Virtual Reality (VR) and Augmented Reality (AR) opens new presentation possibilities. Immersive experiences allow customers to perceive products and services in entirely novel ways, leading to innovative and impressive design solutions, from hyper-realistic 3D models to physical objects.",
+      "One noteworthy application of AI in the design domain is Lalaland.ai, a company using advanced AI to create hyper-realistic models catering to diverse body types, ages, sizes, and skin tones. Levi Strauss & Co.'s partnership with Lalaland.ai demonstrates the potential of AI to enhance customer experiences and inclusivity in the fashion industry.",
+      "However, while AI offers immense potential, it comes with limitations. Human creativity establishes emotional connections with designs, making them unique. Yoona.ai addresses this by automating repetitive tasks, enabling designers to concentrate on creative decisions. The challenge of biased results due to incomplete or unbalanced data is tackled through comprehensive analysis, ensuring designs are unbiased and accessible to everyone.",
+      "In conclusion, integrating AI into the design process presents significant advantages for businesses and designers. While challenges exist, responsible AI use ensures designs are accessible and inclusive. Recognising and utilising technology's benefits in the design process can lead to enhanced efficiency and superior products, fostering a future where AI aids creatives in developing innovative and engaging designs.",
     ],
     source:
       "https://www.yoona.ai/blog/ai-supports-the-design-process-yoona-ai-design-tool",
     imageCredit: "Yoona press archive / Yoona / AI:MAG",
-    summaryKind: "archive",
+    contentKind: "article",
+    quotedParagraphs: [1],
   },
   {
     slug: "metaverse-fashion-rtl",
@@ -34,15 +44,16 @@ export const archiveArticles: JournalArticle[] = [
       "RTL+ / Creators of the Metaverse card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Anna Franziska Michel joins Creators of the Metaverse for a fashion conversation.",
+      "Mit Anna Franziska Michel, Mitgründerin und CEO von yoona.ai - ausgezeichnet mit dem European Metaverse Award…",
     paragraphs: [
-      "This archived podcast listing features Yoona’s co-founder and CEO in a discussion about fashion and the metaverse. The press archive also highlights her recognition through the European Metaverse Award.",
+      "Mit Anna Franziska Michel, Mitgründerin und CEO von yoona.ai - ausgezeichnet mit dem European Metaverse Award…",
     ],
     source:
       "https://plus.rtl.de/podcast/creators-of-the-metaverse-der-web3-und-vr-ar-xr-podcast-mit-ben-harmanus-wazr7p3z4wcm2/12-metaverse-fashion-mit-anna-franziska-michel-von-yoonaai-web3-chat-7bc8ldw7xc496",
     imageCredit: "Yoona press archive / RTL+ / Creators of the Metaverse",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-fashion-week-july-2023",
@@ -53,14 +64,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-05.png",
     imageAlt: "Berlin City Report card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "Berlin City Report looks back at the July 2023 fashion program.",
+    excerpt:
+      "Berlin Fashion Week begeistert mit starken Kollektionen und eindrucksvollen Inszenierungen. Vom 10. bis zum 13. Juli 2023 traf sich…",
     paragraphs: [
-      "This Berlin Fashion Week report covers the collections and presentations that brought the city’s fashion community together in July 2023. Yoona includes the report in its record of coverage around that edition.",
+      "Beim Yoonaverse-Festival, das ebenfalls auf dem Gelände der STATION Berlin, aber auch im Metaverse stattfand, drehte sich alles um die Zukunft.",
     ],
     source:
       "https://www.berlin-city-report.de/joomla/index.php/mode/2002-berlin-fashion-week-2024",
     imageCredit: "Yoona press archive / Berlin City Report",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "traceability-revolution-yoonaverse",
@@ -72,14 +85,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "The ID Factory card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "The ID Factory explores digital product passports and fashion supply chains.",
+      "The Role of Digital Product Passport in Business, Regulation, and Collaboration. Like every year we participate with…",
     paragraphs: [
-      "Following Yoonaverse 2023, The ID Factory examines digital product passports as a way to improve traceability. The discussion connects business requirements, regulation and industry collaboration with the transition toward circular supply chains.",
+      "The Yoonaverse event, the hybrid conference (live and in the metaverse) focused on technology, innovation and sustainability in fashion.",
     ],
     source:
       "https://theidfactory.com/blog/fashions-traceability-revolution-yoonaverse-2023/",
     imageCredit: "Yoona press archive / The ID Factory",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "tech-events-guide",
@@ -91,13 +105,14 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Bizzabo card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Yoonaverse appears in Yoona’s archive of technology conference coverage.",
+      "Searching for the top tech events to attend in 2023? We’ve done all the work for you! This carefully curated conference directory…",
     paragraphs: [
-      "Yoona’s press archive links Bizzabo’s technology-events guide under its 2023 conference headline. Bizzabo updates this guide over time, so the current destination may describe a later edition of its conference selection.",
+      "Searching for the top tech events to attend in 2023? We’ve done all the work for you! This carefully curated conference directory…",
     ],
     source: "https://www.bizzabo.com/blog/technology-events",
     imageCredit: "Yoona press archive / Bizzabo",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "strong-and-different-berlin-fashion-week",
@@ -108,14 +123,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-08.png",
     imageAlt: "GoSee card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "GoSee previews Berlin Fashion Week’s July 2023 edition.",
+    excerpt:
+      "From 10 to 13 July, 2023, Berlin Fashion Week is presenting a top-notch program…",
     paragraphs: [
-      "GoSee’s preview brings together the fashion, culture and creative communities taking part in Berlin Fashion Week. Its headline frames the July program around distinctive collections and presentations in the city’s historic settings.",
+      "the Yoonaverse conference is also taking place this July, addressing all facets of digital transformation within the fashion industry",
     ],
     source:
       "https://www.gosee.news/news/events/-strong-and-different-berlin-fashion-week-celebrates-contemporary-fashion-cultural-creative-diversity-against-historical-backdrops-10-thru-13-july-2023-62514/member/9863",
     imageCredit: "Yoona press archive / GoSee",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-fashion-week-ss24-preview",
@@ -126,13 +143,15 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-09.png",
     imageAlt: "Kultur24 Berlin card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "Kultur24 Berlin previews the spring/summer 2024 fashion season.",
+    excerpt:
+      "Nachdem kurzzeitig durch den vorübergehenden Weggang der beiden Modemessen PREMIUM und SEEK nach Frankfurt die Präsentationen…",
     paragraphs: [
-      "This preview examines Berlin’s fashion-week landscape ahead of the SS24 presentations. It places the city’s shows and trade fairs in the wider context of changes to the local industry calendar.",
+      "Yoonaverse – brings fashion and technology together and shows the possible future digital fashion world in the Metaverse from July 10th -14th.",
     ],
     source: "https://kultur24-berlin.de/preview-berlin-fashion-week-ss-2024/",
     imageCredit: "Yoona press archive / Kultur24 Berlin",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-fashion-week-calendar",
@@ -143,14 +162,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-10.png",
     imageAlt: "Berlin Fashion Week card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "The official event calendar linked from Yoona’s press archive.",
+    excerpt:
+      "Alle OPEN TO PUBLIC Events sind auf der Studio2Retail Website zu finden. Für RSVP und Registrierungen zu den Shows und…",
     paragraphs: [
-      "The archived calendar entry points readers toward Berlin Fashion Week’s show and event listings. Yoona’s press page references public events, invitations and registration information associated with the fashion-week program.",
+      "Alle OPEN TO PUBLIC Events sind auf der Studio2Retail Website zu finden. Für RSVP und Registrierungen zu den Shows und…",
     ],
     source: "https://fashionweek.berlin/kalender.html",
     imageCredit: "Yoona press archive / Berlin Fashion Week",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "seek-berlin-blonde",
@@ -162,14 +183,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "BLONDE Magazine card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "BLONDE’s guide connects SEEK, curated brands and emerging fashion technology.",
+      "It’s time for Berlin Fashion Week. Packt eure besten Outfits ein und auf zur SEEK! Zwischen kuratierten Brands…",
     paragraphs: [
-      "BLONDE’s Berlin Fashion Week guide introduces SEEK alongside technology trends and the Conscious Club. It gives visitors a view of the brands, conversations and related events taking place around the trade show.",
+      "Eine immersive Konferenz zu den Themen Kreislaufwirtschaft, Disrupting Learning, KI, AR VR, Wertschöpfungskette, web3, und Innovation im Bereich Technologie für Modemarken.",
     ],
     source:
       "https://blonde.de/style/on-tour-to-berlin-das-erwartet-euch-bei-der-seek",
     imageCredit: "Yoona press archive / BLONDE Magazine",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "beyond-fashion-second-edition",
@@ -181,14 +203,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "TextilWirtschaft card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "TextilWirtschaft previews a larger sustainability platform and new discussions.",
+      "Die zweite Ausgabe der neuen Berliner Nachhaltigkeitsplattform Beyond Fashion, die von 11. bis 13. Juli wieder…",
     paragraphs: [
-      "The second Beyond Fashion edition was planned for Berlin’s Atelier Gardens in July 2023. TextilWirtschaft’s preview describes more than 50 brands assessed against the platform’s sustainability criteria, with additional discussions about the industry’s environmental responsibilities.",
+      "Neben den mehr als 50 nach eigens entwickelten Sustain-Kriterien bewerteten Brands sind erstmals auch Diskussionsrunden zum Thema Nachhaltigkeit geplant.",
     ],
     source:
       "https://www.textilwirtschaft.de/business/news/nachhaltige-plattform-auf-der-berlin-fashion-week-zweite-beyond-fashion-mit-mehr-labels-und-talkrunden-240808",
     imageCredit: "Yoona press archive / TextilWirtschaft",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-4-immersive-experience",
@@ -200,14 +223,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Premium Group card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Premium Group’s archived listing presents Yoonaverse’s immersive fashion experience.",
+      "The award-winning immersive experience redefining Berlin Fashion Week …",
     paragraphs: [
-      "Yoona’s press archive links Premium Group’s event listing for the fourth Yoonaverse edition. The entry positions the event as an immersive part of Berlin Fashion Week, bringing fashion audiences into contact with new technology.",
+      "The award-winning immersive experience redefining Berlin Fashion Week …",
     ],
     source: "https://www.premium-group.com/de/events",
     imageCredit: "Yoona press archive / Premium Group",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-fashion-week-ss24-program",
@@ -218,14 +242,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-15.png",
     imageAlt: "Fashionstreet Berlin card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "Fashionstreet Berlin maps the July 2023 fashion-week program.",
+    excerpt:
+      "In knapp 3 Wochen dreht sich in der Hauptstadt wieder alles um das Thema Mode. Die Berlin Fashion Week…",
     paragraphs: [
-      "This program preview introduces the spring/summer 2024 presentations scheduled across Berlin. Rather than a single central venue, the coverage describes a citywide program of shows and events.",
+      "die sich mit sämtlichen Facetten der digitalen Transformation innerhalb der Modebranche auseinandersetzt und ins Berlin Metaverse gestreamt wird.",
     ],
     source:
       "https://www.fashionstreet-berlin.de/berlin-fashion-week-im-juli-2023-programm-bfw-ss24/301149/",
     imageCredit: "Yoona press archive / Fashionstreet Berlin",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "next-berlin-fashion-week-spin-off",
@@ -236,14 +262,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-16.png",
     imageAlt: "The SPIN OFF card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "The SPIN OFF introduces the July 2023 Berlin schedule.",
+    excerpt:
+      "From July 10 to July 13, 2023, Berlin Fashion Week will return and will recall innovative fashion insiders and fans to…",
     paragraphs: [
-      "The trade publication’s preview outlines the approaching Berlin Fashion Week edition and its program for industry visitors. Yoona’s archive includes it among the coverage connecting the city’s fashion and creative communities.",
+      "the Yoonaverse conference will also take place, addressing all facets of digital transformation within the fashion industry",
     ],
     source:
       "https://www.the-spin-off.com/news/stories/The-Shows-Thats-all-you-need-to-know-about-next-Berlin-Fashion-Week-17327",
     imageCredit: "Yoona press archive / The SPIN OFF",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "premium-seek-berlin-spanish",
@@ -255,14 +283,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "FashionNetwork Español card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "FashionNetwork’s Spanish coverage previews Premium and SEEK in Berlin.",
+      "Para la próxima edición, los días 11 y 12 de julio, en paralelo a la Semana de la Moda de Berlín, el Grupo Premium quiere presentarse…",
     paragraphs: [
-      "This report introduces the July editions of Premium and SEEK alongside Berlin Fashion Week. It offers an international trade perspective on the fairs and their place in the city’s fashion program.",
+      "Para la próxima edición, los días 11 y 12 de julio, en paralelo a la Semana de la Moda de Berlín, el Grupo Premium quiere presentarse…",
     ],
     source:
       "https://es.fashionnetwork.com/news/Los-salones-premium-y-seek-calientan-motores-en-berlin,1534558.html",
     imageCredit: "Yoona press archive / FashionNetwork Español",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-fashion-week-collections",
@@ -273,15 +302,17 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-18.png",
     imageAlt: "Projekt Zukunft card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "Projekt Zukunft reflects on Berlin’s July fashion presentations.",
+    excerpt:
+      "Vom 10. bis zum 13. Juli traf sich die Mode- und Kreativszene im Rahmen der…",
     paragraphs: [
-      "The archived report looks back at the collections and staging that shaped Berlin Fashion Week in July 2023. It records the meeting of the city’s fashion and creative sectors during the summer edition.",
+      "Vom 10. bis zum 13. Juli traf sich die Mode- und Kreativszene im Rahmen der…",
     ],
     source:
       "https://projektzukunft.berlin.de/blog/news-detail/berlin-fashion-week-begeistert-mit-starken-kollektionen-und-eindrucksvollen-inszenierungen",
     imageCredit: "Yoona press archive / Projekt Zukunft",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "premium-seek-starting-blocks",
@@ -292,14 +323,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-19.png",
     imageAlt: "FashionNetwork card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "FashionNetwork previews the next Premium and SEEK trade fairs.",
+    excerpt:
+      "For the upcoming edition on July 11 and 12, parallel to Berlin Fashion Week, the Premium Group wants to present itself…",
     paragraphs: [
-      "FashionNetwork’s English-language report looks ahead to the July 2023 editions of the Berlin fairs. The preview places Premium Group’s plans alongside the wider Berlin Fashion Week schedule.",
+      "For the upcoming edition on July 11 and 12, parallel to Berlin Fashion Week, the Premium Group wants to present itself…",
     ],
     source:
       "https://ww.fashionnetwork.com/news/Berlin-premium-and-seek-are-in-the-starting-blocks,1534277.html",
     imageCredit: "Yoona press archive / FashionNetwork",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "echox-nft-pass-yoonaverse",
@@ -310,14 +343,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-20.png",
     imageAlt: "Web3+ card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "Web3+ covers EchoX’s digital pass for the Yoonaverse forum.",
+    excerpt:
+      "EchoX, a Taiwanese Web3 technology provider, created an NFT pass for Yoonaverse, the official cooperation forum…",
     paragraphs: [
-      "The archive entry describes a pass created by Taiwanese technology provider EchoX for Yoonaverse. It connects Web3 applications with the experience of attending a fashion and technology event.",
+      "EchoX, a Taiwanese Web3 technology provider, created an NFT pass for Yoonaverse, the official cooperation forum…",
     ],
     source: "https://web3plus.bnext.com.tw/article/1169",
     imageCredit: "Yoona press archive / Web3+",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "echox-berlin-fashion-week",
@@ -328,15 +363,17 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-21.png",
     imageAlt: "AlexaBlockchain card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "AlexaBlockchain reports on EchoX’s role at Yoonaverse.",
+    excerpt:
+      "EchoX has provided the official technology forum Web3 application service for both Yoonaverse and the Berlin Fashion Week…",
     paragraphs: [
-      "Yoona’s archive describes EchoX providing Web3 application services for Yoonaverse and Berlin Fashion Week. The coverage records a Taiwanese technology company taking part in Berlin’s fashion-technology forum.",
+      "EchoX has provided the official technology forum Web3 application service for both Yoonaverse and the Berlin Fashion Week…",
     ],
     source:
       "https://alexablockchain.com/echox-debuts-in-berlin-fashion-week-yoonaverse-forum/",
     imageCredit: "Yoona press archive / AlexaBlockchain",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "echox-taiwan-web3-blockcast",
@@ -348,14 +385,13 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Blockcast card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Blockcast covers a Taiwanese Web3 company’s participation in Berlin.",
-    paragraphs: [
-      "Blockcast’s report introduces EchoX’s presence at Yoonaverse during Berlin Fashion Week. It describes the company’s exhibition space and its contribution to conversations about Web3 applications and examples from Asia.",
-    ],
+      'The international fashion event "Berlin Fashion Week" was grandly held in Berlin, the capital of Germany, on July 12, Taiwan time . The "Berlin…',
+    paragraphs: ["Yoonaverse 包含三十多場主題演講"],
     source:
       "https://blockcast.it/2023/07/12/taiwan-web-3-echox-supported-the-berlin-fashionweek/",
     imageCredit: "Yoona press archive / Blockcast",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-design-technology-community",
@@ -367,14 +403,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "visitBerlin card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "VisitBerlin’s event listing connects design, technology and community.",
+      "The YOONAVERSE festival takes place as a conference in Berlin as well as in the Metaverse and brings design and technology together…",
     paragraphs: [
-      "The archived visitor listing presents Yoonaverse as a festival and conference spanning Berlin and the metaverse. Its focus is the exchange between people working in design and emerging technology.",
+      "The YOONAVERSE festival takes place as a conference in Berlin as well as in the Metaverse and brings design and technology together…",
     ],
     source: "https://www.visitberlin.de/en/event/yoonaverse",
     imageCredit: "Yoona press archive / visitBerlin",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "marc-cain-yoonaverse-fashionnetwork",
@@ -386,14 +423,16 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt:
       "FashionNetwork Deutschland card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "FashionNetwork reports on Marc Cain joining the hybrid event.",
+    excerpt:
+      "Marc Cain ist Teil der diesjährigen Yoonaverse. Die Hybridmesse ist Teil der Berlin Fashion Week. Noch bis zum Freitag, 14. Juli…",
     paragraphs: [
-      "This German-language report places Marc Cain in the Yoonaverse program during Berlin Fashion Week. The archived coverage highlights the brand’s participation in an event combining physical and digital formats.",
+      "Marc Cain ist Teil der diesjährigen Yoonaverse. Die Hybridmesse ist Teil der Berlin Fashion Week. Noch bis zum Freitag, 14. Juli…",
     ],
     source:
       "https://de.fashionnetwork.com/news/Marc-cain-zeigt-auf-der-yoonaverse,1535648.html",
     imageCredit: "Yoona press archive / FashionNetwork Deutschland",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-innovation-funding",
@@ -405,14 +444,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Textination card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Textination reports on support for Yoonaverse’s July fashion-week edition.",
+      'Das Yoonaverse® Event wird mit einem Preisgeld von 100.000 Euro im Rahmen des Wettbewerbs "Innovative Formate…',
     paragraphs: [
-      "Textination’s announcement records a €100,000 award for Yoonaverse through the Innovative Formate competition. The funding supported the event’s place in the July 2023 Berlin Fashion Week program.",
+      'mit einem Preisgeld von 100.000 Euro im Rahmen des Wettbewerbs "Innovative Formate der Kreativ- und Medienwirtschaft" vom Berliner Senat gefördert.',
     ],
     source:
       "https://textination.de/de/news/entry/foerderung-fuer-yoonaverse-zur-fashion-week-im-juli",
     imageCredit: "Yoona press archive / Textination",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-fashion-week-day-five",
@@ -424,13 +464,14 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Bspoque card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Bspoque includes Yoonaverse in its final-day fashion-week highlights.",
+      "And with day 5 the Berlin Fashion Weeks Spring/Summer 2024 ends, but not without highlights…",
     paragraphs: [
-      "Bspoque’s day-five recap closes its Berlin Fashion Week coverage with several designers and Yoonaverse. The report offers a snapshot of the shows and events at the end of the spring/summer 2024 edition.",
+      "everything revolved around the future. The goal: to understand and apply technologies and create a global community.",
     ],
     source: "https://bspoque.com/berlin-fashion-week-highlights-day-5/",
     imageCredit: "Yoona press archive / Bspoque",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "fashion-ai-metaverse-podcast",
@@ -443,14 +484,15 @@ export const archiveArticles: JournalArticle[] = [
       "Think FUTURESK / Apple Podcasts card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "A Think FUTURESK podcast conversation with Anna Franziska Michel.",
+      "Gucci, Givenchy, Balenciaga — kaum eine Woche vergeht, ohne dass sich die eine oder andere Fashion-Brand in “das Metaverse” stürzt…",
     paragraphs: [
-      "This podcast episode explores where fashion, artificial intelligence and the metaverse meet. Anna Franziska Michel joins the conversation to discuss the relationship between creative brands and emerging digital environments.",
+      "Gemeinsam mit Anna Franziska Michel, Gründerin und Geschäftsführerin von yoona.ai, blicken wir hinter die Kulissen.",
     ],
     source:
       "https://podcasts.apple.com/de/podcast/14-fashion-ai-metaverse-wie-passt-das-zusammen-mit/id1586792825?i=1000576338888",
     imageCredit: "Yoona press archive / Think FUTURESK / Apple Podcasts",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-technological-global-immersive",
@@ -462,14 +504,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "TheStyle.World card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "TheStyle.World covers Yoonaverse’s physical and virtual conference format.",
+      "The Yoonaverse Conference series combines high quality innovative and technological content with direct digital application in both a virtual…",
     paragraphs: [
-      "This report considers how the Yoonaverse conference brings technology discussions into both in-person and virtual settings. It connects artificial intelligence and metaverse experiences with fashion’s digital development.",
+      "with direct digital application in both a virtual Berlin Fashion Week and the entire digital fashion value chain.",
     ],
     source:
       "https://www.thestyle.world/berlin-fashion-week-technological-global-immersive-through-the-yoonaverse-conference/",
     imageCredit: "Yoona press archive / TheStyle.World",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "marc-cain-hybrid-yoonaverse",
@@ -481,14 +524,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Textilmitteilungen card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Textilmitteilungen’s archived report follows Marc Cain into Yoonaverse.",
+      "Im Rahmen der Berlin Fashion Week, die vom 10. bis zum 14. Juli stattfindet, ist Marc Cain der diesjährigen Yoonaverse…",
     paragraphs: [
-      "The original press entry places Marc Cain at Yoonaverse during the July Berlin Fashion Week. It records the brand’s involvement in the hybrid event as part of the wider fashion-week program.",
+      "Im Rahmen der Berlin Fashion Week, die vom 10. bis zum 14. Juli stattfindet, ist Marc Cain der diesjährigen Yoonaverse…",
     ],
     source: "https://www.textilmitteilungen.de/node/19623",
     imageCredit: "Yoona press archive / Textilmitteilungen",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-4-event-listing",
@@ -500,14 +544,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "HappeningNext card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "An archived event listing for networking, technology and immersive fashion.",
+      "LISTEN LEARN & EXPERIENCE the future of fashion at Yoonaverse - as the European Tech & Fashion Mecca…",
     paragraphs: [
-      "The listing records Yoonaverse 4 at STATION Berlin on July 11, 2023. It introduces a day of networking and emerging technology within the Berlin Fashion Week calendar.",
+      "EXPERIENCE the future of fashion at Yoonaverse - as the European Tech & Fashion Mecca whilst you network with top industry leaders.",
     ],
     source:
       "https://happeningnext.com/event/yoonaverse-4-top-networking-cutting-edge-tech-andamp-immersive-fashion-eid1ar9vs5tpk",
     imageCredit: "Yoona press archive / HappeningNext",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "echox-web3-0xzx",
@@ -519,13 +564,14 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "0xzx card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "0xzx’s coverage records EchoX’s appearance at Berlin Fashion Week.",
+      'The international fashion event "Berlin Fashion Week" was grandly held in Berlin, the capital of Germany, on July 12, Taiwan time…',
     paragraphs: [
-      "This archived report follows the Taiwanese Web3 service provider into Berlin’s fashion-technology setting. Yoona’s press entry links the coverage to EchoX’s participation in the Yoonaverse forum.",
+      'The international fashion event "Berlin Fashion Week" was grandly held in Berlin, the capital of Germany, on July 12, Taiwan time…',
     ],
     source: "https://0xzx.com/2023071217053585246.html",
     imageCredit: "Yoona press archive / 0xzx",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-fashion-week-innovation-sustainability",
@@ -537,14 +583,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Scandinavian MIND card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Scandinavian MIND examines a changing role for Berlin Fashion Week.",
+      "Despite heat strokes and holidays, fashion never sleeps. And in a period which usually echoes empty in the fashion…",
     paragraphs: [
-      "Scandinavian MIND considers the direction of Berlin Fashion Week under Fashion Council Germany. The report looks at innovation and sustainability as part of the event’s changing identity.",
+      "One of them is Yoonaverse, a hybrid conference focusing on technology, innovation and sustainability in fashion.",
     ],
     source:
       "https://scandinavianmind.com/news/berlin-fashion-week-transforms-with-innovation-and-sustainability-in-focus",
     imageCredit: "Yoona press archive / Scandinavian MIND",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-innovative-formate-award",
@@ -556,15 +603,16 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Frauen Business card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Frauen Business reports on Yoonaverse winning an innovation competition.",
+      "Yoonaverse® – Berliner Senat fördert innovative Veranstaltung zur Fashion Week im Juli 2023. Das erfolgreiche Yoonaverse® Event wird…",
     paragraphs: [
-      "This archived announcement connects Yoonaverse with support from Berlin’s senate administration. It records the event’s recognition through Innovative Formate ahead of the July 2023 fashion-week edition.",
+      "Yoonaverse® – Berliner Senat fördert innovative Veranstaltung zur Fashion Week im Juli 2023. Das erfolgreiche Yoonaverse® Event wird…",
     ],
     source:
       "http://www.frauen-business.at/business/unternehmen/yoonaverse-gewinnt-wettbewerb-innovative-formate-berliner-senatsverwaltung-188157.aspx",
     imageCredit: "Yoona press archive / Frauen Business",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "digital-transformation-fashion",
@@ -576,15 +624,16 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "TextilWirtschaft card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "TextilWirtschaft’s special explores change across design, production and sales.",
+      "Etablierte Geschäftsmodelle, gelernte Prozesse, reiche Erfahrungen. Reicht das? Heute? Und in Zukunft? Wohl wissend, dass Tradition…",
     paragraphs: [
-      "The archived special considers how established fashion businesses prepare for digital transformation. Its framing connects familiar business processes with new approaches across the value chain.",
+      "Etablierte Geschäftsmodelle, gelernte Prozesse, reiche Erfahrungen. Reicht das? Heute? Und in Zukunft? Wohl wissend, dass Tradition…",
     ],
     source:
       "https://www.textilwirtschaft.de/themen-specials/Digitale-Transformation",
     imageCredit: "Yoona press archive / TextilWirtschaft",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "berlin-innovative-formate-winners",
@@ -596,14 +645,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Berlin Senate card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Berlin’s official announcement names the Innovative Formate competition winners.",
+      "Die Gewinner:innen des Wettbewerbs Innovative Formate zugunsten der Kreativ- und Medienwirtschaft…",
     paragraphs: [
-      "This senate press release records the competition supporting Berlin’s creative and media industries. Yoona includes the announcement in its archive of coverage around Yoonaverse and innovative event formats.",
+      "Design und Technologie werden bei YOONAVERSE zusammengebracht und sind bei einer Konferenz in Berlin als auch im Metaverse zu sehen.",
     ],
     source:
       "https://www.berlin.de/sen/web/presse/pressemitteilungen/2023/pressemitteilung.1313721.php",
     imageCredit: "Yoona press archive / Berlin Senate",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "ai-fashion-world-wmn",
@@ -615,14 +665,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "wmn card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "wmn explores the influence of artificial intelligence on fashion.",
+      "Wir alle reden momentan von künstlicher Intelligenz. Wir haben uns deswegen mal angeschaut, wie KI…",
     paragraphs: [
-      "The article considers how AI is changing the fashion world and the questions that follow from that change. Yoona’s press archive includes it in the wider discussion about technology and creative work.",
+      "So wurde auch dieses Jahr wieder das Metaversum von Yoona.ai, namens „Yoonaverse – The Berlin Metaverse„, vorgestellt.",
     ],
     source:
       "https://www.wmn.de/lifestyle/fashion/kuenstliche-intelligenz-uebernimmt-ki-auch-bald-die-modewelt-id489059",
     imageCredit: "Yoona press archive / wmn",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "virtual-try-ons-fashion-returns",
@@ -634,14 +685,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "ellexx card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "ellexx weighs virtual fashion’s sustainability promise against consumption.",
+      "Virtuelle Anproben und Modedesign an Avataren – neue Technologien sollen die Modeindustrie nachhaltiger…",
     paragraphs: [
-      "The first part of this fashion-metaverse series examines virtual try-ons and avatar-based design. It also questions whether new tools can address overconsumption on their own, keeping the environmental discussion broader than technology alone.",
+      "Mit yoona.ai entwickelt sie eine Software-Lösung für Modeunternehmen, die den Designprozess auf wenige Klicks verkürzt, dank eines 3D-Modellierungs-Tools.",
     ],
     source:
       "https://www.ellexx.com/de/themen/nachhaltigkeit/ki-ai-modebranche-rucksendungen-vermeiden-news/",
     imageCredit: "Yoona press archive / ellexx",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "anna-michel-eu-startups-interview",
@@ -653,14 +705,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "EU-Startups card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "EU-Startups speaks with Yoona’s co-founder about building a company.",
+      "Founded in 2020, yoona.ai is a Berlin-based AI-based B2B software solution, shortening the value chain of the fashion…",
     paragraphs: [
-      "The interview introduces the Berlin company’s AI approach to fashion’s value chain. Anna Franziska Michel discusses the people and collective effort involved in her ambition to build an international business.",
+      "Founded in 2020, yoona.ai is a Berlin-based AI-based B2B software solution, shortening the value chain of the fashion…",
     ],
     source:
       "https://www.eu-startups.com/2022/02/we-will-only-be-successful-in-building-a-global-leading-company-in-a-great-force-of-people-and-power-interview-with-anna-franziska-michel-ceo-and-co-founder-of-yoona/",
     imageCredit: "Yoona press archive / EU-Startups",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-summit-future-of-fashion",
@@ -672,14 +725,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Fashionstreet Berlin card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Fashionstreet Berlin previews the launch of the Yoonaverse Summit.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland…",
     paragraphs: [
-      "The May 2022 preview introduces a summit bringing together fashion companies and technology specialists. Its speaker program includes H&M beyond, Telekom, North Sails, One Ocean Foundation and Yoona.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source:
       "https://www.fashionstreet-berlin.de/yoonaverse-summit-wie-sieht-die-zukunft-der-modebranche-aus/288678/",
     imageCredit: "Yoona press archive / Fashionstreet Berlin",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoona-franzmagazine-profile",
@@ -691,14 +745,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "franzmagazine card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "franzmagazine profiles Anna Franziska Michel’s ambitions for fashion technology.",
+      "Anna Franziska Michel hat mit ihrem im Herbst 2020 in Berlin gegründeten Start-up yoona.ai Großes vor…",
     paragraphs: [
-      "This founder profile introduces Michel and the Berlin startup she established in 2020. The archive’s headline captures the scale of her ambition for AI in fashion and product development.",
+      "So helfen wir Unternehmen die Menge an nichtverkauften Stücken zu reduzieren, gleichzeitig können wir erhöhen, was verkauft wird.",
     ],
     source:
       "https://franzmagazine.com/2022/02/23/tech-start-up-yoona-ai-der-tesla-fuer-die-fashion-welt/",
     imageCredit: "Yoona press archive / franzmagazine",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoona-launches-yoonaverse",
@@ -711,14 +766,15 @@ export const archiveArticles: JournalArticle[] = [
       "FashionNetwork Deutschland card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "FashionNetwork reports on Yoona’s own metaverse during Berlin Fashion Week.",
+      'Im Rahmen der kommenden Berlin Fashion Week präsentiert das Berliner Start-up Yoona.ai das "Yoonaverse – The Berlin Metaverse"…',
     paragraphs: [
-      "The archived announcement introduces Yoonaverse – The Berlin Metaverse in connection with the upcoming fashion-week program. It records an early step in Yoona’s work linking physical fashion events with digital spaces.",
+      'Im Rahmen der kommenden Berlin Fashion Week präsentiert das Berliner Start-up Yoona.ai das "Yoonaverse – The Berlin Metaverse"…',
     ],
     source:
       "https://de.fashionnetwork.com/news/Yoona-ai-geht-mit-eigenem-metaversum-an-den-start,1452544.html",
     imageCredit: "Yoona press archive / FashionNetwork Deutschland",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "fashion-week-berlin-metaverse",
@@ -730,14 +786,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Location Insider card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Location Insider’s archived preview follows Berlin Fashion Week online.",
+      "Im Rahmen der Fashion Week Berlin (16. bis 21. Januar 2023) wird es kommende Woche erstmals auch ein begleitendes Metaverse…",
     paragraphs: [
-      "The entry describes a metaverse accompanying Berlin Fashion Week in January 2023. It places the digital experience alongside the city’s physical fashion-week events.",
+      "Im Rahmen der Fashion Week Berlin (16. bis 21. Januar 2023) wird es kommende Woche erstmals auch ein begleitendes Metaverse…",
     ],
     source: "https://locationinsider.de/fashion-week-berlin-goes-metaverse/",
     imageCredit: "Yoona press archive / Location Insider",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-chapter-two",
@@ -749,14 +806,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "HappeningNext card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "An archived listing for a hybrid fashion and technology conference.",
+      "The Yoonaverse Hybrid Conference - is where fashion & technology meet towards circularity. No more easy talk & more action for change…",
     paragraphs: [
-      "The Chapter II listing records a January 17, 2023 event at Itsapark The Villa in Berlin. It frames the conference around connecting fashion, technology and circularity.",
+      "The Yoonaverse Hybrid Conference - is where fashion & technology meet towards circularity.",
     ],
     source:
       "https://happeningnext.com/event/yoonaverse-chapter-ii-eid1ar9ofah3k",
     imageCredit: "Yoona press archive / HappeningNext",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "gerry-weber-ai-design-development",
@@ -768,14 +826,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "TextilWirtschaft card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Gerry Weber’s creative teams explore AI-supported collection development.",
+      "Künstliche Intelligenz trifft Design. Die Kreativ-Teams von Gerry Weber steigen jetzt noch ein Stück tiefer in die digitale Kollektionsentwicklung ein …",
     paragraphs: [
-      "TextilWirtschaft’s pilot-project report describes Gerry Weber moving further into digital collection development. The stated priorities include improving design processes, conserving resources and reducing overproduction.",
+      "Dafür kooperiert das Unternehmen aus Halle/Westfalen mit der Software von Yoona.ai und deren CEO und Gründerin Anna-Franziska Michel.",
     ],
     source:
       "https://www.textilwirtschaft.de/business/news/digitales-pilotprojekt-gerry-weber-steigt-in-ki-basierte-designentwicklung-ein-233078",
     imageCredit: "Yoona press archive / TextilWirtschaft",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "digital-pioneers-fashion-projekt-zukunft",
@@ -787,15 +846,16 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Projekt Zukunft card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Projekt Zukunft interviews Yoona’s founder about a changing fashion industry.",
+      "Die Modebranche befindet sich im Wandel – nicht zuletzt durch die Corona-Pandemie. Warum das auch eine Chance sein kann …",
     paragraphs: [
-      "This archived interview considers the opportunities within fashion’s transformation during the pandemic. Anna Franziska Michel appears as a founder pursuing digital approaches to the industry’s established ways of working.",
+      "Die Modebranche befindet sich im Wandel – nicht zuletzt durch die Corona-Pandemie. Warum das auch eine Chance sein kann …",
     ],
     source:
       "https://projektzukunft.berlin.de/news/news-detail/wir-sind-die-digitalen-pioniere-in-der-modeindustrie",
     imageCredit: "Yoona press archive / Projekt Zukunft",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "handelsblatt-sustainable-fashion-ai",
@@ -807,14 +867,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Handelsblatt card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Handelsblatt profiles a founder applying AI to fashion’s waste problem.",
+      "Rund 400.000 Tonnen Textilabfall produziert Deutschland jährlich. Gründerin Anna Franziska Michel will das mit digitalisiertem Design ändern …",
     paragraphs: [
-      "The Female Founders Award coverage introduces Michel’s ambition to make fashion more sustainable through digital design. It connects the company’s early work with the scale of textile waste in Germany.",
+      "Die App erstellt Farbkonzepte, Prints, einzelne Designs und gesamte Kollektionen.",
     ],
     source:
       "https://www.handelsblatt.com/technik/thespark/female-founders-award-2020-diese-gruenderin-will-mit-ki-die-modebranche-nachhaltiger-machen/26261110.html",
     imageCredit: "Yoona press archive / Handelsblatt",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "netcoo-anna-michel-profile",
@@ -826,14 +887,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Netcoo card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Netcoo profiles Anna Franziska Michel and her B2B design software.",
+      "Keine Spielerei, sondern State-Of-The-Art ist die innovative B2B-Software, die Michel ersonnen hat. Denn mit yoona.ai hat die Digital-Lead-Award …",
     paragraphs: [
-      "Netcoo’s founder profile describes a software approach aimed at changing how fashion products are designed. The interview presents Michel’s international ambition and the background to Yoona’s development.",
+      "reduziert yoona.ai langwierige manuelle Designprozesse auf wenige Mausklicks, entwirft neue Bestseller und kann sogar kommende Trends entdecken.",
     ],
     source:
       "https://www.netcoo.com/startups/anna-franziska-michel-wir-koennen-tesla-fuer-die-fashion-welt-werden/",
     imageCredit: "Yoona press archive / Netcoo",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "ai-fashion-industry-crisis",
@@ -845,14 +907,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Fashionstreet Berlin card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Fashionstreet Berlin introduces Yoona Technology during an industry crisis.",
+      "Die Modeindustrie steht vor der größten Krise ihrer Geschichte – Modedesignerin löst es mit einer Künstlichen Intelligenz …",
     paragraphs: [
-      "This early profile explores a designer’s response to the fashion industry’s difficulties. It presents artificial intelligence as the foundation of Yoona Technology’s approach to changing established design processes.",
+      "Das innovative YOONA Tool ermöglicht eine ganzheitliche Lösung für Mode- und Kreativunternehmen.",
     ],
     source:
       "https://www.fashionstreet-berlin.de/mit-kuenstlicher-intelligenz-die-krise-der-modeindustrie-ueberwinden-yoona-technology/279216/",
     imageCredit: "Yoona press archive / Fashionstreet Berlin",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "startupvalley-positive-founder-mindset",
@@ -864,13 +927,14 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "StartupValley card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "StartupValley interviews the team behind a tool made by designers for designers.",
+      "yoona.ai KI basierte Softwarelösung zur Digitalisierung und Automatisierung von Designprozessen in der Fashion-Welt …",
     paragraphs: [
-      "The interview introduces Yoona’s AI-based approach to digitizing and automating fashion design. Its headline emphasizes the positive, practical mindset involved in building the business.",
+      "eine KI-basierte Softwarelösung zur Digitalisierung & Automatisierung von Designprozessen in der Fashion-Welt entwickelt.",
     ],
     source: "https://www.startupvalley.news/de/yoona-ai/",
     imageCredit: "Yoona press archive / StartupValley",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "sustainable-success-stories-2021",
@@ -882,14 +946,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "TextilWirtschaft card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Yoona’s archive links TextilWirtschaft’s 2021 sustainability success stories.",
+      "Das Ziel ist klar. Die Umsetzung ist anspruchsvoll. Um eine Sustainable Success Story zu schreiben, braucht es Mut, Ausdauer und Kreativität …",
     paragraphs: [
-      "This entry points to the trade publication’s collection of sustainable-business stories. Yoona’s archived introduction emphasizes the persistence and creativity involved in putting environmental ambitions into practice.",
+      "Das Ziel ist klar. Die Umsetzung ist anspruchsvoll. Um eine Sustainable Success Story zu schreiben, braucht es Mut, Ausdauer und Kreativität …",
     ],
     source: "https://www.textilwirtschaft.de/mediadaten/TW100/",
     imageCredit: "Yoona press archive / TextilWirtschaft",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "berliner-zeitung-ai-founder",
@@ -901,14 +966,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Berliner Zeitung card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Berliner Zeitung profiles a founder working toward a different design process.",
+      "Eine KI als Modedesigner? So geht Zukunft, davon ist Anna Franziska Michel überzeugt und hat dafür das Start-up yoona.ai gegründet …",
     paragraphs: [
-      "The article introduces Anna Franziska Michel and Yoona Technology as an example of AI entering fashion design. It records the founder’s conviction that digital tools could change the industry’s creative work.",
+      "Michel konnte bereits große Modeunternehmen als Kunden gewinnen, unter anderem Ernsting's Family und Vaude.",
     ],
     source:
       "https://www.berliner-zeitung.de/zukunft-technologie/wie-eine-gruenderin-mit-kuenstlicher-intelligenz-die-modewelt-veraendern-will-li.120015",
     imageCredit: "Yoona press archive / Berliner Zeitung",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "designers-new-perspective-xing",
@@ -920,15 +986,16 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "XING card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "An archived XING story considers AI’s effect on the designer’s role.",
+      "Mit Yoona.ai erschuf Modedesignerin Anna Franziska Michel eine Künstliche Intelligenz, die innerhalb weniger Sekunden Unmengen an Designideen …",
     paragraphs: [
-      "The archive entry describes a system capable of producing many design ideas quickly. It frames that capability as a new perspective on the profession and the relationship between designers and technology.",
+      "Mit Yoona.ai erschuf Modedesignerin Anna Franziska Michel eine Künstliche Intelligenz, die innerhalb weniger Sekunden Unmengen an Designideen …",
     ],
     source:
       "https://www.xing.com/news/articles/wenn-der-roboter-mode-entwirft-ki-gibt-dem-beruf-des-designers-eine-neue-perspektive-4127215",
     imageCredit: "Yoona press archive / XING",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "top-magazin-berlin-founder-profile",
@@ -939,14 +1006,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-54.png",
     imageAlt: "TOP Magazin Berlin card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "TOP Magazin Berlin’s 2021 issue features Anna Franziska Michel.",
+    excerpt:
+      "Sie ist Mutter von zwei Kindern, Künstlerin, Designerin, Internet-Pionierin und absolute Tech-Trendsetterin …",
     paragraphs: [
-      "Yoona’s archive links this magazine issue for a profile of its founder. The accompanying introduction connects her experiences as a parent, artist, designer and technology entrepreneur.",
+      "Sie ist Mutter von zwei Kindern, Künstlerin, Designerin, Internet-Pionierin und absolute Tech-Trendsetterin …",
     ],
     source:
       "https://www.raz-verlag.de/publikationen-archiv/top-magazin-berlin-02-21/",
     imageCredit: "Yoona press archive / TOP Magazin Berlin",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "2021-best-year-of-our-lives",
@@ -957,14 +1026,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-57.png",
     imageAlt: "WELT card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "WELT’s story includes a reflection on starting an AI business.",
+    excerpt:
+      "«2020 habe ich ein Start-up gegründet, das heute sieben Mitarbeiter hat. Unser Produkt ist eine KI-Software, die wie …",
     paragraphs: [
-      "The article asks when people experience the best years of their lives. Yoona’s archived excerpt includes a founder reflecting on starting the company in 2020 and building an early team.",
+      "«2020 habe ich ein Start-up gegründet, das heute sieben Mitarbeiter hat. Unser Produkt ist eine KI-Software, die wie …",
     ],
     source:
       "https://www.welt.de/kmpkt/article234146372/Zufriedenheit-Die-besten-Jahre-im-Leben-liegen-zwischen-30-und-34.html",
     imageCredit: "Yoona press archive / WELT",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "artistry-carpet-fashion-show",
@@ -976,19 +1047,20 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Marco Polo Experience card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "An archived Marco Polo Experience report combines fashion, performance and AI.",
+      "A historical artistry luxury carpet fashion show and dance performance which is the first ever in history opened the 2nd day of the fashion factor 7th edition…",
     paragraphs: [
-      "This report’s archived introduction describes an artistry carpet fashion show and dance performance at Fashion Factor. Yoona includes the story among its coverage of creative uses of technology in fashion.",
+      "A historical artistry luxury carpet fashion show and dance performance which is the first ever in history opened the 2nd day of the fashion factor 7th edition…",
     ],
     source:
       "https://marcopoloexperience.com/lifestyle/the-worlds-first-ever-artistry-carpet-fashion-show-the-first-art-catwalk-and-fashion-ai-design-were-the-new-fashion-trend-setting-at-the-fashion-factor-for-the-year-2024",
     imageCredit: "Yoona press archive / Marco Polo Experience",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-bsozd",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin",
     category: "Yoonaverse",
     publication: "Bsozd",
     date: "May 5, 2022",
@@ -996,17 +1068,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Bsozd card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Bsozd shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und …",
     paragraphs: [
-      "Bsozd carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://www.bsozd.com/231349/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / Bsozd",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-creative-city",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse - The tech catalyst for fashion and technology",
     category: "Yoonaverse",
     publication: "Creative City Berlin",
     date: "From the archive",
@@ -1014,18 +1087,19 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Creative City Berlin card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Creative City Berlin shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und ….",
     paragraphs: [
-      "Creative City Berlin carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source:
       "https://www.creative-city-berlin.de/de/events/event/yoonaverse-the-tech-catalyst-for-fashion-and-technology/7685260/",
     imageCredit: "Yoona press archive / Creative City Berlin",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-coinstelegram",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "TELEKOM, H&M BEYOND & YOONA.AI INVITE",
     category: "Yoonaverse",
     publication: "Coinstelegram",
     date: "May 8, 2022",
@@ -1033,18 +1107,19 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Coinstelegram card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Coinstelegram shares the launch of a summit connecting fashion and technology.",
+      "On May 19, 2022, the YOONAVERSE Summit will start, a series of events that brings together fashion companies and technological innovations for the …",
     paragraphs: [
-      "Coinstelegram carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "a series of events that brings together fashion companies and technological innovations for the first time in Germany.",
     ],
     source:
       "https://coinstelegram.com/press-release/telekom-hm-beyond-yoona-ai-invite/",
     imageCredit: "Yoona press archive / Coinstelegram",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-firmenpresse",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "The Tech Catalyst For Fashion And Circularity …",
     category: "Yoonaverse",
     publication: "Firmenpresse",
     date: "May 5, 2022",
@@ -1052,18 +1127,19 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Firmenpresse card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Firmenpresse shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische …",
     paragraphs: [
-      "Firmenpresse carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source:
       "https://www.firmenpresse.de/pressinfo1977807-yoonaverse-berlin.html",
     imageCredit: "Yoona press archive / Firmenpresse",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-digital-bb",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse: The tech catalyst fashion & circularity",
     category: "Yoonaverse",
     publication: "Digital BB",
     date: "From the archive",
@@ -1071,18 +1147,19 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Digital BB card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Digital BB shares the launch of a summit connecting fashion and technology.",
+      "An event of great conversations, networking and inspiring gurus from the fashion and tech industry! We will build the bridge in between and you can be part!",
     paragraphs: [
-      "Digital BB carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "at YOONAVERSE we are opening, building and leading the way, together with visionary companies & their guru individuals.",
     ],
     source:
       "https://www.digital-bb.de/eventdetail/yoonaverse-the-tech-catalyst-fashion-circularity-berlin-chapter-0",
     imageCredit: "Yoona press archive / Digital BB",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-itiko",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin",
     category: "Yoonaverse",
     publication: "IT-I-Ko",
     date: "May 5, 2022",
@@ -1090,17 +1167,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "IT-I-Ko card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "IT-I-Ko shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische …",
     paragraphs: [
-      "IT-I-Ko carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://www.itiko.de/artikel/1977807/yoonaverse-berlin.html",
     imageCredit: "Yoona press archive / IT-I-Ko",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-inar",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin",
     category: "Yoonaverse",
     publication: "INAR",
     date: "May 5, 2022",
@@ -1108,17 +1186,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "INAR card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "INAR shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische ….",
     paragraphs: [
-      "INAR carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://www.inar.de/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / INAR",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-groblin",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse: The tech catalyst fashion & circularity",
     category: "Yoonaverse",
     publication: "Groblin",
     date: "From the archive",
@@ -1126,17 +1205,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Groblin card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Groblin shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische …",
     paragraphs: [
-      "Groblin carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische …",
     ],
     source: "https://groblin.de/neues/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / Groblin",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-itnote",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin: The Tech Catalyst For Fashion And …",
     category: "Yoonaverse",
     publication: "ITnote",
     date: "May 5, 2022",
@@ -1144,17 +1224,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "ITnote card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "ITnote shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     paragraphs: [
-      "ITnote carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://www.itnote.de/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / ITnote",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-it-management",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "…TELEKOM, H&M BEYOND & YOONA.AI LADEN EIN",
     category: "Yoonaverse",
     publication: "IT-Management.today",
     date: "May 5, 2022",
@@ -1162,17 +1243,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "IT-Management.today card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "IT-Management.today shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     paragraphs: [
-      "IT-Management.today carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://www.it-management.today/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / IT-Management.today",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-pflumm",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin: The Tech Catalyst For Fashion And …",
     category: "Yoonaverse",
     publication: "Pflumm",
     date: "From the archive",
@@ -1180,18 +1262,19 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Pflumm card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Pflumm shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     paragraphs: [
-      "Pflumm carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     ],
     source: "https://www.pflumm.de/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / Pflumm",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-onprnews",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin: OnPrNews.com",
     category: "Yoonaverse",
     publication: "Onprnews",
     date: "May 5, 2022",
@@ -1199,17 +1282,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Onprnews card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Onprnews shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     paragraphs: [
-      "Onprnews carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://www.onprnews.com/229511/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / Onprnews",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-neue-pressemitteilungen",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin: The Tech Catalyst For Fashion And …",
     category: "Yoonaverse",
     publication: "Neue Pressemitteilungen",
     date: "May 5, 2022",
@@ -1217,17 +1301,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Neue Pressemitteilungen card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Neue Pressemitteilungen shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     paragraphs: [
-      "Neue Pressemitteilungen carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://neue-pressemitteilungen.de/yoonaverse-berlin.html",
     imageCredit: "Yoona press archive / Neue Pressemitteilungen",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-pressnetwork",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin: The Tech Catalyst For Fashion And …",
     category: "Yoonaverse",
     publication: "PressNetwork",
     date: "From the archive",
@@ -1235,17 +1320,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "PressNetwork card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "PressNetwork shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     paragraphs: [
-      "PressNetwork carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     ],
     source: "https://pressnetwork.de/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / PressNetwork",
-    summaryKind: "archive",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-presse-board",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin: The Tech Catalyst For Fashion And …",
     category: "Yoonaverse",
     publication: "Presse-Board",
     date: "May 5, 2022",
@@ -1253,17 +1339,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Presse-Board card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Presse-Board shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     paragraphs: [
-      "Presse-Board carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://www.presse-board.de/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / Presse-Board",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-prnews24",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "Yoonaverse Berlin: The Tech Catalyst For Fashion And …",
     category: "Yoonaverse",
     publication: "PRNEWS24",
     date: "May 5, 2022",
@@ -1271,17 +1358,18 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "PRNEWS24 card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "PRNEWS24 shares the launch of a summit connecting fashion and technology.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische…",
     paragraphs: [
-      "PRNEWS24 carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source: "https://www.prnews24.com/293806/yoonaverse-berlin/",
     imageCredit: "Yoona press archive / PRNEWS24",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-chapter-zero-zeitblatt",
-    title: "Yoonaverse: the tech catalyst for fashion and circularity",
+    title: "YOONAVERSE – Chapter Zero – The Tech Catalyst For …",
     category: "Yoonaverse",
     publication: "ZEITBLATT",
     date: "May 5, 2022",
@@ -1289,14 +1377,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "ZEITBLATT card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "ZEITBLATT shares the launch of a summit connecting fashion and technology.",
+      "Auf den ersten Blick haben Berlin Partner, Telekom, H&M beyond, North Sails, One Ocean Foundation, SyncReality, Liberitutti, Temera, Plateau Candy…",
     paragraphs: [
-      "ZEITBLATT carried an announcement for the Yoonaverse launch in May 2022. The summit was introduced as a meeting point for fashion companies, technology specialists and organizations exploring circularity.",
+      "Am 19. Mai 2022 startet mit dem YOONAVERSE-Summit die Eventreihe, die erstmals in Deutschland Modeunternehmen und technologische Innovationen gezielt zusammenbringt.",
     ],
     source:
       "https://zeitblatt.com/yoonaverse-chapter-zero-the-tech-catalyst-for-fashion-and-circularity/",
     imageCredit: "Yoona press archive / ZEITBLATT",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "fashion-without-borders",
@@ -1308,15 +1397,16 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Marco Polo Experience card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "An archived Marco Polo Experience story looks beyond the physical runway.",
+      "Even if the Berlin Senate prefers traditional implementations to innovative Web3 solutions when awarding its Fashion Week funding – the future is unstoppable.",
     paragraphs: [
-      "The original entry considers fashion-week experiences shaped by digital and Web3 ideas. Its framing places Yoonaverse in a discussion about how fashion events could reach beyond traditional boundaries.",
+      "Even if the Berlin Senate prefers traditional implementations to innovative Web3 solutions when awarding its Fashion Week funding – the future is unstoppable.",
     ],
     source:
       "https://marcopoloexperience.com/technologies/fashion-week-berlin-becomes-fashion-without-borders",
     imageCredit: "Yoona press archive / Marco Polo Experience",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-popula-listing",
@@ -1328,14 +1418,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Popula card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Popula’s archived directory entry records Yoonaverse as a Berlin location.",
+      'Die Location "Yoonaverse" in der Stadt Berlin, wurde Montag, 02. Mai 2022 angelegt. Derzeit findest du 5709 weitere Locations in Berlin.',
     paragraphs: [
-      "The original directory entry lists Yoonaverse in Berlin and records its addition in May 2022. Yoona included it in its archive of event and venue listings connected with the Yoonaverse launch.",
+      'Die Location "Yoonaverse" in der Stadt Berlin, wurde Montag, 02. Mai 2022 angelegt. Derzeit findest du 5709 weitere Locations in Berlin.',
     ],
     source: "http://www.popula.de/berlin/206780_yoonaverse-berlin",
     imageCredit: "Yoona press archive / Popula",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-chapter-three",
@@ -1347,13 +1438,14 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "Swiss Equity magazin card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "Swiss Equity magazin covers another chapter of the Yoonaverse conference.",
+      "Berlin – Zur FashionWeek Berlin geht auch die YOONAVERSE-Conference in eine weitere Runde. Unter dem Motto „Connecting dots between fashion …",
     paragraphs: [
-      "The archived introduction describes Yoonaverse returning during Berlin Fashion Week. The entry places the conference around the idea of connecting different parts of fashion and technology.",
+      "Berlin – Zur FashionWeek Berlin geht auch die YOONAVERSE-Conference in eine weitere Runde.",
     ],
     source: "https://se-medien.ch/tag/yoona-ai/",
     imageCredit: "Yoona press archive / Swiss Equity magazin",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-berlin-chapter-zero-listing",
@@ -1364,14 +1456,16 @@ export const archiveArticles: JournalArticle[] = [
     image: "/images/press/archive/coverage-81.png",
     imageAlt: "HappeningNext card artwork from Yoona’s press archive",
     imageFit: "contain",
-    excerpt: "An archived listing for the first Berlin Yoonaverse summit.",
+    excerpt:
+      "An event of great conversations, networking and inspiring gurus from the fashion and tech industry! We will build the bridge in between and you can be part!",
     paragraphs: [
-      "The Chapter 0 listing records an event on May 19, 2022 at Auguststraße 11 in Berlin. It introduces conversations and networking between people working across fashion, technology and circularity.",
+      "at YOONAVERSE we are opening, building and leading the way, together with visionary companies & their guru individuals.",
     ],
     source:
       "https://happeningnext.com/event/yoonaverse-the-tech-catalyst-fashion-andamp-circularity-berlin-chapter-0-eid4snvpt0ug41",
     imageCredit: "Yoona press archive / HappeningNext",
-    summaryKind: "archive",
+    excerptSource: "publisher",
+    quotedParagraphs: [0],
   },
   {
     slug: "yoonaverse-fifth-edition",
@@ -1383,15 +1477,16 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "TheStyle.World card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "TheStyle.World’s archived coverage follows Yoonaverse into its fifth edition.",
+      "Berlin Fashion week February 7, 2024 Yoonaverse, currently in its 5th edition as part of Berlin Fashion Week, is delving…",
     paragraphs: [
-      "Yoona’s press archive records a February 2024 Berlin Fashion Week appearance for Yoonaverse’s fifth edition. The entry continues the event series’ exploration of fashion and technology.",
+      "Berlin Fashion week February 7, 2024 Yoonaverse, currently in its 5th edition as part of Berlin Fashion Week, is delving…",
     ],
     source:
       "https://www.thestyle.world/berlin-fashion-weekyoonaverses-5th-edition-at-berlin-fashion-week/",
     imageCredit: "Yoona press archive / TheStyle.World",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
   {
     slug: "off-the-runway-fashion-tech-edit",
@@ -1403,14 +1498,15 @@ export const archiveArticles: JournalArticle[] = [
     imageAlt: "GLITCH Magazine card artwork from Yoona’s press archive",
     imageFit: "contain",
     excerpt:
-      "GLITCH Magazine’s archived edit explores fashion beyond the runway.",
+      "Berlin Fashion Week is disrupting the industry. From immersive experiences, digital runways, web 3, phygital clothes to educational panels about fashion…",
     paragraphs: [
-      "The entry introduces immersive experiences, digital runways, Web3 and fashion combining physical and digital elements. It places educational panels and technology experiments alongside Berlin Fashion Week’s established presentation formats.",
+      "Berlin Fashion Week is disrupting the industry. From immersive experiences, digital runways, web 3, phygital clothes to educational panels about fashion…",
     ],
     source:
       "https://glitchmagazine.xyz/off-the-runway-berlin-fashion-tech-edit/",
     imageCredit: "Yoona press archive / GLITCH Magazine",
-    summaryKind: "archive",
     sourceStatus: "unavailable",
+    excerptSource: "archive",
+    quotedParagraphs: [0],
   },
 ];
