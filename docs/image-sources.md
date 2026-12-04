@@ -69,3 +69,11 @@ Portraits use the source CDN’s 750px renditions, stored locally in their deliv
 - `public/images/team/melisa-cilli.png`: Melisa Cilli, https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/92e7f9b3-e16f-4057-9d11-913b639c0360/Bildschirmfoto+2026-08-14+um+10.57.12.png?format=750w
 - `public/images/team/kamran-valijonov.png`: Kamran Valijonov, https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/15a49fe7-29bd-4680-b0e5-45357bf155c2/4.png?format=750w
 - `public/images/team/sethu-ramanathan.png`: Sethu Ramanathan, https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/69eb3aa5-bc55-475f-ae2f-8c49c2520afc/5.png?format=750w
+
+## Complete press archive
+
+On 4 December 2026, both article sections of https://www.yoona.ai/press were reviewed: 84 cards link to 81 distinct stories. The existing six featured stories are preserved, and 75 archive summaries were added. Repeated URLs share one entry; syndicated announcements on different publications retain distinct entries.
+
+The 75 additional card images are downloaded from the original Squarespace CDN artwork at `format=750w` and stored under `public/images/press/archive/`. `docs/press-archive-sources.json` records every local image, original image URL, publication destination, and archive slug. Publisher artwork is displayed with `object-contain` so logos and text remain intact. Total downloaded artwork is approximately 1.8 MB.
+
+Archive text consists of short original summaries based on the press listing and checked publisher metadata, not reproductions of full articles. Confirmed original publication dates are retained; otherwise entries say “From the archive.” The conference guide remains linked as a living publisher page and is identified as updated over time. Twenty original destinations are retired, expired, redirected away from the story, or repurposed; those entries retain the original URL in the source data but offer Yoona’s press archive as their outbound reading link. Access blocks alone do not mark a source as retired.

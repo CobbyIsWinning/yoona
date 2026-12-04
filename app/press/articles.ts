@@ -1,3 +1,5 @@
+import { archiveArticles } from "./archive-articles";
+
 export type JournalCategory = "In the press" | "Founder stories" | "Yoonaverse";
 
 export type JournalArticle = {
@@ -9,6 +11,9 @@ export type JournalArticle = {
   image: string;
   imageAlt: string;
   imagePosition?: string;
+  imageFit?: "cover" | "contain";
+  summaryKind?: "archive";
+  sourceStatus?: "unavailable";
   excerpt: string;
   paragraphs: string[];
   source: string;
@@ -17,7 +22,7 @@ export type JournalArticle = {
 
 // Original editorial summaries of the coverage linked from yoona.ai/press.
 // Source dates describe the original coverage, rather than a new publication.
-export const articles: JournalArticle[] = [
+const featuredArticles: JournalArticle[] = [
   {
     slug: "a-new-chapter-for-women-founders",
     title: "A new chapter for women building what’s next.",
@@ -138,4 +143,9 @@ export const articles: JournalArticle[] = [
       "https://ioplus.nl/archive/en/digitized-design-process-accelerates-response-to-fashion-trends/",
     imageCredit: "Pixabay / Mary Black, via Innovation Origins",
   },
+];
+
+export const articles: JournalArticle[] = [
+  ...featuredArticles,
+  ...archiveArticles,
 ];

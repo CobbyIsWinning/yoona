@@ -1,0 +1,533 @@
+{
+  "archive": "https://www.yoona.ai/press",
+  "reviewed": "2026-12-04",
+  "originalCards": 84,
+  "distinctStories": 81,
+  "entries": [
+    {
+      "slug": "machines-get-creative",
+      "source": "https://www.yoona.ai/blog/ai-supports-the-design-process-yoona-ai-design-tool",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/769bc565-ea1d-4243-af7f-f44b7de18863/AI-MAG-LOGO-retina.png",
+      "localImage": "/images/press/archive/coverage-02.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "metaverse-fashion-rtl",
+      "source": "https://plus.rtl.de/podcast/creators-of-the-metaverse-der-web3-und-vr-ar-xr-podcast-mit-ben-harmanus-wazr7p3z4wcm2/12-metaverse-fashion-mit-anna-franziska-michel-von-yoonaai-web3-chat-7bc8ldw7xc496",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/9df6dfa1-f393-44bd-ab75-49e2535f8c8f/RTL%2B_Logo_2021.svg.png",
+      "localImage": "/images/press/archive/coverage-04.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "berlin-fashion-week-july-2023",
+      "source": "https://www.berlin-city-report.de/joomla/index.php/mode/2002-berlin-fashion-week-2024",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/7bc1a7a5-3237-4e50-876a-12edab85b2b6/banner2.png",
+      "localImage": "/images/press/archive/coverage-05.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "traceability-revolution-yoonaverse",
+      "source": "https://theidfactory.com/blog/fashions-traceability-revolution-yoonaverse-2023/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/301dda20-9fe1-4f62-89e3-bae558572aa3/images-removebg-preview+%283%29.png",
+      "localImage": "/images/press/archive/coverage-06.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "tech-events-guide",
+      "source": "https://www.bizzabo.com/blog/technology-events",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/6a9a918d-dae9-43fc-a847-c5072ca03d43/bizzabo-logo-vector-2023-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-07.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "strong-and-different-berlin-fashion-week",
+      "source": "https://www.gosee.news/news/events/-strong-and-different-berlin-fashion-week-celebrates-contemporary-fashion-cultural-creative-diversity-against-historical-backdrops-10-thru-13-july-2023-62514/member/9863",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/63bddcff-79a4-4d54-9cfa-abbde6d5b73c/logo_gosee.png",
+      "localImage": "/images/press/archive/coverage-08.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "berlin-fashion-week-ss24-preview",
+      "source": "https://kultur24-berlin.de/preview-berlin-fashion-week-ss-2024/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/e024c668-1e05-4c0c-800f-23f3c388ec62/Screenshot_2024-03-22_at_10.09.46-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-09.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "berlin-fashion-week-calendar",
+      "source": "https://fashionweek.berlin/kalender.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/0900ac99-6ead-4e26-8d9d-87981d0d5cc3/images__1_-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-10.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "seek-berlin-blonde",
+      "source": "https://blonde.de/style/on-tour-to-berlin-das-erwartet-euch-bei-der-seek",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/fead557a-9bcc-4661-be1d-9a3c42d67bf4/Screenshot_2024-03-22_at_10.18.52-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-12.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "beyond-fashion-second-edition",
+      "source": "https://www.textilwirtschaft.de/business/news/nachhaltige-plattform-auf-der-berlin-fashion-week-zweite-beyond-fashion-mit-mehr-labels-und-talkrunden-240808",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/d35ffb81-1bfd-47dd-b398-bac12de49773/TextilWirtschaft_Logo.png",
+      "localImage": "/images/press/archive/coverage-13.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-4-immersive-experience",
+      "source": "https://www.premium-group.com/de/events",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/a8efc764-04b5-4b65-94ae-db85721d87ff/premium-group.png",
+      "localImage": "/images/press/archive/coverage-14.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "berlin-fashion-week-ss24-program",
+      "source": "https://www.fashionstreet-berlin.de/berlin-fashion-week-im-juli-2023-programm-bfw-ss24/301149/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/43d3341c-75a8-4b88-ad08-be6c8265bf37/FSB_logo_rgb-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-15.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "next-berlin-fashion-week-spin-off",
+      "source": "https://www.the-spin-off.com/news/stories/The-Shows-Thats-all-you-need-to-know-about-next-Berlin-Fashion-Week-17327",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/d754a007-b94c-43e2-8b8a-af3606cd87d2/images__2_-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-16.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "premium-seek-berlin-spanish",
+      "source": "https://es.fashionnetwork.com/news/Los-salones-premium-y-seek-calientan-motores-en-berlin,1534558.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/e0b8b47f-5ee7-411e-826b-0290cd433af8/6.fashion-network-logo-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-17.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "berlin-fashion-week-collections",
+      "source": "https://projektzukunft.berlin.de/blog/news-detail/berlin-fashion-week-begeistert-mit-starken-kollektionen-und-eindrucksvollen-inszenierungen",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/61434ea8-06e4-4aa0-8e36-96afdab0610a/images__3_-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-18.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "premium-seek-starting-blocks",
+      "source": "https://ww.fashionnetwork.com/news/Berlin-premium-and-seek-are-in-the-starting-blocks,1534277.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/d3d37f75-0bd4-4c9e-9564-cde69a057286/6.fashion-network-logo-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-19.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "echox-nft-pass-yoonaverse",
+      "source": "https://web3plus.bnext.com.tw/article/1169",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/160ea6d0-744f-43c6-806d-00011c0610fc/Protico_Partners_10_Web3%2B.png",
+      "localImage": "/images/press/archive/coverage-20.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "echox-berlin-fashion-week",
+      "source": "https://alexablockchain.com/echox-debuts-in-berlin-fashion-week-yoonaverse-forum/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/6f2c447a-dce7-40b1-a21e-ebc0b0b14558/AlexaBlockchain+%281%29.png",
+      "localImage": "/images/press/archive/coverage-21.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "echox-taiwan-web3-blockcast",
+      "source": "https://blockcast.it/2023/07/12/taiwan-web-3-echox-supported-the-berlin-fashionweek/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/4a946a5c-560a-4153-8c47-3f318c4d53c8/1584441672962.jpeg",
+      "localImage": "/images/press/archive/coverage-22.jpg",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-design-technology-community",
+      "source": "https://www.visitberlin.de/en/event/yoonaverse",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/15abff0e-b426-4f61-8d8b-c58ddc12e24c/visitberlin-de-logo-vector-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-23.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "marc-cain-yoonaverse-fashionnetwork",
+      "source": "https://de.fashionnetwork.com/news/Marc-cain-zeigt-auf-der-yoonaverse,1535648.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/6db0766f-13c0-489d-90e4-6ab4ea52f8d2/fashion-network-logo.png",
+      "localImage": "/images/press/archive/coverage-24.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-innovation-funding",
+      "source": "https://textination.de/de/news/entry/foerderung-fuer-yoonaverse-zur-fashion-week-im-juli",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/21ed624f-8639-43d4-b62d-a2e9caeee605/Logos+horizontal+%281200x600%29+%2850%29.png",
+      "localImage": "/images/press/archive/coverage-25.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "berlin-fashion-week-day-five",
+      "source": "https://bspoque.com/berlin-fashion-week-highlights-day-5/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/59a49219-19de-48d5-9bdc-665de2375751/B-Logo-full-23.png",
+      "localImage": "/images/press/archive/coverage-26.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "fashion-ai-metaverse-podcast",
+      "source": "https://podcasts.apple.com/de/podcast/14-fashion-ai-metaverse-wie-passt-das-zusammen-mit/id1586792825?i=1000576338888",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/6b66659e-f565-410a-b3f8-725827821ed4/apple-podcasts-scaled-fc687dd0f97da80a-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-27.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-technological-global-immersive",
+      "source": "https://www.thestyle.world/berlin-fashion-week-technological-global-immersive-through-the-yoonaverse-conference/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/a66ab3d9-c891-4342-9084-3d5b2f46f68a/images__1_-removebg-preview+%281%29.png",
+      "localImage": "/images/press/archive/coverage-28.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "marc-cain-hybrid-yoonaverse",
+      "source": "https://www.textilmitteilungen.de/node/19623",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/8af98d70-bbfd-44f5-88e1-5b0f329576e7/textilmitteilungen-de-vector-logo-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-29.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "yoonaverse-4-event-listing",
+      "source": "https://happeningnext.com/event/yoonaverse-4-top-networking-cutting-edge-tech-andamp-immersive-fashion-eid1ar9vs5tpk",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/a600093f-9db9-499f-b891-922cf76fa297/happening-next-logo.png",
+      "localImage": "/images/press/archive/coverage-30.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "echox-web3-0xzx",
+      "source": "https://0xzx.com/2023071217053585246.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/6c564edb-bb25-432a-8c75-afad6b75e22d/logo-0xzx.png",
+      "localImage": "/images/press/archive/coverage-31.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "berlin-fashion-week-innovation-sustainability",
+      "source": "https://scandinavianmind.com/news/berlin-fashion-week-transforms-with-innovation-and-sustainability-in-focus",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/5ca52bed-e2fa-498b-a15d-48f72bc83683/Logos+horizontal+%281200x600%29+%2851%29.png",
+      "localImage": "/images/press/archive/coverage-32.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-innovative-formate-award",
+      "source": "http://www.frauen-business.at/business/unternehmen/yoonaverse-gewinnt-wettbewerb-innovative-formate-berliner-senatsverwaltung-188157.aspx",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/b3422b19-e555-4685-9540-3306113efe3c/Logos+horizontal+%281200x600%29+%2852%29.png",
+      "localImage": "/images/press/archive/coverage-33.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "digital-transformation-fashion",
+      "source": "https://www.textilwirtschaft.de/themen-specials/Digitale-Transformation",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/a883378c-46a0-4563-ae24-fd7677c80b20/TextilWirtschaft_Logo.png",
+      "localImage": "/images/press/archive/coverage-34.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "berlin-innovative-formate-winners",
+      "source": "https://www.berlin.de/sen/web/presse/pressemitteilungen/2023/pressemitteilung.1313721.php",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/e96dc3cb-ce9b-42e8-b762-3db7deb27173/margin_1500_750_899671f1d5a245b719a2d9b0a2d4811b_b_logo_m_pw_rgb-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-35.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "ai-fashion-world-wmn",
+      "source": "https://www.wmn.de/lifestyle/fashion/kuenstliche-intelligenz-uebernimmt-ki-auch-bald-die-modewelt-id489059",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/e12a994f-4cf0-4c32-b3e8-07f78c2e83ea/cropped-wmn-logo.png",
+      "localImage": "/images/press/archive/coverage-36.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "virtual-try-ons-fashion-returns",
+      "source": "https://www.ellexx.com/de/themen/nachhaltigkeit/ki-ai-modebranche-rucksendungen-vermeiden-news/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/295edde9-8cb2-4067-a34d-7402c75c294a/Screenshot_2024-04-01_at_11.23.39-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-37.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "anna-michel-eu-startups-interview",
+      "source": "https://www.eu-startups.com/2022/02/we-will-only-be-successful-in-building-a-global-leading-company-in-a-great-force-of-people-and-power-interview-with-anna-franziska-michel-ceo-and-co-founder-of-yoona/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/fd873d92-fa95-4d35-a618-2e23b5a6f96e/EU-Startups-Logo-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-38.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-summit-future-of-fashion",
+      "source": "https://www.fashionstreet-berlin.de/yoonaverse-summit-wie-sieht-die-zukunft-der-modebranche-aus/288678/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/f24f55fe-9a83-4e12-af9b-dd9d6499ae80/FSB_logo_rgb.png",
+      "localImage": "/images/press/archive/coverage-39.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoona-franzmagazine-profile",
+      "source": "https://franzmagazine.com/2022/02/23/tech-start-up-yoona-ai-der-tesla-fuer-die-fashion-welt/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/fbb6302f-7465-41cc-bc37-b4b7375685ec/88fa31e7df4ddd847c9fe86df2cf0f93-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-40.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoona-launches-yoonaverse",
+      "source": "https://de.fashionnetwork.com/news/Yoona-ai-geht-mit-eigenem-metaversum-an-den-start,1452544.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/2f04ce97-e0a4-4299-af1b-3cb9d9abe983/fashion-network-logo.png",
+      "localImage": "/images/press/archive/coverage-41.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "fashion-week-berlin-metaverse",
+      "source": "https://locationinsider.de/fashion-week-berlin-goes-metaverse/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/c680cd5f-d14b-4bd0-b83b-b7665ed01893/Location-Insider-300dpi-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-43.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "yoonaverse-chapter-two",
+      "source": "https://happeningnext.com/event/yoonaverse-chapter-ii-eid1ar9ofah3k",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/176961fd-0683-4018-b56e-9a9f7929cdfa/happening-next-logo.png",
+      "localImage": "/images/press/archive/coverage-44.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "gerry-weber-ai-design-development",
+      "source": "https://www.textilwirtschaft.de/business/news/digitales-pilotprojekt-gerry-weber-steigt-in-ki-basierte-designentwicklung-ein-233078",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/de389680-39ae-4757-97a3-ccdda03164bb/TextilWirtschaft_Logo.png",
+      "localImage": "/images/press/archive/coverage-45.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "digital-pioneers-fashion-projekt-zukunft",
+      "source": "https://projektzukunft.berlin.de/news/news-detail/wir-sind-die-digitalen-pioniere-in-der-modeindustrie",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/5a5886da-6f64-40dc-8cf1-f99153503838/ProjektZukunft_neu_2021.png",
+      "localImage": "/images/press/archive/coverage-46.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "handelsblatt-sustainable-fashion-ai",
+      "source": "https://www.handelsblatt.com/technik/thespark/female-founders-award-2020-diese-gruenderin-will-mit-ki-die-modebranche-nachhaltiger-machen/26261110.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/fc20c761-6dc9-4a55-a907-765ab1758c7b/1200px-Handelsblatt_201x_logo.svg.png",
+      "localImage": "/images/press/archive/coverage-47.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "netcoo-anna-michel-profile",
+      "source": "https://www.netcoo.com/startups/anna-franziska-michel-wir-koennen-tesla-fuer-die-fashion-welt-werden/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/1784050b-ab4c-457d-9442-fcb29ab57f9d/logo_netcoo.png",
+      "localImage": "/images/press/archive/coverage-48.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "ai-fashion-industry-crisis",
+      "source": "https://www.fashionstreet-berlin.de/mit-kuenstlicher-intelligenz-die-krise-der-modeindustrie-ueberwinden-yoona-technology/279216/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/398a704b-c315-4a79-8753-39fded10cedb/FSB_logo_rgb.png",
+      "localImage": "/images/press/archive/coverage-49.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "startupvalley-positive-founder-mindset",
+      "source": "https://www.startupvalley.news/de/yoona-ai/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/95d2dce3-1d5f-4961-9a7e-16fad6089308/StartupValley-LOGO-neu-retina.png",
+      "localImage": "/images/press/archive/coverage-50.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "sustainable-success-stories-2021",
+      "source": "https://www.textilwirtschaft.de/mediadaten/TW100/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/9057e6b6-d0cc-4c13-b6fc-00f2876178a6/TextilWirtschaft_Logo.png",
+      "localImage": "/images/press/archive/coverage-51.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "berliner-zeitung-ai-founder",
+      "source": "https://www.berliner-zeitung.de/zukunft-technologie/wie-eine-gruenderin-mit-kuenstlicher-intelligenz-die-modewelt-veraendern-will-li.120015",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/a5b9290f-1b50-4846-8cf4-a1bd2ce66a2f/Berliner_Zeitung_%282022-10-11%29.svg.png",
+      "localImage": "/images/press/archive/coverage-52.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "designers-new-perspective-xing",
+      "source": "https://www.xing.com/news/articles/wenn-der-roboter-mode-entwirft-ki-gibt-dem-beruf-des-designers-eine-neue-perspektive-4127215",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/0ac77c43-a337-4e0d-8622-ffe7f8f0d858/1024px-Xing_logo.svg.png",
+      "localImage": "/images/press/archive/coverage-53.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "top-magazin-berlin-founder-profile",
+      "source": "https://www.raz-verlag.de/publikationen-archiv/top-magazin-berlin-02-21/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/2aa52bb7-a70a-41c7-b32b-b90b461753ca/cropped-cropped-cropped-header_b_neu2-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-54.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "2021-best-year-of-our-lives",
+      "source": "https://www.welt.de/kmpkt/article234146372/Zufriedenheit-Die-besten-Jahre-im-Leben-liegen-zwischen-30-und-34.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/b18e34e1-3bca-4805-8af5-a0d8c263440d/Welt_TV_Logo_2016.png",
+      "localImage": "/images/press/archive/coverage-57.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "artistry-carpet-fashion-show",
+      "source": "https://marcopoloexperience.com/lifestyle/the-worlds-first-ever-artistry-carpet-fashion-show-the-first-art-catwalk-and-fashion-ai-design-were-the-new-fashion-trend-setting-at-the-fashion-factor-for-the-year-2024",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/05fc7ea2-ea33-4bd1-a4cb-a683cc08ab86/mplogogrande31.png",
+      "localImage": "/images/press/archive/coverage-58.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "yoonaverse-bsozd",
+      "source": "https://www.bsozd.com/231349/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/9c36d659-d015-4b35-911b-df8969024b74/Screenshot_2024-04-02_at_10.09.19-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-60.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-creative-city",
+      "source": "https://www.creative-city-berlin.de/de/events/event/yoonaverse-the-tech-catalyst-for-fashion-and-technology/7685260/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/fccb7cbb-7a5a-459c-a988-96ade59c3a17/CreativeCity_neu.png",
+      "localImage": "/images/press/archive/coverage-61.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-coinstelegram",
+      "source": "https://coinstelegram.com/press-release/telekom-hm-beyond-yoona-ai-invite/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/8f2fefc2-dc43-47d3-91c1-6dace7a159fb/coinstelegram-logo-E5BDA3EA78-seeklogo.com.png",
+      "localImage": "/images/press/archive/coverage-62.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-firmenpresse",
+      "source": "https://www.firmenpresse.de/pressinfo1977807-yoonaverse-berlin.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/c1c5c3b6-6ae3-4a57-beae-b0cb761ace4e/firmenpresse-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-63.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-digital-bb",
+      "source": "https://www.digital-bb.de/eventdetail/yoonaverse-the-tech-catalyst-fashion-circularity-berlin-chapter-0",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/dd5fbaed-3fb8-4cc4-a56d-48888d3e91be/Screenshot_2024-04-02_at_10.18.02-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-65.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-itiko",
+      "source": "https://www.itiko.de/artikel/1977807/yoonaverse-berlin.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/f42b5c6f-77bf-4fca-95bf-63d8aaae1d57/itiko-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-66.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-inar",
+      "source": "https://www.inar.de/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/64420fd2-123d-4a6c-a369-97f768c8fc42/inar3-1.png",
+      "localImage": "/images/press/archive/coverage-67.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-groblin",
+      "source": "https://groblin.de/neues/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/cebbd6e0-ed26-42f2-9bda-7716455c1821/TP_DS_LOGO_orignalweiss.png",
+      "localImage": "/images/press/archive/coverage-68.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-itnote",
+      "source": "https://www.itnote.de/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/47b47f6c-ec53-45bc-96e6-8bf5d5b67412/Screenshot+2024-04-02+at+10.27.21.png",
+      "localImage": "/images/press/archive/coverage-70.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-it-management",
+      "source": "https://www.it-management.today/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/2855f0d6-1db1-4796-a465-becf410e4205/IT-Management_Logo_2022_website.png",
+      "localImage": "/images/press/archive/coverage-71.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-pflumm",
+      "source": "https://www.pflumm.de/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/70b05eaa-99fa-4e27-b148-fed2092543d1/cropped-cropped-cropped-Pflumm.de-LOGO-250.jpg",
+      "localImage": "/images/press/archive/coverage-72.jpg",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "yoonaverse-onprnews",
+      "source": "https://www.onprnews.com/229511/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/452c2ade-366f-41fc-8f61-41410a70e310/Screenshot_2024-04-02_at_10.30.55-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-73.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-neue-pressemitteilungen",
+      "source": "https://neue-pressemitteilungen.de/yoonaverse-berlin.html",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/7ed83351-89d1-4b72-8d81-3a4a471de507/Logo_Design-01-w334.png",
+      "localImage": "/images/press/archive/coverage-74.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-pressnetwork",
+      "source": "https://pressnetwork.de/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/96165ef3-d74f-4f9f-83dd-8db2a1c206e2/pressnetwork.png",
+      "localImage": "/images/press/archive/coverage-75.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-presse-board",
+      "source": "https://www.presse-board.de/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/1ba8b1ca-364a-4449-b4fe-f1ee60bdc6e1/cropped-cropped-header-2-1.png",
+      "localImage": "/images/press/archive/coverage-76.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-prnews24",
+      "source": "https://www.prnews24.com/293806/yoonaverse-berlin/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/2a4c3169-a9bf-4302-9bc1-6e7d5c20216b/Screenshot_2024-04-02_at_10.39.36-removebg-preview.png",
+      "localImage": "/images/press/archive/coverage-79.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-chapter-zero-zeitblatt",
+      "source": "https://zeitblatt.com/yoonaverse-chapter-zero-the-tech-catalyst-for-fashion-and-circularity/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/f303d372-d982-4db1-8b77-746cad2ffd2b/cropped-Monochromatisch-Gitarre-Foto-Allgemein-Soundcloud-Banner-1728-x-190-px-2.png",
+      "localImage": "/images/press/archive/coverage-80.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "fashion-without-borders",
+      "source": "https://marcopoloexperience.com/technologies/fashion-week-berlin-becomes-fashion-without-borders",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/dabda668-70c9-4407-a7e3-7330c56ddba3/mplogogrande31.png",
+      "localImage": "/images/press/archive/coverage-69.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "yoonaverse-popula-listing",
+      "source": "http://www.popula.de/berlin/206780_yoonaverse-berlin",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/cedc02ad-52a2-41be-86e1-be302ba8480d/Screenshot+2024-04-02+at+10.35.10.png",
+      "localImage": "/images/press/archive/coverage-77.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "yoonaverse-chapter-three",
+      "source": "https://se-medien.ch/tag/yoona-ai/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/ffc2b507-3646-4650-8fce-f5e29d2810b4/cropped-swiss_logo.png",
+      "localImage": "/images/press/archive/coverage-78.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-berlin-chapter-zero-listing",
+      "source": "https://happeningnext.com/event/yoonaverse-the-tech-catalyst-fashion-andamp-circularity-berlin-chapter-0-eid4snvpt0ug41",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/33627214-316a-4a7b-a8d9-1e4ff0d38964/happening-next-logo.png",
+      "localImage": "/images/press/archive/coverage-81.png",
+      "sourceStatus": "linked"
+    },
+    {
+      "slug": "yoonaverse-fifth-edition",
+      "source": "https://www.thestyle.world/berlin-fashion-weekyoonaverses-5th-edition-at-berlin-fashion-week/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/ee570510-8fd7-41a4-b6ae-b3382dbdf55a/images__1_-removebg-preview+%281%29.png",
+      "localImage": "/images/press/archive/coverage-82.png",
+      "sourceStatus": "unavailable"
+    },
+    {
+      "slug": "off-the-runway-fashion-tech-edit",
+      "source": "https://glitchmagazine.xyz/off-the-runway-berlin-fashion-tech-edit/",
+      "originalImage": "https://images.squarespace-cdn.com/content/v1/5ff6cc37e6d81d46bdda981e/53cc7467-56f8-43ae-aac6-243ce98e322d/GLITCH-Logo-300x300.png",
+      "localImage": "/images/press/archive/coverage-83.png",
+      "sourceStatus": "unavailable"
+    }
+  ]
+}

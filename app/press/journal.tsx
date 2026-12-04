@@ -130,7 +130,7 @@ export function StoryCard({ article }: { article: JournalArticle }) {
             style={{ objectPosition: article.imagePosition }}
             fill
             sizes="(max-width: 600px) 100vw, (max-width: 800px) 50vw, 33vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
+            className={`${article.imageFit === "contain" ? "object-contain bg-white" : "object-cover"} transition-transform duration-700 group-hover:scale-105`}
           />
           <span className="absolute top-4 left-4 rounded-full bg-white/95 px-3 py-1.5 text-xs text-[#393939]">
             {article.category}
@@ -162,13 +162,15 @@ export function Journal() {
   const [category, setCategory] =
     useState<(typeof categories)[number]>("All stories");
   const [query, setQuery] = useState("");
-  const visible = articles.filter(
+  const [limit, setLimit] = useState(12);
+  const matches = articles.filter(
     (article) =>
       (category === "All stories" || article.category === category) &&
       `${article.title} ${article.excerpt} ${article.publication} ${article.category}`
         .toLowerCase()
         .includes(query.trim().toLowerCase()),
   );
+  const visible = matches.slice(0, limit);
 
   return (
     <section
@@ -206,7 +208,10 @@ export function Journal() {
               key={item}
               type="button"
               aria-pressed={category === item}
-              onClick={() => setCategory(item)}
+              onClick={() => {
+                setCategory(item);
+                setLimit(12);
+              }}
               className={`rounded-full border px-4 py-2.5 text-sm transition-colors phone:px-3 phone:text-[13px] ${category === item ? "border-selection bg-selection text-white" : "border-[#d6d6d6] bg-transparent text-[#606060] hover:border-selection-line hover:bg-selection-soft hover:text-selection-ink"}`}
             >
               {item}
@@ -230,16 +235,21 @@ export function Journal() {
           <input
             type="search"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => {
+              setQuery(event.target.value);
+              setLimit(12);
+            }}
             placeholder="Find a story"
             className="w-40 max-w-full bg-transparent text-sm text-[#242424] placeholder:text-[#777] focus:outline-none phone:flex-1"
           />
         </label>
       </div>
       <p className="sr-only" role="status">
-        {visible.length} {visible.length === 1 ? "story" : "stories"} found
+        {matches.length} {matches.length === 1 ? "story" : "stories"} found.
+        Showing {visible.length}.
       </p>
       <div
+        id="journal-stories"
         data-motion="stagger"
         className="grid grid-cols-3 gap-x-7 gap-y-14 tablet:grid-cols-2 phone:grid-cols-1 phone:gap-y-11"
       >
@@ -247,6 +257,18 @@ export function Journal() {
           <StoryCard key={article.slug} article={article} />
         ))}
       </div>
+      {visible.length < matches.length && (
+        <div className="mt-12 text-center">
+          <button
+            type="button"
+            aria-controls="journal-stories"
+            onClick={() => setLimit((current) => current + 12)}
+            className="rounded-full border border-selection bg-selection px-7 py-3.5 text-sm text-white transition-colors hover:bg-selection-ink"
+          >
+            Show more stories
+          </button>
+        </div>
+      )}
       {visible.length === 0 && (
         <div className="py-16 text-center">
           <h3 className="text-2xl tracking-tight">No stories found.</h3>
@@ -258,6 +280,7 @@ export function Journal() {
             onClick={() => {
               setCategory("All stories");
               setQuery("");
+              setLimit(12);
             }}
             className="mt-6 rounded-full border border-[#aaa] px-5 py-3 text-sm hover:bg-[#e9e9e9]"
           >
@@ -267,8 +290,8 @@ export function Journal() {
       )}
       <div className="mt-12 flex items-center justify-between gap-4 border-t border-[#ddd] pt-5 text-xs text-[#777]">
         <span>
-          {visible.length} {visible.length === 1 ? "story" : "stories"} to
-          explore
+          Showing {visible.length} of {matches.length}{" "}
+          {matches.length === 1 ? "story" : "stories"}
         </span>
         <span>Good ideas have a way of travelling.</span>
       </div>

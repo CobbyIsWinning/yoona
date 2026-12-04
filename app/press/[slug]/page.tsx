@@ -72,7 +72,11 @@ export default async function ArticlePage({
               fill
               preload
               sizes="(max-width: 1000px) 100vw, 960px"
-              className="object-cover"
+              className={
+                article.imageFit === "contain"
+                  ? "object-contain bg-white"
+                  : "object-cover"
+              }
             />
           </div>
           <figcaption className="mt-3 text-xs text-[#777]">
@@ -81,7 +85,10 @@ export default async function ArticlePage({
         </figure>
         <div className="mx-auto mt-12 max-w-170">
           <p className="mb-7 border-b border-[#ddd] pb-5 text-xs leading-5 text-[#777]">
-            Yoona journal · Editorial summary of the original coverage
+            Yoona journal ·{" "}
+            {article.summaryKind === "archive"
+              ? "Archive summary of coverage listed by Yoona"
+              : "Editorial summary of the original coverage"}
           </p>
           <div
             data-motion="stagger"
@@ -93,15 +100,23 @@ export default async function ArticlePage({
           </div>
           <div className="mt-10 border-t border-[#ddd] pt-7">
             <p className="text-sm leading-6 text-[#777]">
-              Continue with the original reporting from {article.publication}.
+              {article.sourceStatus === "unavailable"
+                ? `This ${article.publication} story is preserved from Yoona’s press archive. The original article is no longer available at the linked address.`
+                : `Continue with the original reporting from ${article.publication}.`}
             </p>
             <a
-              href={article.source}
+              href={
+                article.sourceStatus === "unavailable"
+                  ? "https://www.yoona.ai/press"
+                  : article.source
+              }
               target="_blank"
               rel="noreferrer"
               className="mt-4 inline-flex rounded-full border border-[#888] px-6 py-3 text-sm text-[#242424] transition-colors hover:bg-[#242424] hover:text-white"
             >
-              Read the original article
+              {article.sourceStatus === "unavailable"
+                ? "View Yoona’s press archive"
+                : "Read the original article"}
             </a>
           </div>
         </div>
@@ -130,7 +145,11 @@ export default async function ArticlePage({
                   style={{ objectPosition: item.imagePosition }}
                   fill
                   sizes="112px"
-                  className="object-cover"
+                  className={
+                    item.imageFit === "contain"
+                      ? "object-contain bg-white"
+                      : "object-cover"
+                  }
                 />
               </div>
               <div>
